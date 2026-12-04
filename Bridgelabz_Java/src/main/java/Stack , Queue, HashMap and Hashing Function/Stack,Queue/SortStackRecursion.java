@@ -1,6 +1,22 @@
+/*
+Problem 46 - Stack and Queue Level 1
+Write a program to sort a stack using recursion.
+Hint => 
+1. Define a stack of integers.
+2. Recursively pop all elements, then insert each in sorted position.
+3. Print the sorted stack.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Recursion holds elements in call stack; insert at correct position.
+
+*/ 
 import java.util.*;
 
 class SortStackRecursion_{
+/* 
+ * Multi-line comment:
+ * Sorts a stack using recursion without additional data structures.
+ */
     static void insertStack(Stack<Integer> st,int element){
         if(st.isEmpty() || st.peek() <= element){
             st.push(element);

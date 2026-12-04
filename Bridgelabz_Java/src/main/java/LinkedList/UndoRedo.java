@@ -1,4 +1,20 @@
+/*
+Problem 35 - Linked List Level 1
+Write a program to implement undo/redo functionality using a linked list.
+Hint => 
+1. Define a node for action states.
+2. Maintain two stacks/linked lists for undo and redo history.
+3. Implement undo and redo operations.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Linked list tracks action history enabling undo and redo.
+
+*/ 
 class TextNode {
+/* 
+ * Multi-line comment:
+ * Undo/redo functionality implemented using linked list history.
+ */
 
     String text;
     TextNode prev;

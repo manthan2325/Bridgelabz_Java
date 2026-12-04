@@ -1,6 +1,22 @@
+/*
+Problem 31 - Linked List Level 1
+Write a program to simulate Round Robin CPU scheduling using a linked list.
+Hint => 
+1. Define a process node with burst time and remaining time.
+2. Use a linked list as the ready queue; execute processes in time quantum.
+3. Print completion and turnaround times.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Circular linked list acts as ready queue; processes run in time slices.
+
+*/ 
 import java.util.Scanner;
 
 class ProcessNode {
+/* 
+ * Multi-line comment:
+ * Round Robin CPU scheduling simulation using a linked list ready queue.
+ */
     int processId;
     int burstTime;
     int remainingTime;

@@ -1,10 +1,16 @@
-/******************************************************************************
+/*
+Problem 26 - StringBuilder and StringBuffer Level 1
+Write a program to measure time taken for string concatenation using StringBuilder vs String.
+Hint => 
+1. Record start time, concatenate using String in a loop, record end time.
+2. Repeat with StringBuilder.append in a loop.
+3. Print both times and compare.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: StringBuilder avoids creating intermediate immutable strings; faster for loops.
 
-                            Online Java Compiler.
-                Code, Compile, Run and Debug java program online.
-Write your code in this editor and press "Run" button to execute it.
+*/ 
 
-*******************************************************************************/
 
 public class TimeTaken
 {

@@ -1,4 +1,20 @@
+/*
+Problem 13 - Binary Search Level 1
+Write a program to find the first and last occurrence of a target in a sorted array with duplicates using binary search.
+Hint => 
+1. Declare a sorted array with duplicates and a target value.
+2. Use binary search biased left to find first occurrence and biased right to find last occurrence.
+3. Print both indices; if not found print -1.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Two binary searches locate leftmost and rightmost index of target; O(log n) each.
+
+*/ 
 public class FirstandLast {
+/* 
+ * Multi-line comment:
+ * Finds first and last occurrence of a target in a sorted array with duplicates.
+ */
 
     static int findFirst(int[] arr, int target) {
         int low = 0, high = arr.length - 1, ans = -1;

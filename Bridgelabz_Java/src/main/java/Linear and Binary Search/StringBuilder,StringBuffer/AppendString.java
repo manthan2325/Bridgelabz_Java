@@ -1,11 +1,15 @@
-/******************************************************************************
+/*
+Problem 23 - StringBuilder and StringBuffer Level 1
+Write a program to append strings using StringBuilder.
+Hint => 
+1. Create a StringBuilder object.
+2. Use append() to add multiple strings.
+3. Print the result using toString().
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: StringBuilder.append mutates the buffer; efficient string building.
 
-                            Online Java Compiler.
-                Code, Compile, Run and Debug java program online.
-Write your code in this editor and press "Run" button to execute it.
-
-*******************************************************************************/
-
+*/ 
 public class AppendString
 {
 	public static void main(String[] args) {

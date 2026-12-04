@@ -1,10 +1,15 @@
-/******************************************************************************
+/*
+Problem 14 - Binary Search Level 1
+Write a program to find a peak element in an array using binary search.
+Hint => 
+1. Declare an integer array.
+2. Use binary search comparing mid with its right neighbor to decide which half contains a peak.
+3. Return the index of a peak element.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Binary search discards the half that cannot contain a peak; O(log n) time.
 
-                            Online Java Compiler.
-                Code, Compile, Run and Debug java program online.
-Write your code in this editor and press "Run" button to execute it.
-
-*******************************************************************************/
+*/ 
 
 
 public class Peakelement

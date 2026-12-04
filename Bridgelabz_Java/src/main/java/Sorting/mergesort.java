@@ -1,6 +1,22 @@
+/*
+Problem 40 - Sorting Level 1
+Write a program to sort an array using Merge Sort.
+Hint => 
+1. Declare an integer array.
+2. Recursively divide into halves and merge sorted halves.
+3. Print the sorted array.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Merge Sort divides and conquers; stable O(n log n) sort.
+
+*/ 
 import java.util.Arrays;
 
 public class mergesort {
+/* 
+ * Multi-line comment:
+ * Sorts an array using the Merge Sort algorithm.
+ */
     static void mergesorts(int left,int right,int[] arr){
         if(left >= right){
             return;

@@ -1,6 +1,22 @@
+/*
+Problem 12 - Algorithm's Runtime Analysis Level 1
+Write a program to compute the runtime of linear search and binary search using System.nanoTime and compare which is faster.
+Hint => 
+1. Declare a sorted integer array and a target value.
+2. Record start time before linear search, call the method, record end time.
+3. Repeat for binary search and print both durations to compare.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Measures execution time of linear and binary search using nanoTime; binary search is faster on sorted data.
+
+*/ 
 import java.util.*;
 
 public class LinearBinary {
+/* 
+ * Multi-line comment:
+ * Compares linear vs binary search runtime using System.nanoTime on a sorted array.
+ */
     static int LinearSearch(int[] arr,int target){
       int n = arr.length;
       for(int i=0;i<n;i++){

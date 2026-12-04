@@ -1,10 +1,15 @@
-/******************************************************************************
+/*
+Problem 22 - Linear Search Level 1
+Write a program to search for a specific word in a String array using linear search.
+Hint => 
+1. Declare a String array and a target word.
+2. Loop through the array comparing each element with equals().
+3. Print the index if found else not found.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Linear search over String array using equals comparison; O(n).
 
-                            Online Java Compiler.
-                Code, Compile, Run and Debug java program online.
-Write your code in this editor and press "Run" button to execute it.
-
-*******************************************************************************/
+*/ 
 
 
 public class SpecificWord

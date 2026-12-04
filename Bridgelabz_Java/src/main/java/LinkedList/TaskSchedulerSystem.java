@@ -1,6 +1,22 @@
+/*
+Problem 34 - Linked List Level 1
+Write a program to schedule tasks using a priority linked list.
+Hint => 
+1. Define a task node with priority and description.
+2. Insert tasks ordered by priority; execute highest priority first.
+3. Display scheduled tasks.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Linked list ordered by priority ensures highest priority task runs first.
+
+*/ 
 import java.util.Scanner;
 
 class TaskNode {
+/* 
+ * Multi-line comment:
+ * Task scheduler using a priority-ordered linked list.
+ */
     int taskId;
     String taskName;
     int priority;

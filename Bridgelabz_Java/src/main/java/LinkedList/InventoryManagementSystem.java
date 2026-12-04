@@ -1,6 +1,22 @@
+/*
+Problem 27 - Linked List Level 1
+Write a program to manage an inventory using a singly linked list with add, delete, search, and display operations.
+Hint => 
+1. Define Node and Inventory classes with linked list operations.
+2. Implement insert at beginning/end/position, delete by ID, search by ID/name.
+3. Provide a menu-driven main to test all operations.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Linked list nodes store item data; Inventory class manages the list operations.
+
+*/ 
 import java.util.Scanner;
 
 class ItemNode {
+/* 
+ * Multi-line comment:
+ * Inventory management system built on a singly linked list.
+ */
     String itemName;
     int itemId;
     int quantity;

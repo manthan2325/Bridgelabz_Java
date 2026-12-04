@@ -1,6 +1,22 @@
+/*
+Problem 43 - Stack and Queue Level 1
+Write a program to find the starting petrol pump for a circular tour using a queue.
+Hint => 
+1. Define petrol pumps with petrol amount and distance to next.
+2. Use a queue to simulate the tour; if petrol insufficient, change start.
+3. Print the starting pump index or -1 if not possible.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Queue simulates circular tour; finds valid starting point.
+
+*/ 
 import java.util.*;
 
 public class CircularTour {
+/* 
+ * Multi-line comment:
+ * Finds starting petrol pump for circular tour using queue simulation.
+ */
     static int findstart(int[] petrol,int[] distance){
         int n = petrol.length;
         int[] net = new int[n];

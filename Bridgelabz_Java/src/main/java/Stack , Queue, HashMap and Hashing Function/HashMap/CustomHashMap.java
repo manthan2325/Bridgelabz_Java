@@ -1,5 +1,21 @@
+/*
+Problem 49 - HashMap Level 1
+Write a program to implement a custom HashMap with put and get operations.
+Hint => 
+1. Define an inner Node class with key, value, and next.
+2. Use an array of buckets with linked list chaining for collisions.
+3. Implement put to insert/update and get to retrieve by key.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Custom hash table with chaining handles collisions; average O(1).
+
+*/ 
 
 public class CustomHashMap {
+/* 
+ * Multi-line comment:
+ * Implements a custom HashMap using array of buckets and chaining.
+ */
 
     static class Node {
         int key;

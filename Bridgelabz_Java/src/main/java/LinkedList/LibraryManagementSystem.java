@@ -1,6 +1,22 @@
+/*
+Problem 28 - Linked List Level 1
+Write a program to manage a library using a singly linked list.
+Hint => 
+1. Define node structure for books and library operations.
+2. Implement add, issue, return, and display book operations.
+3. Menu-driven interface for library management.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Linked list stores book records; LibraryManagementSystem handles operations.
+
+*/ 
 import java.util.Scanner;
 
 class BookNode {
+/* 
+ * Multi-line comment:
+ * Library management system implemented using a singly linked list.
+ */
     String bookTitle;
     String author;
     String genre;

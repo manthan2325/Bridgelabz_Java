@@ -1,6 +1,22 @@
+/*
+Problem 45 - Stack and Queue Level 1
+Write a program to find the maximum in every sliding window of size k using a deque.
+Hint => 
+1. Declare an array and window size k.
+2. Use a deque to store indices of useful elements in current window.
+3. Print maximum for each window.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Deque maintains decreasing values; O(n) sliding window maximum.
+
+*/ 
 import java.util.*;
 
 public class SlidingWindowMaximum_ {
+/* 
+ * Multi-line comment:
+ * Finds sliding window maximum using a deque.
+ */
     static int[] maxSlidingWindow(int[] arr,int k){
         Deque<Integer> dq = new ArrayDeque<>();
         int[] result = new int[arr.length-k+1];

@@ -1,6 +1,22 @@
+/*
+Problem 37 - Sorting Level 1
+Write a program to sort an array using Counting Sort.
+Hint => 
+1. Declare an integer array of non-negative values.
+2. Count frequencies of each value and compute positions.
+3. Place elements into output array and print.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Counting Sort counts occurrences then places elements; O(n + k).
+
+*/ 
 import java.util.Arrays;
 
 public class CountingSort {
+/* 
+ * Multi-line comment:
+ * Sorts an array using the Counting Sort algorithm.
+ */
     static void countingsort(int[] arr){
         int n = arr.length;
         int max = 18;

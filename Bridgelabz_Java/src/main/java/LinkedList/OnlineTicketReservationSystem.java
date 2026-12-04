@@ -1,6 +1,22 @@
+/*
+Problem 30 - Linked List Level 1
+Write a program to reserve tickets online using a linked list.
+Hint => 
+1. Define a node structure for ticket and reservation operations.
+2. Implement book, cancel, and display ticket operations.
+3. Menu-driven reservation system.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Linked list maintains ticket bookings; system handles reservation lifecycle.
+
+*/ 
 import java.util.Scanner;
 
 class TicketNode {
+/* 
+ * Multi-line comment:
+ * Online ticket reservation system implemented with a linked list.
+ */
     int ticketId;
     String customerName;
     String movieName;

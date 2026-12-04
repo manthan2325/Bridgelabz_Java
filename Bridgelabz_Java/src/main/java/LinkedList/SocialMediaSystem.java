@@ -1,6 +1,22 @@
+/*
+Problem 32 - Linked List Level 1
+Write a program to model a social media friend network using a linked list.
+Hint => 
+1. Define a user node with friend connections.
+2. Implement add friend, remove friend, and display connections.
+3. Demonstrate with sample users.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Linked list represents friend connections for each user.
+
+*/ 
 import java.util.Scanner;
 
 class FriendNode {
+/* 
+ * Multi-line comment:
+ * Social media friend network modeled using linked lists.
+ */
     int friendId;
     FriendNode next;
 

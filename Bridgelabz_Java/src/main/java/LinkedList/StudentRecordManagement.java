@@ -1,6 +1,22 @@
+/*
+Problem 33 - Linked List Level 1
+Write a program to manage student records using a linked list.
+Hint => 
+1. Define a student node with ID, name, and marks.
+2. Implement add, search, update, and delete student operations.
+3. Menu-driven interface for record management.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Linked list nodes store student data; system manages CRUD operations.
+
+*/ 
 import java.util.Scanner;
 
 class StudentNode {
+/* 
+ * Multi-line comment:
+ * Student record management system using a singly linked list.
+ */
     int rollNo;
     String name;
     int age;

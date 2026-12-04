@@ -1,7 +1,23 @@
+/*
+Problem 38 - Sorting Level 1
+Write a program to sort an array using Heap Sort.
+Hint => 
+1. Declare an integer array.
+2. Build a max heap and repeatedly extract the root to sort.
+3. Print the sorted array.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Heap Sort builds a max heap and extracts elements; O(n log n).
+
+*/ 
 
 import java.util.Arrays;
 
 public class Heapsort {
+/* 
+ * Multi-line comment:
+ * Sorts an array using the Heap Sort algorithm.
+ */
 
     static void heapsort(int[] arr) {
         int n = arr.length;

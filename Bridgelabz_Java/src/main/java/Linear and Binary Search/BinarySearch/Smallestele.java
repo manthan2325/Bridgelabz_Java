@@ -1,10 +1,16 @@
-/******************************************************************************
+/*
+Problem 16 - Binary Search Level 1
+Write a program to find the smallest element in a rotated sorted array using binary search.
+Hint => 
+1. Declare a rotated sorted integer array.
+2. Use binary search comparing mid with high to find the rotation pivot (smallest element).
+3. Return the smallest element value.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Binary search identifies the pivot point where rotation occurred; O(log n).
 
-                            Online Java Compiler.
-                Code, Compile, Run and Debug java program online.
-Write your code in this editor and press "Run" button to execute it.
+*/
 
-*******************************************************************************/
 
 
 public class Smallestele

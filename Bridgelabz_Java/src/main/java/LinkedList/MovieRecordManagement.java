@@ -1,6 +1,22 @@
+/*
+Problem 29 - Linked List Level 1
+Write a program to manage movie records using a linked list.
+Hint => 
+1. Define a node for movie data and linked list operations.
+2. Implement add, search, delete, and display movie records.
+3. Test with sample movie data in main.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Linked list nodes store movie information; operations manage the records.
+
+*/ 
 import java.util.Scanner;
 
 class MovieNode {
+/* 
+ * Multi-line comment:
+ * Movie record management system using a linked list.
+ */
     String title;
     String director;
     int year;

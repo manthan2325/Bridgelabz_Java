@@ -1,3 +1,15 @@
+/*
+Problem 20 - File and Input Reader Stream Level 1
+Write a program to read characters from a file using InputStreamReader.
+Hint => 
+1. Wrap FileInputStream in InputStreamReader to convert bytes to characters.
+2. Read characters and display the content.
+3. Close the reader.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: InputStreamReader bridges byte stream to character stream for text files.
+
+*/ 
 
 import java.io.BufferedReader;
 import java.io.FileWriter;
@@ -5,6 +17,10 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 
 public class InputStreamReaders {
+/* 
+ * Multi-line comment:
+ * Reads character data from a file using InputStreamReader.
+ */
     public static void main(String[] args) {
         try (
             BufferedReader br = new BufferedReader(

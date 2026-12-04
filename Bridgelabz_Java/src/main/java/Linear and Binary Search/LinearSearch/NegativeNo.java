@@ -1,3 +1,15 @@
+/*
+Problem 21 - Linear Search Level 1
+Write a program to search for a negative number in an array using linear search.
+Hint => 
+1. Declare an integer array with positive and negative values.
+2. Traverse the array and check if any element is less than 0.
+3. Print the first negative number found or a message if none.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Linear scan checks each element for negativity; O(n) time.
+
+*/ 
 /******************************************************************************
 
                             Online Java Compiler.
