@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate Static Sync20 with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.MakingBasicThread;
 
 public class StaticSync20 

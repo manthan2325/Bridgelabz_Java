@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate Atomic Student16 with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.AtmoicStudent;
 
 
@@ -25,6 +30,7 @@ class Student {
 
 public class AtomicStudent16 {
     public static void main(String[] args) throws InterruptedException {
+        // Run the task and observe the thread output.
         Student s = new Student(1);
 
         Thread t1 = new Thread(() -> {

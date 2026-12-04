@@ -1,6 +1,12 @@
+/*
+ * Problem: Show the Singlelton Design design pattern with a small example.
+ * Run the example and check its output.
+ */
+
 package JavaDesignPatterns.SingleltonDesign;
 class Config
 {
+    // Use the sample values to show the result.
     private static final Config instance = new Config();
     private Config()
     {

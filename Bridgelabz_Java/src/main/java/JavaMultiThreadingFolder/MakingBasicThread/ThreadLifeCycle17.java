@@ -1,9 +1,15 @@
+/*
+ * Problem: Demonstrate Thread Life Cycle17 with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.MakingBasicThread;
 
 
 
 public class ThreadLifeCycle17 {
     public static void main(String[] args) throws InterruptedException {
+        // Handle the error and show what happened.
 
         Thread t = new Thread(() -> {
             try {

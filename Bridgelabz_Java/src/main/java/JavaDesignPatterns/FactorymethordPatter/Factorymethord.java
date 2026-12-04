@@ -66,6 +66,7 @@ public class Factorymethord
 {
     public static void main(String[] args) 
     {
+        // Choose a factory to create each notification.
         NotificationFactory f= new EmailFactory();
         f.notifyUser();
 

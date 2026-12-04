@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate Cyclic Barrier Names with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.CyclicBarriers;
 
 
@@ -5,6 +10,7 @@ import java.util.concurrent.CyclicBarrier;
 
 public class CyclicBarrierNames {
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         CyclicBarrier barrier = new CyclicBarrier(3);
 
         Runnable task = () -> {

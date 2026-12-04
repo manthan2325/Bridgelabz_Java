@@ -1,7 +1,13 @@
+/*
+ * Problem: Show the Decorator Pattern design pattern with a small example.
+ * Run the example and check its output.
+ */
+
 package JavaDesignPatterns.DecoratorPattern;
 
 interface Coffee
 {
+    // Use the sample values to show the result.
     String getDescription();
 }
 class SimpleCoffee implements Coffee

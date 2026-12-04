@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate Live Lock1 with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.LIVELOCK;
 
 

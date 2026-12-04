@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate Two Thread Sum Mess12 with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.MakingBasicThread;
 
 
@@ -5,6 +10,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 
 public class TwoThreadSumMess12 {
     public static void main(String[] args) throws InterruptedException {
+        // Run the task and observe the thread output.
 
         AtomicInteger sum = new AtomicInteger(1);
 

@@ -1,3 +1,8 @@
+/*
+ * Problem: Show the Facade Pattern design pattern with a small example.
+ * Run the example and check its output.
+ */
+
 package JavaDesignPatterns.FacadePattern;
 
 

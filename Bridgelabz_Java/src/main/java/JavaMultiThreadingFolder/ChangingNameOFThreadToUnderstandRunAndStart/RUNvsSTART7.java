@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate RUNvs START7 with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.ChangingNameOFThreadToUnderstandRunAndStart;
 
 
@@ -10,6 +15,7 @@ class MyTask implements Runnable
 }
 
 public class RUNvsSTART7 {
+    // Run the task and observe the thread output.
     public static void main(String[] args) 
     {
         MyTask task = new MyTask();

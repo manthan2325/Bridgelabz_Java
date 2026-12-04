@@ -1,6 +1,12 @@
+/*
+ * Problem: Show the Adapter Pattern design pattern with a small example.
+ * Run the example and check its output.
+ */
+
 package JavaDesignPatterns.AdapterPattern;
 interface TheNewTHing
 {
+    // Use the sample values to show the result.
     void NewMethod(String f);
 }
 class TheOldThing

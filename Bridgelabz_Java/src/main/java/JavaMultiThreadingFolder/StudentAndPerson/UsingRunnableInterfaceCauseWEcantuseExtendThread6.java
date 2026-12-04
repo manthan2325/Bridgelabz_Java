@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate Using Runnable Interface Cause WEcantuse Extend Thread6 with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.StudentAndPerson;
 
 

@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate Thread OFTree Statements2 with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.MakingBasicThread;
 
 public class ThreadOFTreeStatements2 

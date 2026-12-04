@@ -1,6 +1,12 @@
+/*
+ * Problem: Demonstrate Atomic Classes15 with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.AtomicTrying;
 import java.util.concurrent.atomic.AtomicInteger;
 class Student {
+    // Handle the error and show what happened.
     int sum;
     public Student(int sum) {
         this.sum = sum;

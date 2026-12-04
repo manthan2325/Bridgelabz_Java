@@ -1,6 +1,12 @@
+/*
+ * Problem: Show the Abstract Factory design pattern with a small example.
+ * Run the example and check its output.
+ */
+
 package JavaDesignPatterns.AbstractFactory;
 interface Button
 {
+    // Use the sample values to show the result.
     void render();
 }
 interface Checkbox

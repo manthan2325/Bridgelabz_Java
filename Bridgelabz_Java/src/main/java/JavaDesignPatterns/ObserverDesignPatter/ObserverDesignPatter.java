@@ -1,8 +1,14 @@
+/*
+ * Problem: Show the Observer Design Patter design pattern with a small example.
+ * Run the example and check its output.
+ */
+
 package JavaDesignPatterns.ObserverDesignPatter;
 import java.util.ArrayList;
 import java.util.List;
 interface Observer
 {
+    // Go through the values one by one.
     void update(String message);
 }
 class Subscriber implements Observer

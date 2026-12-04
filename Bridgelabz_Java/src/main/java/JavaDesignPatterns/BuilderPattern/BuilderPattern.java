@@ -1,7 +1,13 @@
+/*
+ * Problem: Show the Builder Pattern design pattern with a small example.
+ * Run the example and check its output.
+ */
+
 package JavaDesignPatterns.BuilderPattern;
 
 class Computer
 {
+    // Use the sample values to show the result.
     private String ram;
     private String Storage;
     private String processor; 

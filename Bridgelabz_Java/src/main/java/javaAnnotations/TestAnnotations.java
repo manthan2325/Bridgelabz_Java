@@ -1,3 +1,8 @@
+/*
+ * Problem: Create and inspect annotations in the Test Annotations example.
+ * Run the example and check its output.
+ */
+
 
 import java.lang.annotation.Annotation;
 import java.lang.reflect.Method;
@@ -18,6 +23,7 @@ public class TestAnnotations {
     }
 
     public static void main(String[] args) {
+        // Go through the values one by one.
         Method[] methods = TestAnnotations.class.getDeclaredMethods();
 
         for (Method method : methods) {

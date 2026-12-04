@@ -1,7 +1,13 @@
+/*
+ * Problem: Demonstrate Life Cycle14 with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.ThreadLifeCyle;
 
 import java.util.concurrent.atomic.AtomicInteger;
 class Student {
+    // Handle the error and show what happened.
     int sum;
     public Student(int sum) {
         this.sum = sum;

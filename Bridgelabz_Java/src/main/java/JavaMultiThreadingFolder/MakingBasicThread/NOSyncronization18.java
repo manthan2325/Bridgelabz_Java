@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate NOSyncronization18 with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.MakingBasicThread;
 
 

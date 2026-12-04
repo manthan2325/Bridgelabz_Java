@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate Joining With The Main Thread Tomakeit Wait9 with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.MakingBasicThread;
 
 

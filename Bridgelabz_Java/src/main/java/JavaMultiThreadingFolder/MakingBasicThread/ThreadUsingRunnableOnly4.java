@@ -1,9 +1,15 @@
+/*
+ * Problem: Demonstrate Thread Using Runnable Only4 with Java threads.
+ * Run the example and check its output.
+ */
+
 package JavaMultiThreadingFolder.MakingBasicThread;
 
 
 
 public class ThreadUsingRunnableOnly4 {
     public static void main(String[] args) {
+        // Run the task and observe the thread output.
 
         Runnable task = new Runnable() {
             @Override
