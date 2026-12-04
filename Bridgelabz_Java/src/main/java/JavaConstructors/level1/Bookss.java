@@ -1,3 +1,8 @@
+/*
+ * Problem: Create Bookss objects using constructors and print the result.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Booksss{
@@ -39,6 +44,7 @@ class Booksss{
 }
 public class Bookss {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Enter the Book title");

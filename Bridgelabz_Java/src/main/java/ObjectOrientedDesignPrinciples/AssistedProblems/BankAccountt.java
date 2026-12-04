@@ -1,3 +1,8 @@
+/*
+ * Problem: Model a Bank Accountt system using related objects.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Bank{
@@ -37,6 +42,7 @@ class Customerr{
 
 public class BankAccountt {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Enter the Customer Name");

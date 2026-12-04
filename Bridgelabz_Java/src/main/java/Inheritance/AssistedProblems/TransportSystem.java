@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a Transport System example using inheritance.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Vehicle{
@@ -71,6 +76,7 @@ class Motorcycle extends Vehicle {
 }
 public class TransportSystem {
     public static void main(String[] args){
+        // Go through the values one by one.
 
         Vehicle[] vehicles = {
             new Car(200, "Petrol", 5),

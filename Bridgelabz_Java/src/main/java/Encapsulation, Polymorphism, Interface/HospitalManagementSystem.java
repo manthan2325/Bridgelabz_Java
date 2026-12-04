@@ -97,6 +97,7 @@ class OutPatient extends Patient implements MedicalRecord {
 
 public class HospitalManagementSystem {
     public static void main(String[] args) {
+        // Use the sample values to show the result.
 
         Patient p1 = new InPatient(101, "Dheeraj", 21, 3, 2000);
         Patient p2 = new OutPatient(102, "Rahul", 25, 500);

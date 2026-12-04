@@ -1,3 +1,8 @@
+/*
+ * Problem: Create Car objects using constructors and print the result.
+ * Run the example and check its output.
+ */
+
 import java.util.Scanner;
 
 class CarRental{
@@ -22,6 +27,7 @@ class CarRental{
 }
 public class Car{
     public static void main(String[] args){
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Enter the Customer Name:");

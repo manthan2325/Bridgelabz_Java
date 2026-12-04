@@ -96,6 +96,7 @@ class CurrentAccount extends BankAccount implements Loanable {
 public class BankingSystem {
 
     public static void main(String[] args) {
+        // Use the sample values to show the result.
 
         BankAccount account1 = new SavingsAccount(101, "Dheeraj", 20000);
 

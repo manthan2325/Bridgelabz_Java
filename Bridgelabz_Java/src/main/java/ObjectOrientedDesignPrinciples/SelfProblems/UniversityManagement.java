@@ -1,3 +1,8 @@
+/*
+ * Problem: Model a University Management system using related objects.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Departmentss{

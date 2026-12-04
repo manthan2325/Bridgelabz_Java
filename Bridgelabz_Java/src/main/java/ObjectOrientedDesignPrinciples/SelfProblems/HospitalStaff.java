@@ -1,3 +1,8 @@
+/*
+ * Problem: Model a Hospital Staff system using related objects.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Doctors{

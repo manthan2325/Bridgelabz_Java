@@ -1,3 +1,8 @@
+/*
+ * Problem: Create Library System objects using constructors and print the result.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Books{
@@ -44,6 +49,7 @@ class Books{
 }
 public class LibrarySystem {
     public static void main(String[] args){
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

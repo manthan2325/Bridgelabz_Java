@@ -1,3 +1,8 @@
+/*
+ * Problem: Use this, static, final, or instanceof in the Vehicle Registration example.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Vehicle{
@@ -23,6 +28,7 @@ class Vehicle{
 }
 public class VehicleRegistration {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Enter the Owner Name : ");

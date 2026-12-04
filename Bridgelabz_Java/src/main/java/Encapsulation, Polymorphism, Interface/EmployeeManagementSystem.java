@@ -76,6 +76,7 @@ class PartTimeEmployee extends Employee implements Department {
 
 public class EmployeeManagementSystem {
     public static void main(String[] args) {
+        // Use the sample values to show the result.
 
         Employee e1 = new FullTimeEmployee(101, "Dheeraj", 50000);
         Employee e2 = new PartTimeEmployee(102, "Rahul", 40, 500);

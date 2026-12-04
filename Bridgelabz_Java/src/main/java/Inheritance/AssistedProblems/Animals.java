@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a Animals example using inheritance.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Animal{
@@ -47,6 +52,7 @@ class Bird extends Animal{
 }
 public class Animals {
     public static void main(String[] args){
+        // Use the sample values to show the result.
         Dog dog = new Dog("Bruno" , 10);
         Cat cat = new Cat("Milo",15);
         Bird bird = new Bird("tweety",1);

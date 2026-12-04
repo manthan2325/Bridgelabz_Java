@@ -1,3 +1,8 @@
+/*
+ * Problem: Model a Company Management system using related objects.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Employees{
@@ -50,6 +55,7 @@ class Companyy{
 }
 public class CompanyManagement {
     public static void main(String[] args) {
+        // Go through the values one by one.
         
     }
 }

@@ -1,3 +1,8 @@
+/*
+ * Problem: Create Vehicle Details objects using constructors and print the result.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Vehicle{
@@ -24,6 +29,7 @@ class Vehicle{
 }
 public class VehicleDetails {
     public static void main(String[] args){
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Enter the Owner Name");

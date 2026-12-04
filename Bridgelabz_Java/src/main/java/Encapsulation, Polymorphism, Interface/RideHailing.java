@@ -115,6 +115,7 @@ class RideFare {
 public class RideHailing {
 
     public static void main(String[] args) {
+        // Use the sample values to show the result.
 
         Vehicle car = new Car(101, "Rahul", 20);
         Vehicle bike = new Bike(102, "Arun", 10);

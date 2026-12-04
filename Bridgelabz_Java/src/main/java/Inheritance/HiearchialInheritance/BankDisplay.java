@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a Bank Display example using inheritance.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Bank_Account{
@@ -63,6 +68,7 @@ class FixedDepositAccount extends Bank_Account {
 }
 public class BankDisplay {
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         SavingsAccount savings =
                 new SavingsAccount("S101", 50000, 6);
 

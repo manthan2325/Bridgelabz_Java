@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a School System Inheritance example using inheritance.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 
@@ -68,6 +73,7 @@ class Staff extends Personnn {
 
 public class SchoolSystemInheritance {
     public static void main(String[] args) {
+        // Use the sample values to show the result.
 
         Teacher teacher =
                 new Teacher("Rahul", 35, "Mathematics");

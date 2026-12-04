@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a Restaurant Management example using inheritance.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Person {
@@ -45,6 +50,7 @@ class Waiter extends Person implements Worker {
 
 public class RestaurantManagement {
     public static void main(String[] args) {
+        // Use the sample values to show the result.
 
         Chef chef = new Chef("Rahul", 101);
         Waiter waiter = new Waiter("Rohan", 102);

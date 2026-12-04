@@ -99,6 +99,7 @@ public class OnlineFoodDeliverySystem {
     }
 
     public static void main(String[] args) {
+        // Use the sample values to show the result.
 
         FoodItem veg = new VegItem("Paneer Pizza", 200, 2);
         FoodItem nonVeg = new NonVegItem("Chicken Pizza", 300, 2);

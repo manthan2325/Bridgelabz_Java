@@ -110,6 +110,7 @@ class DVD extends LibraryItem implements Reservable {
 public class LibraryManagementSystem {
 
     public static void main(String[] args) {
+        // Use the sample values to show the result.
 
         LibraryItem item1 = new Book(101, "Java Basics", "James");
 

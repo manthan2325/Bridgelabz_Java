@@ -33,6 +33,7 @@ class Bookk{
 }
 public class BookDetails {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         Bookk book = new Bookk();
         System.out.println("enter the book title");

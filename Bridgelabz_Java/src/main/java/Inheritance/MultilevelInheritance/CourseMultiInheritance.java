@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a Course Multi Inheritance example using inheritance.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 
@@ -65,6 +70,7 @@ class PaidOnlineCourse extends OnlineCourse {
 
 public class CourseMultiInheritance {
     public static void main(String[] args) {
+        // Use the sample values to show the result.
 
         Courseee course =
                 new Courseee("Java Basics", 6);

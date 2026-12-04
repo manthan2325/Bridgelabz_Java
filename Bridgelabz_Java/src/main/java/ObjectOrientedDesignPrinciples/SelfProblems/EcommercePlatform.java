@@ -1,3 +1,8 @@
+/*
+ * Problem: Model a Ecommerce Platform system using related objects.
+ * Run the example and check its output.
+ */
+
 import java.util.ArrayList;
 
 class Product {

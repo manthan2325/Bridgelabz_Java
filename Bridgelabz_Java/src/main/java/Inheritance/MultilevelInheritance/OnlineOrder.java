@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a Online Order example using inheritance.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 class Orders{
     protected String orderId;
@@ -42,6 +47,7 @@ class DeliveredOrder extends ShippedOrder{
 }
 public class OnlineOrder {
     public static void main(String[] args){
+        // Use the sample values to show the result.
         Orders order = new Orders("101", "01-10-2026");
         ShippedOrder shippedOrder =
                 new ShippedOrder("102", "02-10-2026", "TRK12345");

@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a Employee Inheritance example using inheritance.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Employee_a{
@@ -72,6 +77,7 @@ class Intern extends Employee_a {
 }
 public class EmployeeInheritance {
     public static void main(String[] args) {
+        // Use the sample values to show the result.
          Manager_a manager =
             new Manager_a("Rahul", "101", 90000, 10);
 

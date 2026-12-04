@@ -50,6 +50,7 @@ class Palindrome{
 }
 public class PalindromeChecker_ {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         String s = sc.nextLine();
 

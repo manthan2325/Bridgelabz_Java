@@ -1,3 +1,8 @@
+/*
+ * Problem: Create Course Details objects using constructors and print the result.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Course{
@@ -23,6 +28,7 @@ class Course{
 
 public class CourseDetails {
     public static void main(String[] args){
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Enter the Course Name");

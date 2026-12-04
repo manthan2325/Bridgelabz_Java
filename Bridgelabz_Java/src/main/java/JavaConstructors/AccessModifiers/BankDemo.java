@@ -1,3 +1,8 @@
+/*
+ * Problem: Create Bank Demo objects using constructors and print the result.
+ * Run the example and check its output.
+ */
+
 class BankAccountt {
     public final String accountNumber;     // public: readable by anyone, never changes
     protected String accountHolder;        // protected: this package + subclasses

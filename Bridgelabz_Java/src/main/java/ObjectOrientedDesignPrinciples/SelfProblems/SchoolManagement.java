@@ -1,3 +1,8 @@
+/*
+ * Problem: Model a School Management system using related objects.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 class Course{
@@ -64,6 +69,7 @@ class School{
 }
 public class SchoolManagement {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         School school1 = new School("SRM");

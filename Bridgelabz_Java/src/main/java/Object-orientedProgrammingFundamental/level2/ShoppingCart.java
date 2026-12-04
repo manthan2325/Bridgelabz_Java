@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a small Shopping Cart program using classes and objects.
+ * Run the example and check its output.
+ */
+
 
 import java.util.Scanner;
 
@@ -53,6 +58,7 @@ class CartItem{
 }
 public class ShoppingCart {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Enter the item name");

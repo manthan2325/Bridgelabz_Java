@@ -98,6 +98,7 @@ class Groceries extends Product {
 
 public class EcommerceManagementSystem {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Product p1 = new Electronics(101, "Laptop", 50000);
         Product p2 = new Clothing(102, "Shirt", 2000);

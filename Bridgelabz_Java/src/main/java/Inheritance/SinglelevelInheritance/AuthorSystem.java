@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a Author System example using inheritance.
+ * Run the example and check its output.
+ */
+
 import java.time.Year;
 import java.util.*;
 
@@ -34,6 +39,7 @@ class Author extends Bookkk{
 }
 public class AuthorSystem {
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         Author author = new Author(
             "The Alchemist",
             1988,

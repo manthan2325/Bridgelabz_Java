@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a small Movie Ticket program using classes and objects.
+ * Run the example and check its output.
+ */
+
 import java.util.Scanner;
 
 class Movie{
@@ -46,6 +51,7 @@ class Movie{
 }
 public class MovieTicket {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter movie name: ");

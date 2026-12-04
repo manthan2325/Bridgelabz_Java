@@ -1,3 +1,8 @@
+/*
+ * Problem: Create University Demo objects using constructors and print the result.
+ * Run the example and check its output.
+ */
+
 import java.util.Scanner;
 
 

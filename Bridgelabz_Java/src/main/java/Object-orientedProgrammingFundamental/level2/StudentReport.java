@@ -48,6 +48,7 @@ class Student{
 }
 public class StudentReport {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         Student student = new Student();
 

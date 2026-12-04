@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a Devices example using inheritance.
+ * Run the example and check its output.
+ */
+
 
 class Device{
     protected String deviceId;
@@ -27,6 +32,7 @@ class Thermostat extends Device{
 }
 public class Devices {
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         Thermostat thermostat = new Thermostat("T001",false,"null");
         thermostat.display();
     }

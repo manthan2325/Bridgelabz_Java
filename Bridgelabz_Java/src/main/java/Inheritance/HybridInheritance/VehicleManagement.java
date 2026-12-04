@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a Vehicle Management example using inheritance.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 
@@ -45,6 +50,7 @@ class PetrolVehicle extends Vehicle implements Refuelable {
 
 public class VehicleManagement {
     public static void main(String[] args) {
+        // Use the sample values to show the result.
 
         ElectricVehicle electric =
                 new ElectricVehicle(180, "Tesla Model 3");

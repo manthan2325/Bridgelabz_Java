@@ -38,6 +38,7 @@ class Circle{
 }
 public class CircleArea {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         Circle circle = new Circle();
 
