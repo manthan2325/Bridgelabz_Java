@@ -22,6 +22,7 @@ public class StoreMultiple {
      * Main method to read up to 10 positive integers, display them, and print their sum.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

@@ -21,6 +21,7 @@ public class DateComparison {
      * and prints whether the first is before, after, or equal to the second.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

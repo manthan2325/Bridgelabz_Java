@@ -17,6 +17,7 @@ public class Vote {
      * Main method to read the user's age and check voting eligibility.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int age = sc.nextInt();
         /*

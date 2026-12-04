@@ -18,6 +18,7 @@ public class fizzBuzzWhile {
      * Main method to run FizzBuzz from 0 to n using a while loop.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         /* Read upper bound and initialize loop counter */

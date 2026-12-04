@@ -17,6 +17,7 @@ public class Factorial1 {
      * Main method to read an integer and compute its factorial using a for loop.
      */
     public static void main(String[] args){
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int prod = 1;

@@ -21,6 +21,7 @@ public class TimeZones {
      * for GMT, IST, and PST time zones.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
 
         /*
          * Obtain the current ZonedDateTime for GMT, IST (Asia/Kolkata),

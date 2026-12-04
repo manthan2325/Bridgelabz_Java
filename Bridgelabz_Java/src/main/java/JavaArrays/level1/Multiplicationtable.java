@@ -19,6 +19,7 @@ public class Multiplicationtable {
      * Main method to compute and display the multiplication table of n from 1 to 10.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int[] arr = new int[10];

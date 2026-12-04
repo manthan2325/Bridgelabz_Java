@@ -17,6 +17,7 @@ public class firstsmallest {
      * Main method to read three integers and check if the first is the smallest.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
         int b = sc.nextInt();

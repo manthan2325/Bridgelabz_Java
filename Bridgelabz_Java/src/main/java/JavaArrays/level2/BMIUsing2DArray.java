@@ -19,6 +19,7 @@ import java.util.Scanner;
 public class BMIUsing2DArray {
     /* Main method to collect person data, compute BMI in a 2D array, and print results */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter number of persons: ");

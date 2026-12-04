@@ -18,6 +18,7 @@ public class Sum_1 {
      * Main method to compute the sum from n down to 1 using while(true) and break.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int sum = 0;

@@ -21,6 +21,7 @@ public class FactorsArray {
      * Main method to compute and display all factors of a user-entered number.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

@@ -1,8 +1,14 @@
+/*
+ * Problem: Write a Java program to divide chocolates equally.
+ * Run the example and check its output.
+ */
+
 
 import java.util.*;
 
 public class Chocolate_distribution{
     public static void main(String[] args){
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int total_chocolates = sc.nextInt();
         int total_students = sc.nextInt();

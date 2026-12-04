@@ -20,6 +20,7 @@ public class Age {
      * Main method to read student ages and determine voting eligibility.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int[] arr = new int[n];

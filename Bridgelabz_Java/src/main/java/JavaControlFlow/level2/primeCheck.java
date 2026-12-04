@@ -19,6 +19,7 @@ public class primeCheck {
      * Main method to read an integer and check whether it is prime.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         /* Read integer input and initialize prime flag */

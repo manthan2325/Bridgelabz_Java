@@ -48,6 +48,7 @@ public class BasicCalculator {
      * then executes the selected arithmetic operation.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

@@ -52,6 +52,7 @@ public class ReplaceWord {
      * word, then display the modified sentence.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

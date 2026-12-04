@@ -17,6 +17,7 @@ public class Sum {
      * Main method to validate a positive double and accumulate its decremented sum.
      */
     public static void main(String[] args){
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         double n = sc.nextDouble();
         /*

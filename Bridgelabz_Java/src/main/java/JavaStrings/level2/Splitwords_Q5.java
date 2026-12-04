@@ -6,3 +6,5 @@ Date : 25-09-2026
 Approach: No implementation present in this file yet.
 
 */
+
+// Add the solution for this question here.

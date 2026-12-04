@@ -19,6 +19,7 @@ public class factors {
      * Main method to read an integer and print all its proper factors.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         /* Read the target number from user input */

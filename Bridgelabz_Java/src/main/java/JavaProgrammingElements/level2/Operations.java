@@ -1,8 +1,14 @@
+/*
+ * Problem: Write a Java program to show different arithmetic operations.
+ * Run the example and check its output.
+ */
+
 
 import java.util.*;
 
 public class Operations{
     public static void main(String[] args){
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         double a = sc.nextDouble();
         double b = sc.nextDouble();

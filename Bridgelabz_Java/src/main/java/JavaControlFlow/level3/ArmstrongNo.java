@@ -21,6 +21,7 @@ public class ArmstrongNo {
      * and print whether it is an Armstrong number.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int originalNo = sc.nextInt();
         int sum = 0;

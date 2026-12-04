@@ -18,6 +18,7 @@ public class Multiplicationtable {
      * Main method to read an integer n and print its multiplication table from 0 to 10.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         /*

@@ -17,6 +17,7 @@ public class SpringSeason {
      * Main method to read a month number and check if it is Spring Season.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int month = sc.nextInt();
         /*

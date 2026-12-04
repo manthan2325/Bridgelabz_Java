@@ -37,6 +37,7 @@ public class Singlefrequeny {
      * and prints it or reports that no unique character exists.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         String s = sc.nextLine();
         char firstunique = func(s);

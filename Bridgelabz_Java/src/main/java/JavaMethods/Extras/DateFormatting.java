@@ -20,6 +20,7 @@ public class DateFormatting {
      * Obtains the current date and prints it in three formatted patterns.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
 
         /*
          * Retrieve the current date from the system clock.

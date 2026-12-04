@@ -17,6 +17,7 @@ public class Counter {
      * Main method to read an integer and count iterations down to zero using a while loop.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int count = 0;

@@ -21,6 +21,7 @@ public class switchCase {
      * basic arithmetic using a switch-case statement.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         /*

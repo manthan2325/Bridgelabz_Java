@@ -1,8 +1,14 @@
+/*
+ * Problem: Write a Java program to convert a height between units.
+ * Run the example and check its output.
+ */
+
 
 import java.util.*;
 
 public class heightconverter{
     public static void main(String[] args){
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         float height_in_cm = sc.nextInt();
         float height_in_inch = height_in_cm / 2.54f;

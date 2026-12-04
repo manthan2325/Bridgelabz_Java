@@ -17,6 +17,7 @@ public class Counter_1 {
      * Main method to read an integer and count iterations from 1 to n using a for loop.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int count = 0;

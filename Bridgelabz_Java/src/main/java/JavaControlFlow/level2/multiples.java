@@ -19,6 +19,7 @@ public class multiples {
      * from 100 down to 1.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         /* Read the base number from user input */

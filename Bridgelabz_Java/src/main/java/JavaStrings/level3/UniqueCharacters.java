@@ -51,6 +51,7 @@ public class UniqueCharacters {
      * and prints each entry of the resulting character array.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         String text = sc.next();
         char[] unique = func(text);    

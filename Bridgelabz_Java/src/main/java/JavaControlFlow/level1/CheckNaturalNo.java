@@ -17,6 +17,7 @@ public class CheckNaturalNo{
      * Main method to compare iterative and formula-based natural number sums.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         /*

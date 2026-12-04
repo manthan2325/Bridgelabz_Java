@@ -106,6 +106,7 @@ public class Palindrome {
      * checks, and prints the result of each approach.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         String s = sc.next();
         int n = s.length();

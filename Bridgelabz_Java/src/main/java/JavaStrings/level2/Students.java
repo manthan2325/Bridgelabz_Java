@@ -67,6 +67,7 @@ public class Students {
      * determine voting eligibility, and display the result table.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int[] age = func(n);

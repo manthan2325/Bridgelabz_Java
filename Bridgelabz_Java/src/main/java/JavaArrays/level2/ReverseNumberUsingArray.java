@@ -19,6 +19,7 @@ import java.util.Scanner;
 public class ReverseNumberUsingArray {
     /* Main method to extract digits, reverse them using a second array, and print the reversed number */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

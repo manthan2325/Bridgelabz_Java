@@ -21,6 +21,7 @@ public class FizzBuzz {
      * Main method to compute and display FizzBuzz results for 0 through n.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         String[] arr = new String[n+1];

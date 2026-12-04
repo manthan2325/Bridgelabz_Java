@@ -20,6 +20,7 @@ public class MultiplicationTable6To9 {
      * Main method to compute and display the multiplication table from 6 to 9.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

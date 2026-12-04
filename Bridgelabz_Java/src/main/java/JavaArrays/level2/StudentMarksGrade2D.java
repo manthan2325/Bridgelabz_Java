@@ -19,6 +19,7 @@ import java.util.Scanner;
 public class StudentMarksGrade2D {
     /* Main method to collect 3-subject marks in a 2D array, compute percentages and grades, and print results */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter number of students: ");

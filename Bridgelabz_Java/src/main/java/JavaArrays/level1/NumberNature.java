@@ -21,6 +21,7 @@ public class NumberNature {
      * Main method to classify array elements by sign/parity and compare endpoints.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int[] arr  = new int[n];

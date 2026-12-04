@@ -1,8 +1,14 @@
+/*
+ * Problem: Write a Java program to calculate profit.
+ * Run the example and check its output.
+ */
+
 
 import java.util.*;
 
 public class Profit{
     public static void main(String[] args){
+        // Use the sample values to show the result.
         int selling_price = 191;
         int cost_price = 129;
         int profit = selling_price - cost_price;

@@ -19,6 +19,7 @@ import java.util.Scanner;
 public class StudentMarksGrade {
     /* Main method to read subject marks, compute percentages and grades, and display results */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter number of students: ");

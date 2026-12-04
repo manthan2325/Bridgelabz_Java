@@ -18,6 +18,7 @@ public class EmployeeBonus {
      * Main method to read employee salary details and apply a service-based bonus.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int sal = sc.nextInt();
         int bonus = sc.nextInt();

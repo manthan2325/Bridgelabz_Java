@@ -21,6 +21,7 @@ public class HarshadNo {
      * by the sum of its digits (Harshad Number).
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int sum = 0;
         int n = sc.nextInt();

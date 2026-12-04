@@ -43,6 +43,7 @@ public class FibonacciSequence {
      * Reads the desired number of terms from the user and prints the sequence.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

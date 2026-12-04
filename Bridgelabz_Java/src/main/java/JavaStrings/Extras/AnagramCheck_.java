@@ -65,6 +65,7 @@ public class AnagramCheck_ {
      * whether they are anagrams.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

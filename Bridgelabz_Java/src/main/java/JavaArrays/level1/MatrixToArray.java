@@ -21,6 +21,7 @@ public class MatrixToArray {
      * Main method to read a 2D matrix, flatten it into a 1D array, and print the result.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

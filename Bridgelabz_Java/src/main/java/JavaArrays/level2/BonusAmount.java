@@ -16,6 +16,7 @@ Approach: Uses ArrayList<Double> collections to store 10 employees' salaries, se
 import java.util.*;
 public class BonusAmount
 {
+    // Read the input before working out the answer.
     /* Main method to read employee data, compute bonuses, and display individual and total payouts */
     public static void main(String[] args)
     {

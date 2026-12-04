@@ -17,6 +17,7 @@ public class Divisiblity {
      * Main method to read an integer and check its divisibility by 5.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         /*

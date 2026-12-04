@@ -20,6 +20,7 @@ public class OddEvenArray {
      * Main method to separate and display odd and even numbers from 1 to number.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

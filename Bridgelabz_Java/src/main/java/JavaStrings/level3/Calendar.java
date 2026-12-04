@@ -117,6 +117,7 @@ public class Calendar {
      * the corresponding monthly calendar.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

@@ -1,3 +1,8 @@
+/*
+ * Problem: Write a Java program to calculate travel time or cost.
+ * Run the example and check its output.
+ */
+
 // Create TravelComputation Class to compute the Distance and Travel Time
 import java.util.*;
 

@@ -20,6 +20,7 @@ public class grade {
      * and print the resulting grade and remarks.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         /* Read marks for Physics, Chemistry, and Maths */

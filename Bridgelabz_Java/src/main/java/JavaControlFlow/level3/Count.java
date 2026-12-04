@@ -18,6 +18,7 @@ public class Count {
      * Main method to read an integer and print the count of its digits.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int count = 0;

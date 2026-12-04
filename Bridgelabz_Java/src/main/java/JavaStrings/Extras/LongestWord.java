@@ -42,6 +42,7 @@ public class LongestWord {
      * Main method to read a sentence from the user and print the longest word.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

@@ -1,8 +1,14 @@
+/*
+ * Problem: Write a Java program to perform arithmetic operations.
+ * Run the example and check its output.
+ */
+
 
 import java.util.*;
 
 public class Calculator{
     public static void main(String[] args){
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
         int b = sc.nextInt();

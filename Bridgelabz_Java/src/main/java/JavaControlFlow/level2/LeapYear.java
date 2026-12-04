@@ -19,6 +19,7 @@ public class LeapYear {
      * using multiple if-else statements.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         /* Read year from user input */

@@ -17,6 +17,7 @@ public class OddorEven {
      * Main method to iterate from 1 to n and print whether each number is even or odd.
      */
     public static void main(String[] args){
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         /*

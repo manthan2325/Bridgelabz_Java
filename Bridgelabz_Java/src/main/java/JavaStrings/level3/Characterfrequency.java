@@ -40,6 +40,7 @@ public class Characterfrequency {
      * and prints each entry from the resulting 2D array.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         String s = sc.next();
         String[][] freq = func(s);

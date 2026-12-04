@@ -18,6 +18,7 @@ public class NumberNature_ {
      * Main method to read an integer and determine its sign.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         /*

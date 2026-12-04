@@ -59,6 +59,7 @@ public class NumberGuessingGame {
      * the computer finds the user's number or the range closes.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

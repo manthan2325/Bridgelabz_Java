@@ -19,6 +19,7 @@ public class Friends {
      * and determine the youngest and tallest among them.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         /* Read age and height for Amar, Akbar, and Anthony */

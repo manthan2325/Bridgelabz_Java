@@ -23,6 +23,7 @@ public class DayOfWeek {
      * the corresponding day of the week (0 = Sunday to 6 = Saturday).
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         /*

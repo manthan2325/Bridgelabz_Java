@@ -19,6 +19,7 @@ import java.util.Scanner;
 public class DigitFrequency {
     /* Main method to extract digits of a number and count their frequencies */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter a number: ");

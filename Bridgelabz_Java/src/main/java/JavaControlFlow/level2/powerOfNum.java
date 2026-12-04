@@ -20,6 +20,7 @@ public class powerOfNum {
      * and print the power using repeated multiplication.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         /* Read base number and exponent from user */

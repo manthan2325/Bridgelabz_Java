@@ -1,7 +1,13 @@
+/*
+ * Problem: Write a Java program to find the number of rounds an athlete must run.
+ * Run the example and check its output.
+ */
+
 import java.util.Scanner;
 
 public class Athlete_Rounds {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
 
         Scanner sc = new Scanner(System.in);
 

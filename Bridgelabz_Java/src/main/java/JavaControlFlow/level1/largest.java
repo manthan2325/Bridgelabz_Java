@@ -17,6 +17,7 @@ public class largest {
      * Main method to read three integers and print the largest one.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
         int b = sc.nextInt();

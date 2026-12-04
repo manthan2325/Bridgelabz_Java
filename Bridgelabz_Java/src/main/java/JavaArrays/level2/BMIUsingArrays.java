@@ -19,6 +19,7 @@ import java.util.Scanner;
 public class BMIUsingArrays {
     /* Main method to read person measurements, compute BMI and status, and display results */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter number of persons: ");

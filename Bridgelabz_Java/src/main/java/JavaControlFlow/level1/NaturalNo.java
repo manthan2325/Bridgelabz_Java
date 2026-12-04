@@ -17,6 +17,7 @@ public class NaturalNo {
      * Main method to validate a natural number and compute the sum up to n.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int sum = 0;

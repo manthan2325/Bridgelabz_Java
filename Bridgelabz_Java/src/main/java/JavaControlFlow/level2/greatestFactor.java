@@ -20,6 +20,7 @@ public class greatestFactor {
      * other than itself.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         /* Read target number and initialize greatestFactor */
