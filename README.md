@@ -12,6 +12,26 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 
 | Date | What I Have Done | What I Will Do | Issues Faced |
 | --- | --- | --- | --- |
+| 04-12-2026 | Read the basics of Python exception handling. | Revise these Python topics after my exams. | None |
+| 03-12-2026 | Read about Python classes and objects. | Go through basic exception handling. | I could only study for a short time because of end-sem exams. |
+| 02-12-2026 | Tried a few simple Python comprehensions. | Read about classes and objects. | None |
+| 01-12-2026 | Looked at Python dictionaries and sets. | Try simple comprehensions. | I did not get much time because my end-sem exams were going on. |
+| 30-11-2026 | Revised Python lists and tuples briefly. | Look at dictionaries and sets. | None |
+| 28-11-2026 | Revised the Fundoo frontend and started Python syntax and lists. | Practise tuples, dictionaries and sets. | Python syntax felt different from Java. |
+| 27-11-2026 | Worked on the Fundoo Notes frontend and connected React screens to backend APIs. | Continue the frontend and start Python basics. | I had to check the data passed between components. |
+| 26-11-2026 | Studied React Table, React Grid and jQuery Grid basics. | Practise React in the Fundoo Notes frontend. | None |
+| 25-11-2026 | Used conditional rendering and Bootstrap in React. Read about higher-order components. | Look at React Table and grid examples. | Higher-order components took a second example to understand. |
+| 24-11-2026 | Practised props, state and component updates. Read about the Virtual DOM. | Learn conditional rendering and Bootstrap. | I had to revise when a component renders again. |
+| 23-11-2026 | Started React and made small components using props. | Study state and the Virtual DOM. | I sometimes forgot where props were coming from. |
+| 21-11-2026 | Practised forEach, functions and JavaScript programming problems. | Start React components and props. | Arrow function syntax still needs practice. |
+| 20-11-2026 | Worked with JavaScript arrays, objects and arrow functions. | Practise forEach and more JavaScript problems. | None |
+| 19-11-2026 | Practised JavaScript basics and changing page elements through the DOM. | Revise arrays, objects and functions. | I mixed up a few DOM selectors. |
+| 18-11-2026 | Studied CSS Flexbox and media queries and made a simple page layout. | Practise the DOM and JavaScript basics. | Getting the layout to fit smaller screens took time. |
+| 17-11-2026 | Practised HTML page structure, forms and common elements. | Study CSS layouts and media queries. | I forgot a few form attributes. |
+| 16-11-2026 | Revised the backend project flow and started HTML basics. | Practise HTML forms and page structure. | None |
+| 14-11-2026 | Worked on the Hospital Management project using Spring Boot and JPA. | Revise backend topics and start HTML. | I spent time fixing request validation. |
+| 13-11-2026 | Revised JWT, role-based access and basic API security for the review. | Use these concepts in the Hospital Management project. | None |
+| 12-11-2026 | Studied AOP and revised JPA repository queries. | Revise JWT, roles and API security. | I needed another example to understand advice. |
 | 11-11-2026 | Completed the Factory Robot Hazard Control Project. | Start working on the OceanFleet App | I was mainly getting confused with the junit code. |
 | 06-11-2026 | Started  Solving Projects on Factory Robot Hazard Control App | Complete the Project Factory Robot Hazard Control | Some concepts were weak so was learning while building |
 | 05-11-2026 | Revised the TomCat Servlet and Solved some questions on it | Revise the Tomcat Servelets in more depth. | Tomcat Servlet using manual configuration is more confusing. |
