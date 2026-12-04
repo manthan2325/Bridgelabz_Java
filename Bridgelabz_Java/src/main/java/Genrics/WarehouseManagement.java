@@ -1,3 +1,8 @@
+/*
+ * Problem: Build a Warehouse Management example using Java generics.
+ * Run the example and check its output.
+ */
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -64,6 +69,7 @@ public class WarehouseManagement {
         }
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
 
         Storage<Electronics> st = new Storage<>();
         Storage<Groceries> gs = new Storage<>();

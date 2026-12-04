@@ -1,3 +1,8 @@
+/*
+ * Problem: Solve the Merge Maps problem using a Java collection.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 public class MergeMaps {
@@ -19,6 +24,7 @@ public class MergeMaps {
     }
 
     public static void main(String[] args) {
+        // Go through the values one by one.
         Map<String, Integer> map1 = new HashMap<>();
         map1.put("A", 1);
         map1.put("B", 2);

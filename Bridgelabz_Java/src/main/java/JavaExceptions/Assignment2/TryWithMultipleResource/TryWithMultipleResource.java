@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Try With Multiple Resource can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment2.TryWithMultipleResource;
 
 
@@ -9,6 +14,7 @@ import java.io.IOException;
 
 public class TryWithMultipleResource {
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         try (
             BufferedReader reader1 =
                 new BufferedReader(new FileReader("file1.txt"));

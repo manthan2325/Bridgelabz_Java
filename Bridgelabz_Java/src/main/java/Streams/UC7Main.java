@@ -1,3 +1,8 @@
+/*
+ * Problem: Process UC7Main data using Java streams.
+ * Run the example and check its output.
+ */
+
 package main.java.Streams;
 /*
 Check for duplicates
@@ -6,6 +11,7 @@ Date: 29/10/2026
 */
 public class UC7Main {
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         AddressBook book = new AddressBook("Friends"); //creating a address book
 
         Contact c1 = new Contact(

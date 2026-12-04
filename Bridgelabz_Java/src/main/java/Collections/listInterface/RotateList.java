@@ -1,3 +1,8 @@
+/*
+ * Problem: Solve the Rotate List problem using a Java collection.
+ * Run the example and check its output.
+ */
+
 package main.java.Collections.listInterface;
 import java.util.*;
 
@@ -22,6 +27,7 @@ public class RotateList {
         reverse(arr,n-k,n-1);
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         List<Integer> arr = new ArrayList<>(Arrays.asList(1,2,3,4,5));
         int k = 2;
         rotate(arr,k);

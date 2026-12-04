@@ -10,6 +10,7 @@ import java.util.*;
 
 public class UC12Main {
     public static void main(String[] args) {
+        // Process the values using a stream.
         AddressBook book = new AddressBook("Friends");
 
         book.addContact(new Contact(

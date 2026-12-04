@@ -1,8 +1,14 @@
+/*
+ * Problem: Validate UC9Email Regex using a regular expression.
+ * Run the example and check its output.
+ */
+
 
 import java.util.regex.Pattern;
 
 public class UC9EmailRegex {
     public static void main(String[] args) {
+        // Go through the values one by one.
 
         String regex =
                 "^[A-Za-z0-9]+([._+-][A-Za-z0-9]+)*@"

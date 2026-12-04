@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Exception Propogation can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment1;
 
 import java.io.*;
@@ -14,6 +19,7 @@ public class ExceptionPropogation {
     }
 
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         try {
             method2();
 

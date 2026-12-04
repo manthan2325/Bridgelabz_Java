@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Try With Resource can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment2.TryWithResource;
 
 
@@ -29,6 +34,7 @@ class FileProcessor {
 
 public class TryWithResource {
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         FileProcessor processor = new FileProcessor();
 
         List<String> files = Arrays.asList(

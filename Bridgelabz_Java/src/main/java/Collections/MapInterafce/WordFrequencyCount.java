@@ -1,9 +1,15 @@
+/*
+ * Problem: Solve the Word Frequency Count problem using a Java collection.
+ * Run the example and check its output.
+ */
+
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.util.*;
 
 public class WordFrequencyCount {
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         String filename = "input.txt";
         Map<String,Integer> wordcount = new HashMap<>();
         try(BufferedReader br = new BufferedReader(new FileReader(filename))){

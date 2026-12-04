@@ -1,7 +1,13 @@
+/*
+ * Problem: Solve the Keyhighest Value problem using a Java collection.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 public class KeyhighestValue {
     public static void main(String[] args) {
+        // Go through the values one by one.
         Map<Integer,Integer> map = new HashMap<>();
         List<Integer> arr = new ArrayList<>(Arrays.asList(1,2,2,4,4,4,5,3));
         int n = arr.size();

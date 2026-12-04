@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Rethrowing Exceptions can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment2.RethrowingExceptions;
 
 import java.io.*;
@@ -20,6 +25,7 @@ public class RethrowingExceptions {
     }
 
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         try {
             int result = calculate(10, 0);
             System.out.println("Result: " + result);

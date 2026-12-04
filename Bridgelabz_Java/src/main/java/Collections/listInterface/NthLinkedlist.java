@@ -1,3 +1,8 @@
+/*
+ * Problem: Solve the Nth Linkedlist problem using a Java collection.
+ * Run the example and check its output.
+ */
+
 package main.java.Collections.listInterface;
 import java.util.*;
 
@@ -20,6 +25,7 @@ public class NthLinkedlist {
         return result;
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         List<Integer> arr = new LinkedList<>();
         arr.add(1);
         arr.add(2);

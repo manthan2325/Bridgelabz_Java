@@ -1,9 +1,15 @@
+/*
+ * Problem: Process Address Book data using Java streams.
+ * Run the example and check its output.
+ */
+
 package main.java.Streams;
 
 import java.util.ArrayList;
 import java.util.List;
 
 public class AddressBook {
+    // Process the values using a stream.
     private String name;
     private List<Contact> contacts = new ArrayList<>();
 

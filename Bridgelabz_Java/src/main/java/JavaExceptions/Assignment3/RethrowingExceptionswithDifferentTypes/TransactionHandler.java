@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Transaction Handler can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment3.RethrowingExceptionswithDifferentTypes;
 
 class TransactionException extends Exception {
@@ -47,6 +52,7 @@ public class TransactionHandler {
     }
 
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         TransactionHandler handler = new TransactionHandler();
 
         try {

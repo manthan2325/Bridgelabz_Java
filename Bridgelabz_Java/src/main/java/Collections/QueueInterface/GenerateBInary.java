@@ -1,3 +1,8 @@
+/*
+ * Problem: Solve the Generate BInary problem using a Java collection.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 public class GenerateBInary {
@@ -17,6 +22,7 @@ public class GenerateBInary {
         return arr;
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         int n = 5;
         System.out.println(generate(5));        
     }

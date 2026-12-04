@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Combining Resourceswith Custom Cleanup can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment3.CombiningResourceswithCustomCleanup;
 
 

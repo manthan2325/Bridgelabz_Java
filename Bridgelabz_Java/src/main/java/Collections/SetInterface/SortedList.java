@@ -1,3 +1,8 @@
+/*
+ * Problem: Solve the Sorted List problem using a Java collection.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 public class SortedList {
@@ -7,6 +12,7 @@ public class SortedList {
         return arr;
     }
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         Set<Integer> st = new HashSet<>(Arrays.asList(4,3,2,1));
         System.out.println("Sorted list is : " + sortedlist(st));
     }

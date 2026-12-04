@@ -1,3 +1,8 @@
+/*
+ * Problem: Solve the Hospital Triage System problem using a Java collection.
+ * Run the example and check its output.
+ */
+
 
 import java.util.*;
 

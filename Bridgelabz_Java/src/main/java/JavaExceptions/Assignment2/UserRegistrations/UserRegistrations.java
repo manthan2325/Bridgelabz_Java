@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how User Registrations can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment2.UserRegistrations;
 
 
@@ -48,6 +53,7 @@ class UserService {
 
 public class UserRegistrations {
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         UserService service = new UserService();
 
         try {

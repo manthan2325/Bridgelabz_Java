@@ -1,3 +1,8 @@
+/*
+ * Problem: Validate UC3Email with a lambda expression.
+ * Run the example and check its output.
+ */
+
 
 //abc.xyz@bl.co.in
 

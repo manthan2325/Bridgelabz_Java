@@ -1,3 +1,8 @@
+/*
+ * Problem: Process UC11Main data using Java streams.
+ * Run the example and check its output.
+ */
+
 package main.java.Streams;
 
 /*
@@ -17,6 +22,7 @@ import java.util.*;
 
 public class UC11Main {
     public static void main(String[] args) {
+        // Process the values using a stream.
         AddressBook book = new AddressBook("Friends");
 
         book.addContact(new Contact(

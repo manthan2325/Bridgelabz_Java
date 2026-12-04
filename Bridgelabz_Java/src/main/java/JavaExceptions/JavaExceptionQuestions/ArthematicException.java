@@ -1,8 +1,14 @@
+/*
+ * Problem: Demonstrate how Arthematic Exception can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.JavaExceptionQuestions;
 import java.io.*;
 
 public class ArthematicException 
 {
+    // Handle the error and show what happened.
     public static void main (String [] args)
     {
         try

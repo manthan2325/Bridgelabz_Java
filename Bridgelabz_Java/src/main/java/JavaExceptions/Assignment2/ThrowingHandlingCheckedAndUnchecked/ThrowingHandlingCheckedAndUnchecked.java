@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Throwing Handling Checked And Unchecked can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment2.ThrowingHandlingCheckedAndUnchecked;
 
 
@@ -21,6 +26,7 @@ public class ThrowingHandlingCheckedAndUnchecked {
     }
 
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         int[] values = {-5, 0, 10};
 
         for (int value : values) {

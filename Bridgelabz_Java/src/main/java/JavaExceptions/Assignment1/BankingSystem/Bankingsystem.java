@@ -1,5 +1,11 @@
+/*
+ * Problem: Demonstrate how Bankingsystem can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment1.BankingSystem;
 public class Bankingsystem {    public static void main(String[] args) {
+    // Handle the error and show what happened.
         BankAccount account = new BankAccount(5000);
 
         try {

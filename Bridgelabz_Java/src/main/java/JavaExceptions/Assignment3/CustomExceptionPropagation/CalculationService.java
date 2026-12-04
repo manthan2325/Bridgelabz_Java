@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Calculation Service can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment3.CustomExceptionPropagation;
 
 class CalculationException extends Exception {

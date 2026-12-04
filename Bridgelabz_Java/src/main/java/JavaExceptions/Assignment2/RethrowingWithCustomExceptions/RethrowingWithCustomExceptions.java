@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Rethrowing With Custom Exceptions can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment2.RethrowingWithCustomExceptions;
 
 
@@ -33,6 +38,7 @@ class TransactionService {
 
 public class RethrowingWithCustomExceptions {
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         TransactionService service = new TransactionService();
 
         try {

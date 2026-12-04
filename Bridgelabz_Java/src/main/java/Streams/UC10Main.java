@@ -1,3 +1,8 @@
+/*
+ * Problem: Process UC10Main data using Java streams.
+ * Run the example and check its output.
+ */
+
 package main.java.Streams;
 /*
 Ability to get number
@@ -16,6 +21,7 @@ import java.util.stream.*;
 
 public class UC10Main {
     public static void main(String[] args) {
+        // Process the values using a stream.
         AddressBook book = new AddressBook("Friends");
 
         book.addContact(new Contact(

@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Throwand Throws can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment1;
 
 public class ThrowandThrows {
@@ -14,6 +19,7 @@ public class ThrowandThrows {
     }
 
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         try {
             double interest = calculateInterest(10000, 5, 2);
             System.out.println("Interest: " + interest);

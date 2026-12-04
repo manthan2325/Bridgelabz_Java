@@ -1,3 +1,8 @@
+/*
+ * Problem: Validate UC6Uppercase using a regular expression.
+ * Run the example and check its output.
+ */
+
 
 /*
 UC 6 - Validate Password
@@ -14,6 +19,7 @@ import java.util.regex.Pattern;
 
 public class UC6Uppercase {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter password: ");

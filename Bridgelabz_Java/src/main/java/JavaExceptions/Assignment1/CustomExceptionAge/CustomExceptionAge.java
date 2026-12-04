@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Custom Exception Age can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment1.CustomExceptionAge;
 
 
@@ -17,6 +22,7 @@ public class CustomExceptionAge {
     }
 
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         try (Scanner sc = new Scanner(System.in)) {
             System.out.print("Enter age: ");
             int age = sc.nextInt();

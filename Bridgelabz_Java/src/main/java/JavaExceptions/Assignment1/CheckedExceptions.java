@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Checked Exceptions can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment1;
 
 
@@ -7,6 +12,7 @@ import java.io.IOException;
 
 public class CheckedExceptions {
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         try (BufferedReader reader =
                  new BufferedReader(new FileReader("data.txt"))) {
 

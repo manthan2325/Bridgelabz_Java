@@ -1,6 +1,12 @@
+/*
+ * Problem: Demonstrate how Number Format Exce can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.JavaExceptionQuestions;
 public class NumberFormatExce {
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         String input = "Asher";
 
         try {

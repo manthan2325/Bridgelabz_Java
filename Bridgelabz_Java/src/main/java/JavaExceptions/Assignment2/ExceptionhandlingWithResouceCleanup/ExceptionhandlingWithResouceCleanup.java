@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Exceptionhandling With Resouce Cleanup can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment2.ExceptionhandlingWithResouceCleanup;
 
 
@@ -18,6 +23,7 @@ class MyConnection {
 
 public class ExceptionhandlingWithResouceCleanup {
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         MyConnection connection = new MyConnection();
 
         try {

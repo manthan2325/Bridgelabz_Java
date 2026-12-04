@@ -1,3 +1,8 @@
+/*
+ * Problem: Solve the Union Intersection problem using a Java collection.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 public class UnionIntersection {
@@ -12,6 +17,7 @@ public class UnionIntersection {
         return result;
     }
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         
         Set<Integer> s1 = new HashSet<>(Arrays.asList(1,2,3));
         Set<Integer> s2 = new HashSet<>(Arrays.asList(3,4,5));

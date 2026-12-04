@@ -1,3 +1,8 @@
+/*
+ * Problem: Process Contact data using Java streams.
+ * Run the example and check its output.
+ */
+
 package main.java.Streams;
 
 import java.util.Objects;

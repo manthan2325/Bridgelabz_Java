@@ -1,3 +1,8 @@
+/*
+ * Problem: Demonstrate how Finallyblock can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.Assignment1;
 
 
@@ -6,6 +11,7 @@ import java.util.InputMismatchException;
 
 public class Finallyblock {
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         try (Scanner sc = new Scanner(System.in)) {
             System.out.print("Enter numerator: ");
             int a = sc.nextInt();

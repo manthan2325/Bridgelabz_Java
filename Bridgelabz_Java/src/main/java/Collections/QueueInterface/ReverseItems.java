@@ -1,3 +1,8 @@
+/*
+ * Problem: Solve the Reverse Items problem using a Java collection.
+ * Run the example and check its output.
+ */
+
 import java.util.*;
 
 public class ReverseItems {
@@ -10,6 +15,7 @@ public class ReverseItems {
         q.add(front);
     }
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         Queue<Integer> q = new LinkedList<>();
         q.offer(10);
         q.offer(20);

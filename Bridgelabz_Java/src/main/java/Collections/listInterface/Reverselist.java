@@ -1,3 +1,8 @@
+/*
+ * Problem: Solve the Reverselist problem using a Java collection.
+ * Run the example and check its output.
+ */
+
 package main.java.Collections.listInterface;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -18,6 +23,7 @@ public class Reverselist{
         }
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         List<Integer> arr = new ArrayList<>( Arrays.asList(1, 2, 3, 4, 5));
         List<Integer> temp = new LinkedList<>( Arrays.asList(1, 2, 3, 4, 5));
 

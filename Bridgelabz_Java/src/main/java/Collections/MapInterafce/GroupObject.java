@@ -1,4 +1,9 @@
 /*
+ * Problem: Solve the Group Object problem using a Java collection.
+ * Run the example and check its output.
+ */
+
+/*
 Group Objects by Property
 Given a list of Employee objects, group them by their department using a Map<Department, List<Employee>>.
 Example:
@@ -13,6 +18,7 @@ import java.util.List;
 import java.util.Map;
 
 class Employee {
+    // Go through the values one by one.
     private String name;
     private String department;
     public Employee(String name, String department) { //constructor

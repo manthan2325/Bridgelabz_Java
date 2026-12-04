@@ -1,7 +1,13 @@
+/*
+ * Problem: Demonstrate how Custom Excetption2 can be handled with Java exceptions.
+ * Run the example and check its output.
+ */
+
 package JavaExceptions.CustomExceptions.CustomException2;
 import java.io.*;
 public class CustomExcetption2 
 {
+    // Handle the error and show what happened.
     
     static void MA() throws IOException
     {
