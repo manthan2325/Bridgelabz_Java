@@ -40,6 +40,7 @@ public class SlidingWindowMaximum_ {
         return result;
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {1, 3, -1, -3, 5, 3, 6, 7};
         int k = 3;
 

@@ -18,6 +18,7 @@ public class BubbleSort {
  * Sorts an array using the Bubble Sort algorithm.
  */
     public static void main(String[] args) {
+        // Go through the values one by one.
         
         int[] arr = {5,3,1,8,4};
         int n = arr.length;

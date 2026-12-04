@@ -42,6 +42,7 @@ public class DeleteNodeByKey {
         System.out.println();
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         DeleteNodeByKey list = new DeleteNodeByKey();
         list.insertAtEndLocal(10);
         list.insertAtEndLocal(20);

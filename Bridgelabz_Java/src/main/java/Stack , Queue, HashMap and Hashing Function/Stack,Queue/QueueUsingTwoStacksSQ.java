@@ -33,6 +33,7 @@ public class QueueUsingTwoStacksSQ {
         }
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         QueueTwoStacks q = new QueueTwoStacks();
         q.enqueue(10);
         q.enqueue(20);

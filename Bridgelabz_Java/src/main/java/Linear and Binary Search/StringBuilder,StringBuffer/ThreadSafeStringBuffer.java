@@ -19,6 +19,7 @@ public class ThreadSafeStringBuffer {
      * Suitable for multi-threaded string building where StringBuilder is not safe.
      */
     public static void main(String[] args) throws InterruptedException {
+        // Run the task and observe the thread output.
         StringBuffer buffer = new StringBuffer();
         Thread t1 = new Thread(() -> {
             synchronized (buffer) {

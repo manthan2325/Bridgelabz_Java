@@ -44,6 +44,7 @@ public class QuickSortArray {
         return i + 1;
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {10, 7, 8, 9, 1, 5};
         quickSort(arr, 0, arr.length - 1);
         System.out.println("Sorted array: " + Arrays.toString(arr));

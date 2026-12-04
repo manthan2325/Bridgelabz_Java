@@ -31,6 +31,7 @@ public class PeakElementBinarySearch {
         return low;
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         int[] arr = {1, 3, 20, 4, 1, 0};
         int peakIndex = findPeak(arr);
         System.out.println("A peak element is " + arr[peakIndex] + " at index : " + peakIndex);

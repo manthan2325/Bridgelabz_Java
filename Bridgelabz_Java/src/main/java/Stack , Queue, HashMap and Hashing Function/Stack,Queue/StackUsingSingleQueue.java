@@ -41,6 +41,7 @@ public class StackUsingSingleQueue {
         }
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         StackUsingQueue s = new StackUsingQueue();
         s.push(10);
         s.push(20);

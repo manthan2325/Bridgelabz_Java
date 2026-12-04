@@ -21,6 +21,7 @@ public class ReadFileLineByLine {
      * Prints every line of the file to the console.
      */
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         String fileName = "data.txt";
         try (BufferedReader br = new BufferedReader(new FileReader(fileName))) {
             String line;

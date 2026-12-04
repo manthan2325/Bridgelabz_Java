@@ -22,6 +22,7 @@ public class InputStreamReaders {
  * Reads character data from a file using InputStreamReader.
  */
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         try (
             BufferedReader br = new BufferedReader(
                 new InputStreamReader(System.in)

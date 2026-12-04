@@ -22,6 +22,7 @@ public class CountWordsInFile {
      * Closing the scanner releases the underlying file handle.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         String fileName = "data.txt";
         int wordCount = 0;
         try (Scanner sc = new Scanner(new File(fileName))) {

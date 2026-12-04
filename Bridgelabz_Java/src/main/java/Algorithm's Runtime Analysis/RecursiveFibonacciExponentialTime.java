@@ -25,6 +25,7 @@ public class RecursiveFibonacciExponentialTime {
         return fib(n - 1) + fib(n - 2);
     }
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         int n = 10;
         long start = System.nanoTime();
         int result = fib(n);

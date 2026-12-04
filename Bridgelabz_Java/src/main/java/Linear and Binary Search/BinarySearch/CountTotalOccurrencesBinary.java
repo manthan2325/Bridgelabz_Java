@@ -39,6 +39,7 @@ public class CountTotalOccurrencesBinary {
         return ans;
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         int[] arr = {1, 2, 2, 2, 3, 4};
         int target = 2;
         int f = first(arr, target), l = last(arr, target);

@@ -21,6 +21,7 @@ public class HandleFileNotFoundException {
      * Program execution continues normally after the exception is caught.
      */
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         String fileName = "nonexistent.txt";
         try (BufferedReader br = new BufferedReader(new FileReader(fileName))) {
             String line;

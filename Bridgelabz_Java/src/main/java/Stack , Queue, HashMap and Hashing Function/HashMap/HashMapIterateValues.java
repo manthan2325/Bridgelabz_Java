@@ -22,6 +22,7 @@ public class HashMapIterateValues {
      * Iteration order is not guaranteed because HashMap is unordered.
      */
     public static void main(String[] args) {
+        // Go through the values one by one.
         HashMap<String, Integer> map = new HashMap<>();
         map.put("A", 10);
         map.put("B", 20);

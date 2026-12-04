@@ -19,6 +19,7 @@ public class ArraySumLinearTime {
      * As the input size n grows, the runtime grows proportionally to n.
      */
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {10, 20, 30, 40, 50};
         int sum = 0;
         int n = arr.length;

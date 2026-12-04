@@ -32,6 +32,7 @@ public class FloorOfTarget {
         return ans;
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         int[] arr = {1, 3, 8, 10, 15};
         int target = 12;
         int index = floor(arr, target);

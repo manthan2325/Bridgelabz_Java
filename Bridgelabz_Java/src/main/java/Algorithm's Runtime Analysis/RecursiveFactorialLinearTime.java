@@ -25,6 +25,7 @@ public class RecursiveFactorialLinearTime {
         return n * fact(n - 1);
     }
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         int n = 5;
         int result = fact(n);
         System.out.println("Factorial of " + n + " = " + result);

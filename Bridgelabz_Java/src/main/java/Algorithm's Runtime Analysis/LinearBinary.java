@@ -44,6 +44,7 @@ public class LinearBinary {
       return -1;
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
       int[] arr = {1,3,4,6,8,9};
       int target = 6;
 

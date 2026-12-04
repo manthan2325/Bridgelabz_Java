@@ -21,6 +21,7 @@ public class LinearVsNestedLoopTimeComparison {
      * The difference becomes significant as the input size n increases.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter input size n : ");
         int n = sc.nextInt();

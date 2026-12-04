@@ -21,6 +21,7 @@ public class HashMapContainsKeyContainsValue {
      * containsKey is average O(1); containsValue may scan values, O(n) in the worst case.
      */
     public static void main(String[] args) {
+        // Store each value with its matching key.
         HashMap<String, Integer> map = new HashMap<>();
         map.put("A", 1);
         map.put("B", 2);

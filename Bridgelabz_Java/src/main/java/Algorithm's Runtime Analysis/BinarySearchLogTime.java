@@ -19,6 +19,7 @@ public class BinarySearchLogTime {
      * The number of steps grows logarithmically with the input size n.
      */
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         int[] arr = {2, 5, 8, 12, 16, 23, 38, 45, 56};
         int target = 23;
         int low = 0, high = arr.length - 1, steps = 0;

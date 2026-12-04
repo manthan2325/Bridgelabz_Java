@@ -18,6 +18,7 @@ public class InsertionSort {
  * Sorts an array using the Insertion Sort algorithm.
  */
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {5,3,2,4,1};
         int n = arr.length;
         for(int i=1;i<n;i++){

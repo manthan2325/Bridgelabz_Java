@@ -22,6 +22,7 @@ public class HashMapIterateKeys {
      * Since HashMap is not ordered, keys may appear in any order across runs.
      */
     public static void main(String[] args) {
+        // Go through the values one by one.
         HashMap<String, Integer> map = new HashMap<>();
         map.put("Red", 1);
         map.put("Green", 2);

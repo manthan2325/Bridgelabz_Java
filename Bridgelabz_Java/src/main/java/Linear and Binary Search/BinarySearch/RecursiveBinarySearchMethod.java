@@ -32,6 +32,7 @@ public class RecursiveBinarySearchMethod {
         }
     }
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         int[] arr = {5, 10, 15, 20, 25, 30};
         int target = 20;
         int index = search(arr, target, 0, arr.length - 1);

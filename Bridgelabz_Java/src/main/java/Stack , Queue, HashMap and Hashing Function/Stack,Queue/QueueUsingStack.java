@@ -52,6 +52,7 @@ class QueueUsingStack{
         return st2.peek();
     }
     public static void main(String[] args){
+        // Repeat until the condition changes.
         QueueUsingStack q = new QueueUsingStack();
 
         q.enqueue(1);

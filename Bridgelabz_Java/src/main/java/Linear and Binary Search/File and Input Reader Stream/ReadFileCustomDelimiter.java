@@ -22,6 +22,7 @@ public class ReadFileCustomDelimiter {
      * Demonstrates flexible token-based reading of a text file.
      */
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         String fileName = "data.txt";
         try (Scanner sc = new Scanner(new File(fileName))) {
             sc.useDelimiter(",");

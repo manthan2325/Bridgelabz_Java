@@ -19,6 +19,7 @@ public class DeleteRangeStringBuilder {
      * Effectively removes a substring in one operation on the mutable buffer.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         StringBuilder sb = new StringBuilder("Hello World");
         sb.delete(5, 11);
         System.out.println("After delete(5, 11) : " + sb);

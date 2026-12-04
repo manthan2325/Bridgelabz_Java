@@ -19,6 +19,7 @@ public class Sorted2DMatrixSearch {
      * Efficient O(m + n) search for a matrix sorted row-wise and column-wise.
      */
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         int[][] matrix = {
             {1, 4, 7},
             {2, 5, 8},

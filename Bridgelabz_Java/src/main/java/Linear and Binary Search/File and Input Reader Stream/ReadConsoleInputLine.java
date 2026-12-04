@@ -21,6 +21,7 @@ public class ReadConsoleInputLine {
      * The entered text is echoed back to the console.
      */
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         try (BufferedReader br = new BufferedReader(new InputStreamReader(System.in))) {
             System.out.print("Enter your name: ");
             String name = br.readLine();

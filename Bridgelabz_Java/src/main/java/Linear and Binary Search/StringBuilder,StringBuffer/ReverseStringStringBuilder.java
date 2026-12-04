@@ -19,6 +19,7 @@ public class ReverseStringStringBuilder {
      * Prints the reversed form of the original input.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         String input = "OpenCode";
         StringBuilder sb = new StringBuilder(input);
         sb.reverse();

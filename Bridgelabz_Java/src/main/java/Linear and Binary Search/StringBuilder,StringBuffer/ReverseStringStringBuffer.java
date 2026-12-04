@@ -19,6 +19,7 @@ public class ReverseStringStringBuffer {
      * Prints the reversed form of the original input string.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         String input = "Bridgelabz";
         StringBuffer sb = new StringBuffer(input);
         sb.reverse();

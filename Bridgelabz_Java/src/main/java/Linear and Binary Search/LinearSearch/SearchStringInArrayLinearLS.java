@@ -19,6 +19,7 @@ public class SearchStringInArrayLinearLS {
      * Works on unsorted String arrays too.
      */
     public static void main(String[] args) {
+        // Go through the values one by one.
         String[] fruits = {"apple", "banana", "mango", "orange", "grape"};
         String target = "mango";
         int index = -1;

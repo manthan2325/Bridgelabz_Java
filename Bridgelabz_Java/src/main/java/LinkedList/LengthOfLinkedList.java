@@ -42,6 +42,7 @@ public class LengthOfLinkedList {
         return count;
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         LengthOfLinkedList list = new LengthOfLinkedList();
         list.insertAtEnd(1);
         list.insertAtEnd(2);

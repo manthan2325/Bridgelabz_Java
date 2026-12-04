@@ -21,6 +21,7 @@ public class ArraysSortPrimitives {
      * Arrays.toString() formats the array for printing.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         int[] arr = {5, 3, 8, 1, 9, 2};
         Arrays.sort(arr);
         System.out.println("Sorted array: " + Arrays.toString(arr));

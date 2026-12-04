@@ -33,6 +33,7 @@ public class BasicBinarySearchIndex {
         return -1;
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         int[] arr = {10, 20, 30, 40, 50, 60, 70};
         int target = 40;
         int index = search(arr, target);

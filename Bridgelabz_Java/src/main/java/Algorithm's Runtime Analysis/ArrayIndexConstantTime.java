@@ -19,6 +19,7 @@ public class ArrayIndexConstantTime {
      * The runtime does not change with the input size n.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         int[] arr = {100, 200, 300, 400, 500};
         int index = 2;
         int value = arr[index];

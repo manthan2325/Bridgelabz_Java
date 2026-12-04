@@ -21,6 +21,7 @@ public class HashMapSizeEmptyClear {
      * clear() removes all mappings, after which size() is 0 and isEmpty() is true.
      */
     public static void main(String[] args) {
+        // Store each value with its matching key.
         HashMap<String, Integer> map = new HashMap<>();
         map.put("X", 10);
         map.put("Y", 20);

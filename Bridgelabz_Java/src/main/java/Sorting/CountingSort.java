@@ -45,6 +45,7 @@ public class CountingSort {
         }
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {14,10,12,14,11,12,10,18};
 
         countingsort(arr);

@@ -48,6 +48,7 @@ public class ReverseSinglyLinkedList {
         System.out.println();
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         ReverseSinglyLinkedList list = new ReverseSinglyLinkedList();
         list.insertAtEnd(10);
         list.insertAtEnd(20);

@@ -23,6 +23,7 @@ public class CountElementFrequencyHashMap {
      * O(n) time and O(k) space where k is the number of distinct elements.
      */
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {1, 2, 2, 3, 1, 4, 2};
         HashMap<Integer, Integer> freq = new HashMap<>();
         for (int v : arr) {

@@ -29,6 +29,7 @@ public class LinearSearchIndexOrMinusOne {
         return -1;
     }
     public static void main(String[] args) {
+        // Read the input before working out the answer.
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter array size n : ");
         int n = sc.nextInt();

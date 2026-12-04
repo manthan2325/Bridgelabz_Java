@@ -23,6 +23,7 @@ public class FirstNonRepeatingCharQueue {
      * Each character enters and leaves the queue at most once, giving amortized O(1) per character.
      */
     public static void main(String[] args) {
+        // Go through the values one by one.
         String stream = "aabcddcef";
         int[] freq = new int[256];
         Queue<Character> q = new LinkedList<>();

@@ -19,6 +19,7 @@ public class ReplaceSubstringStringBuilder {
      * Useful for targeted edits inside a mutable string buffer.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         StringBuilder sb = new StringBuilder("I like Java");
         sb.replace(7, 10, "Python");
         System.out.println("Modified : " + sb);

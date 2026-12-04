@@ -15,6 +15,7 @@ Approach: Linear search over String array using equals comparison; O(n).
 public class SpecificWord
 {
 	public static void main(String[] args) {
+	    // Go through the values one by one.
 	    String[] s = {"My name is Manthan","My name is Rohan","My name is Aditya","My name is Akanksha"};
 	    String target = "Rohan";
 	    int n = s.length;

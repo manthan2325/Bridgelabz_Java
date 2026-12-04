@@ -44,6 +44,7 @@ public class CircularQueueArray {
         }
     }
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         CircularQueue q = new CircularQueue(3);
         q.enqueue(1);
         q.enqueue(2);

@@ -21,6 +21,7 @@ public class CountFileLines {
      * Prints the total number of lines present in the file.
      */
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         String fileName = "data.txt";
         int lineCount = 0;
         try (BufferedReader br = new BufferedReader(new FileReader(fileName))) {

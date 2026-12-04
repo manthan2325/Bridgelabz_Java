@@ -46,6 +46,7 @@ public class SinglyLinkedListInsertEnd {
         System.out.println();
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         SinglyLinkedListInsertEnd list = new SinglyLinkedListInsertEnd();
         list.insertAtEnd(10);
         list.insertAtEnd(20);

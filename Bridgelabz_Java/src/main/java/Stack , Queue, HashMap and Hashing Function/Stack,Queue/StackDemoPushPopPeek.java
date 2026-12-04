@@ -22,6 +22,7 @@ public class StackDemoPushPopPeek {
      * Each runs in O(1) time.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         Stack<String> stack = new Stack<>();
         stack.push("First");
         stack.push("Second");

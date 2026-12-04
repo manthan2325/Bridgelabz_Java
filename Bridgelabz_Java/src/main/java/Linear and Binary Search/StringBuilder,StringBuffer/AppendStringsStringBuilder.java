@@ -19,6 +19,7 @@ public class AppendStringsStringBuilder {
      * toString() produces the final immutable String.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         StringBuilder sb = new StringBuilder();
         sb.append("Hello ");
         sb.append("Bridgelabz ");

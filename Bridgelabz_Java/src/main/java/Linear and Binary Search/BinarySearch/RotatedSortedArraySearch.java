@@ -42,6 +42,7 @@ public class RotatedSortedArraySearch {
         return -1;
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         int[] arr = {4, 5, 6, 7, 0, 1, 2};
         int target = 0;
         int index = search(arr, target);

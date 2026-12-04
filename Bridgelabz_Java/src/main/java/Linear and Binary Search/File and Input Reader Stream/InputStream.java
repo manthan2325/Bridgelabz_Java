@@ -22,6 +22,7 @@ public class InputStream {
  * Reads raw bytes from a file using FileInputStream.
  */
     public static void main(String[] args){
+        // Handle the error and show what happened.
         try(BufferedReader br = new BufferedReader(
             new InputStreamReader(
                 new FileInputStream("data.txt"),

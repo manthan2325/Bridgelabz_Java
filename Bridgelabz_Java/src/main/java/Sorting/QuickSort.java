@@ -45,6 +45,7 @@ public class QuickSort {
         }
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {6,3,5,8,9,7};
         int n = arr.length;
         quicksort(0,n-1,arr);

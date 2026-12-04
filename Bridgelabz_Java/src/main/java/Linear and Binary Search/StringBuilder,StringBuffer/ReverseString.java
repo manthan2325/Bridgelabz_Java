@@ -17,6 +17,7 @@ public class ReverseString{
  * Reverses a string using StringBuffer reverse method.
  */
     public static void main(String[] args){
+        // Use the sample values to show the result.
         StringBuilder sb = new StringBuilder("hello");
         sb.append("World");
         sb.reverse();

@@ -21,6 +21,7 @@ public class HashMapPutGetDemo {
      * Average-case O(1) time for both operations when hash codes distribute well.
      */
     public static void main(String[] args) {
+        // Store each value with its matching key.
         HashMap<String, Integer> map = new HashMap<>();
         map.put("Apple", 100);
         map.put("Banana", 150);

@@ -21,6 +21,7 @@ public class MergeTwoHashMaps {
      * Useful for combining configurations or datasets keyed by the same identifier.
      */
     public static void main(String[] args) {
+        // Store each value with its matching key.
         HashMap<String, Integer> map1 = new HashMap<>();
         map1.put("A", 1);
         map1.put("B", 2);

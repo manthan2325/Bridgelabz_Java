@@ -21,6 +21,7 @@ public class CopyBytesInputOutputStream {
      * Reports the total number of bytes copied after both streams are closed.
      */
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         String source = "data.txt";
         String destination = "datacopy.bin";
         byte[] buffer = new byte[1024];

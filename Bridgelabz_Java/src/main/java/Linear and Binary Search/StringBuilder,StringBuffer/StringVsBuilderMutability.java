@@ -20,6 +20,7 @@ public class StringVsBuilderMutability {
      * This program demonstrates the object-reference difference after modification.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         String str = "Java";
         str = str + " Programming";
         System.out.println("String result : " + str);

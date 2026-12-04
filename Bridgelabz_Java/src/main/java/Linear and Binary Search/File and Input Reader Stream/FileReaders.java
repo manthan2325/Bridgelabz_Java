@@ -20,6 +20,7 @@ public class FileReaders
 	 * Reads and displays file contents using FileReader and BufferedReader.
 	 */
 	public static void main(String[] args) {
+	    // Handle the error and show what happened.
 	    try(BufferedReader br = new BufferedReader(new FileReader("data.txt"))){
 	        String line;
 	        while((line = br.readLine()) != null){

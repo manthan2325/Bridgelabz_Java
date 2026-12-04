@@ -23,6 +23,7 @@ public class QueueDemoAddPollPeek {
      * Each runs in O(1) time.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         Queue<String> queue = new LinkedList<>();
         queue.add("First");
         queue.add("Second");

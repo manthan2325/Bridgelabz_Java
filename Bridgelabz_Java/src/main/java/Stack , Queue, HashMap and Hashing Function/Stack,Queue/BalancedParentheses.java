@@ -33,6 +33,7 @@ public class BalancedParentheses {
         return st.isEmpty();
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         String[] exprs = {"()[]{}", "([)]", "{[]}", "("};
         for (String e : exprs) {
             System.out.println(e + ": " + (isBalanced(e) ? "Balanced" : "Not Balanced"));

@@ -41,6 +41,7 @@ public class MergeSortArray {
         while (j < right.length) arr[k++] = right[j++];
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         int[] arr = {38, 27, 43, 3, 9, 82, 10};
         mergeSort(arr);
         System.out.println("Sorted array: " + Arrays.toString(arr));

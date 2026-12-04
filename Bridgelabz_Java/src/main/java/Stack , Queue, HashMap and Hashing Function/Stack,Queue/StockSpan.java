@@ -41,6 +41,7 @@ class Span{
 public class StockSpan
 {
 	public static void main(String[] args) {
+	    // Go through the values one by one.
 		int[] prices = {100, 80, 60, 70, 60, 75, 85};
         int[] result = new int[prices.length];
         Span s = new Span();

@@ -19,6 +19,7 @@ public class StringBuilderCapacityLength {
      * When content exceeds capacity, the buffer expands automatically, typically by growing.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         StringBuilder sb = new StringBuilder("Hello");
         System.out.println("Initial length : " + sb.length() + ", capacity : " + sb.capacity());
         sb.append(" World, this is a longer string to test capacity growth");

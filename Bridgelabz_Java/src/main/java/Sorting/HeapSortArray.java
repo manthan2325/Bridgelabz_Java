@@ -43,6 +43,7 @@ public class HeapSortArray {
         }
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {12, 11, 13, 5, 6, 7};
         heapSort(arr);
         System.out.println("Sorted array: " + Arrays.toString(arr));

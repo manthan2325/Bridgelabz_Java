@@ -41,6 +41,7 @@ public class SearchValueLinkedList {
         return false;
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         SearchValueLinkedList list = new SearchValueLinkedList();
         list.insertAtEnd(5);
         list.insertAtEnd(15);

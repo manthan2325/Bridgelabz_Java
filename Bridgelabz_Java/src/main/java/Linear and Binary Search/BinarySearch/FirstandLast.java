@@ -49,6 +49,7 @@ public class FirstandLast {
     }
 
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         int[] arr = {1, 2, 2, 3, 4, 5, 6};
         int target = 2;
 

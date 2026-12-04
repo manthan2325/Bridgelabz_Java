@@ -34,6 +34,7 @@ public class CustomObjectHashMapKey {
         @Override public int hashCode() { return Objects.hash(id); }
     }
     public static void main(String[] args) {
+        // Store each value with its matching key.
         HashMap<Student, String> map = new HashMap<>();
         map.put(new Student(1, "Manthan"), "Java");
         System.out.println("Lookup by equal student: " + map.get(new Student(1, "Someone")));

@@ -21,6 +21,7 @@ public class ArraySortLogLinearTime {
      * The runtime grows proportionally to n multiplied by log n.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         int[] arr = {40, 10, 30, 20, 50};
         int[] copy = arr.clone();
         Arrays.sort(copy);

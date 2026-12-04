@@ -19,6 +19,7 @@ public class PlusVsStringBuilderPerformance {
      * For many concatenations, StringBuilder is significantly faster and uses less memory.
      */
     public static void main(String[] args) {
+        // Go through the values one by one.
         int iterations = 50000;
         long start = System.nanoTime();
         String s = "";

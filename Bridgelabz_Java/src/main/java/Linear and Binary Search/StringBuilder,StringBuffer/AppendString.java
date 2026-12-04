@@ -13,6 +13,7 @@ Approach: StringBuilder.append mutates the buffer; efficient string building.
 public class AppendString
 {
 	public static void main(String[] args) {
+	    // Go through the values one by one.
 	    String s = "Hello";
 	    int n = s.length();
 	    StringBuffer sb = new StringBuffer();

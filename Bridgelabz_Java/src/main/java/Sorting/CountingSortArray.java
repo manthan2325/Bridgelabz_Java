@@ -34,6 +34,7 @@ public class CountingSortArray {
         }
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {4, 2, 2, 8, 3, 3, 1};
         countingSort(arr);
         System.out.println("Sorted array: " + Arrays.toString(arr));

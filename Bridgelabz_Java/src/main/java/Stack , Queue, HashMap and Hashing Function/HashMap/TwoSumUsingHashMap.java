@@ -21,6 +21,7 @@ public class TwoSumUsingHashMap {
      * This finds the solution in one pass with O(n) time and O(n) extra space.
      */
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] nums = {2, 7, 11, 15};
         int target = 9;
         HashMap<Integer, Integer> map = new HashMap<>();

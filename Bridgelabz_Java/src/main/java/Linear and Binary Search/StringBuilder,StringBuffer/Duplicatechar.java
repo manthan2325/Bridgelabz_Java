@@ -21,6 +21,7 @@ public class Duplicatechar
 	 * Removes duplicate characters from a string using StringBuilder.
 	 */
 	public static void main(String[] args) {
+	    // Go through the values one by one.
 	    String s = "Hello";
 	    int n = s.length();
 	    StringBuilder sb = new StringBuilder();

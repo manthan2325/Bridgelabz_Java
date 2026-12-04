@@ -21,6 +21,7 @@ public class AppendTextToFile {
      * The file is then read back to confirm the append operation.
      */
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         String fileName = "output.txt";
         String appended = "\nAppended line: Java File I/O practice";
         try (FileWriter fw = new FileWriter(fileName, true)) {

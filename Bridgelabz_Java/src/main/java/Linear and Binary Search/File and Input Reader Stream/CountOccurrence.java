@@ -19,6 +19,7 @@ public class CountOccurrence {
  * Counts how many times a specific word appears in a text file.
  */
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         String target = "the";          // the word to search for
         int count = 0;
 

@@ -15,6 +15,7 @@ Approach: Binary search discards the half that cannot contain a peak; O(log n) t
 public class Peakelement
 {
 	public static void main(String[] args) {
+	    // Repeat until the condition changes.
 	   int[] arr = {3,4,5,1,2};
 	   int n = arr.length;
 	   int low = 0;

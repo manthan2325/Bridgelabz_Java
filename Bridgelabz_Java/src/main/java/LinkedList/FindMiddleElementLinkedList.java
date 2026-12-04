@@ -41,6 +41,7 @@ public class FindMiddleElementLinkedList {
         return slow.data;
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         FindMiddleElementLinkedList list = new FindMiddleElementLinkedList();
         list.insertAtEnd(10);
         list.insertAtEnd(20);

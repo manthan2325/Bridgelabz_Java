@@ -19,6 +19,7 @@ public class BinaryStyleHalvingSearch {
      * The number of iterations grows as the logarithm of the input size n.
      */
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         int[] arr = {5, 15, 25, 35, 45, 55, 65, 75, 85, 95};
         int target = 55;
         int low = 0, high = arr.length - 1, steps = 0;

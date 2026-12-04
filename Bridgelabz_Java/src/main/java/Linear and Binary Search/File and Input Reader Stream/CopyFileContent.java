@@ -21,6 +21,7 @@ public class CopyFileContent {
      * Both streams are closed via try-with-resources after the copy completes.
      */
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         String source = "data.txt";
         String destination = "copy_of_data.txt";
         try (FileReader fr = new FileReader(source);

@@ -34,6 +34,7 @@ public class FirstOccurrenceBinarySearch {
         return ans;
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         int[] arr = {1, 2, 2, 2, 3, 4, 4, 5};
         int target = 2;
         int index = firstOccurrence(arr, target);

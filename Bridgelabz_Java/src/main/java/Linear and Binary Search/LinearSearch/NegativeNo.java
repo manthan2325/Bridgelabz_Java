@@ -23,6 +23,7 @@ import java.io.BufferedReader;
 public class NegativeNo
 {
 	public static void main(String[] args) {
+	    // Go through the values one by one.
 	    int[] arr = {1,0,1,2,4,5,-4,-3};
 	    int n = arr.length;
 	    for(int i=0;i<n;i++){

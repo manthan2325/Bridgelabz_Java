@@ -19,6 +19,7 @@ public class InsertDeleteStringBuilder {
      * Both operations may move characters, costing O(n) in the worst case.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         StringBuilder sb = new StringBuilder("Java");
         sb.insert(4, " Programming");
         System.out.println("After insert : " + sb);

@@ -39,6 +39,7 @@ public class SinglyLinkedListInsertBeginning {
         System.out.println();
     }
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         SinglyLinkedListInsertBeginning list = new SinglyLinkedListInsertBeginning();
         list.insertAtBeginning(30);
         list.insertAtBeginning(20);

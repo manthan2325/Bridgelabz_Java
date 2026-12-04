@@ -37,6 +37,7 @@ public class StockSpanProblem {
         return span;
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] price = {100, 80, 60, 70, 60, 75, 85};
         int[] span = calculateSpan(price);
         System.out.println("Stock spans: " + Arrays.toString(span));

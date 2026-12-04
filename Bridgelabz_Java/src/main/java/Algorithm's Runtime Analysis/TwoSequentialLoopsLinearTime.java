@@ -19,6 +19,7 @@ public class TwoSequentialLoopsLinearTime {
      * Constant factors are ignored, so the overall complexity remains O(n).
      */
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {7, 2, 9, 4, 6};
         int n = arr.length;
         int sum = 0;

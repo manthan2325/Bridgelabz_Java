@@ -43,6 +43,7 @@ public class InsertAtPositionLinkedList {
         System.out.println();
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         InsertAtPositionLinkedList list = new InsertAtPositionLinkedList();
         list.insertAtPosition(10, 1);
         list.insertAtPosition(20, 2);

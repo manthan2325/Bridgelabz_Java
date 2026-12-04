@@ -36,6 +36,7 @@ public class BubbleSortArray {
         }
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {64, 34, 25, 12, 22, 11, 90};
         bubbleSort(arr);
         System.out.println("Sorted array: " + Arrays.toString(arr));

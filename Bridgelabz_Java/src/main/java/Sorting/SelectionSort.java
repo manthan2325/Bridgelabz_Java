@@ -18,6 +18,7 @@ public class SelectionSort {
  * Sorts an array using the Selection Sort algorithm.
  */
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {5,3,1,8,4,2,6,7,9};
         int n  = arr.length;
 

@@ -21,6 +21,7 @@ public class StackEmptyAndSearch {
      * or -1 if the element is absent. Search scans from top to bottom, O(n).
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         Stack<Integer> stack = new Stack<>();
         stack.push(10);
         stack.push(20);

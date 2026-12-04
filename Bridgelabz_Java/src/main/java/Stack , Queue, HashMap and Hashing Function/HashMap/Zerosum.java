@@ -18,6 +18,7 @@ public class Zerosum {
  * Finds a zero-sum subarray using prefix sums and HashMap.
  */
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {1,2,-3,3,-1};
         HashMap<Integer, List<Integer>> map = new HashMap<>();
 

@@ -19,6 +19,7 @@ public class SentinelLinearSearch {
      * Eliminates the per-iteration bounds check for slightly faster searching.
      */
     public static void main(String[] args) {
+        // Repeat until the condition changes.
         int[] arr = {10, 20, 30, 40, 50};
         int target = 30;
         int n = arr.length;

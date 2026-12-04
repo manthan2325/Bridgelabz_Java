@@ -19,6 +19,7 @@ public class NestedLoopPairComparison {
      * The number of operations grows proportionally to n squared.
      */
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {3, 1, 4, 1, 5};
         int n = arr.length;
         int comparisons = 0;

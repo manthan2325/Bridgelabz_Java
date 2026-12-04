@@ -15,6 +15,7 @@ Approach: StringBuilder avoids creating intermediate immutable strings; faster f
 public class TimeTaken
 {
 	public static void main(String[] args) {
+	    // Go through the values one by one.
 	    String s = "a";
 	    int n = 1000000;
 	    StringBuilder sb = new StringBuilder();

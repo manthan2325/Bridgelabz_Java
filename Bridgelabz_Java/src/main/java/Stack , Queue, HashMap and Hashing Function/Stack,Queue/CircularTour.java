@@ -46,6 +46,7 @@ public class CircularTour {
 
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] petrol = {4,6,7,4};
         int[] distance = {6,5,3,5};
 

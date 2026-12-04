@@ -21,6 +21,7 @@ public class SortStringsAlphabetically {
      * Useful for arranging names or words alphabetically.
      */
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         String[] names = {"Bridgelabz", "Apple", "manthan", "Java", "Code"};
         Arrays.sort(names);
         System.out.println("Sorted strings: " + Arrays.toString(names));

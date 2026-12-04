@@ -37,6 +37,7 @@ public class ReverseStackUsingRecursion {
         }
     }
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         Stack<Integer> stack = new Stack<>();
         stack.push(1);
         stack.push(2);

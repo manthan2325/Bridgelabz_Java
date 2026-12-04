@@ -16,6 +16,7 @@ Approach: Binary search identifies the pivot point where rotation occurred; O(lo
 public class Smallestele
 {
 	public static void main(String[] args) {
+	    // Repeat until the condition changes.
 	   int[] arr = {3,4,5,1,2};
 	   int n = arr.length;
 	   int low = 0;

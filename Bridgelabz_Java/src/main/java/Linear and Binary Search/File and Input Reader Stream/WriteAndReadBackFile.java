@@ -21,6 +21,7 @@ public class WriteAndReadBackFile {
      * Demonstrates a simple write-then-read cycle on the filesystem.
      */
     public static void main(String[] args) {
+        // Handle the error and show what happened.
         String fileName = "output.txt";
         String content = "Hello Bridgelabz\nThis is a FileWriter example\nJava File I/O";
         try (FileWriter fw = new FileWriter(fileName)) {

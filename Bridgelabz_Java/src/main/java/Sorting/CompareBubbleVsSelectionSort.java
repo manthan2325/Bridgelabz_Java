@@ -39,6 +39,7 @@ public class CompareBubbleVsSelectionSort {
         }
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] a = {64, 34, 25, 12, 22, 11, 90};
         int[] b = a.clone();
         bubbleSort(a);

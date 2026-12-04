@@ -21,6 +21,7 @@ public class HashMapRemoveEntry {
      * Average-case O(1) time.
      */
     public static void main(String[] args) {
+        // Store each value with its matching key.
         HashMap<String, Integer> map = new HashMap<>();
         map.put("Java", 1);
         map.put("Python", 2);

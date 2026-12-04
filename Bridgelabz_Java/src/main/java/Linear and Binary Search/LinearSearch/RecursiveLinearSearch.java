@@ -28,6 +28,7 @@ public class RecursiveLinearSearch {
         return search(arr, target, index + 1);
     }
     public static void main(String[] args) {
+        // Use the sample values to show the result.
         int[] arr = {7, 14, 21, 28, 35};
         int target = 21;
         int index = search(arr, target, 0);

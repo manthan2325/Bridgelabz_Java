@@ -33,6 +33,7 @@ public class SelectionSortArray {
         }
     }
     public static void main(String[] args) {
+        // Go through the values one by one.
         int[] arr = {64, 25, 12, 22, 11};
         selectionSort(arr);
         System.out.println("Sorted array: " + Arrays.toString(arr));
