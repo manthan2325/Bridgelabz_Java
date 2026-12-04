@@ -1,17 +1,21 @@
 /*
- * Problem 16 - GCR Methods Level 1
- * Program to split the text into words and return the words
- * along with their lengths in a 2D array.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Split Words with Lengths (2D Array) - Java String Level 2
+Program to split text into words using charAt() without length() or split(), and return each word along with its length in a 2D String array.
+Hint => Find string length via charAt(), split words using space indexes, and store each word and its String-converted length in a 2D array.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Splits the input string manually by tracking space indexes, computes each word's length without length(), and stores word-length pairs in a 2D String array.
+
+*/
 
 import java.util.*;
 
 public class Splitwords_Q3 {
 
-    // Method to find String length without using length()
+    /*
+     * Finds the length of a String without using the built-in length() method
+     * by catching StringIndexOutOfBoundsException.
+     */
     public static int findLength(String text) {
 
         int count = 0;
@@ -28,7 +32,10 @@ public class Splitwords_Q3 {
         return count;
     }
 
-    // Method to split text into words using charAt()
+    /*
+     * Splits the input text into words using charAt() by locating space positions
+     * and building each word character by character.
+     */
     public static String[] splitWords(String text) {
 
         int length = findLength(text);
@@ -82,7 +89,10 @@ public class Splitwords_Q3 {
         return words;
     }
 
-    // Method to create 2D array containing word and its length
+    /*
+     * Builds a 2D String array where each row holds a word and its length
+     * converted to a String.
+     */
     public static String[][] getWordsAndLength(String[] words) {
 
         String[][] result = new String[words.length][2];
@@ -100,6 +110,10 @@ public class Splitwords_Q3 {
         return result;
     }
 
+    /*
+     * Main method to read input text, split into words, compute word lengths,
+     * and print the results in a table.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

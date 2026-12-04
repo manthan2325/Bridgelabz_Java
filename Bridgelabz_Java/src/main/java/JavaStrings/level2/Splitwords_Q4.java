@@ -1,33 +1,21 @@
 /*
- * Problem 17 - GCR Methods Level 1
- *
- * Program to split the given text into individual words using the
- * charAt() method without using the built-in split() method.
- *
- * The program also:
- * 1. Finds the length of each word without using the length() method.
- * 2. Stores each word and its length in a 2D String array.
- * 3. Finds the shortest and longest word from the 2D array.
- * 4. Returns the indexes of the shortest and longest words.
- * 5. Displays the shortest and longest words along with their lengths.
- *
- * Hint =>
- * 1. Take user input using Scanner nextLine().
- * 2. Create a method to split the text into words using charAt().
- * 3. Create a method to find the length of a String without using length().
- * 4. Create a 2D String array containing each word and its length.
- * 5. Create a method to find the shortest and longest words and
- *    return their indexes in a 1D integer array.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Shortest and Longest Word Finder - Java String Level 2
+Program to split text into words using charAt(), store words and lengths in a 2D array, and find the shortest and longest words.
+Hint => Split text manually with charAt(), compute word lengths without length(), and return the indexes of the shortest and longest words in a 1D int array.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Splits the input string into words via charAt(), builds a 2D word-length table, and scans the lengths to identify the shortest and longest word indexes.
+
+*/
 
 import java.util.*;
 
 public class Splitwords_Q4 {
 
-    // Method to find String length without using length()
+    /*
+     * Finds the length of a String without using the built-in length() method
+     * by catching StringIndexOutOfBoundsException.
+     */
     public static int findLength(String text) {
 
         int count = 0;
@@ -44,7 +32,10 @@ public class Splitwords_Q4 {
         return count;
     }
 
-    // Method to split text into words using charAt()
+    /*
+     * Splits the input text into words using charAt() by counting spaces,
+     * recording space indexes, and extracting each word.
+     */
     public static String[] splitWords(String text) {
 
         int length = findLength(text);
@@ -98,7 +89,10 @@ public class Splitwords_Q4 {
         return words;
     }
 
-    // Method to create 2D array containing words and their lengths
+    /*
+     * Creates a 2D String array storing each word alongside its length
+     * converted to a String.
+     */
     public static String[][] getWordsAndLength(String[] words) {
 
         String[][] result = new String[words.length][2];
@@ -116,7 +110,10 @@ public class Splitwords_Q4 {
         return result;
     }
 
-    // Method to find shortest and longest word
+    /*
+     * Scans the 2D word-length array to find the indexes of the shortest
+     * and longest words, returning both indexes in a 1D int array.
+     */
     public static int[] findShortestAndLongest(String[][] wordsAndLength) {
 
         int shortest = 0;
@@ -145,6 +142,10 @@ public class Splitwords_Q4 {
         return new int[]{shortest, longest};
     }
 
+    /*
+     * Main method to read input text, find word lengths, and print
+     * the shortest and longest words with their lengths.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

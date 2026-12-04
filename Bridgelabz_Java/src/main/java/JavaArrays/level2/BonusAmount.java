@@ -1,18 +1,22 @@
 /*
-Create a program to find the bonus of 10 employees based on their years of service and the total bonus amount the company Zara has to pay, along with the old and new salary.
-Hint =>
-Zara decides to give a bonus of 5% to employees whose year of service is more than 5 years or 2% if less than 5 years
-Define a double array to save salary and years of service for each of the 10 employees
-Also define a double array to save the new salary and the bonus amount as well as variables to save the total bonus, total old salary, and new salary
-Define a loop to take input from the user. If salary or year of service is an invalid number then ask the use to enter again. Note in this case you will have to decrement the index counter
-Define another loop to calculate the bonus of 10 employees based on their years of service. Save the bonus in the array, compute the new salary, and save in the array. Also, the total bonus and total old and new salary can be calculated in the loop
-Print the total bonus payout as well as the total old and new salary of all the employees
-Author :Asher Mustafa
-Date:  22/09/2026
-* */
+Problem 1 - Java Arrays Level 2
+Create a program to find the bonus of 10 employees based on their years of service and compute
+the total bonus payout along with total old and new salaries for company Zara.
+Hint => 
+1. Give a 5% bonus to employees with more than 5 years of service, or 2% otherwise.
+2. Create lists to store salary, years of service, bonus, and new salary for 10 employees, plus total variables.
+3. Loop 10 times to take valid salary (> 0) and years of service (>= 0); decrement index on invalid input.
+4. Loop 10 times to calculate each employee's bonus, new salary, and accumulate totals.
+5. Print each employee's details and the total bonus payout, old salary, and new salary.
+Name : Manthan Hanchate
+Date : 22/09/2026
+Approach: Uses ArrayList<Double> collections to store 10 employees' salaries, service years, bonuses, and new salaries.
+
+*/
 import java.util.*;
 public class BonusAmount
 {
+    /* Main method to read employee data, compute bonuses, and display individual and total payouts */
     public static void main(String[] args)
     {
         Scanner sc= new Scanner(System.in);
@@ -24,6 +28,7 @@ public class BonusAmount
         double totaloldSalary=0.0;
         double totalnewsalary=0.0;
 
+        /* Collect and validate salary and years of service for 10 employees */
         for(int i =0; i <10;i++)
         {
             System.out.print("Enter the salary for the employee "+(i+1)+": ");
@@ -40,6 +45,7 @@ public class BonusAmount
             salary.add(employeesalary);
             yearofservice.add(year);
         }
+        /* Compute 5% or 2% bonus, new salary, and accumulate totals for each employee */
         for(int i =0; i <10;i++)
         {
             double employeebonus;
@@ -60,6 +66,7 @@ public class BonusAmount
             System.out.print("Employee "+(i+1)+" | Old salary "+salary.get(i)+ " | Bonus "+Bonus.get(i)+" | newSalary "+ newSalary.get(i)+ " \n");
 
         }
+        /* Display total bonus payout, old salary, and new salary */
         System.out.println("\nTotal Bonus Payout: INR " + totalbouns);
         System.out.println("Total Old Salary: INR " + totaloldSalary);
         System.out.println("Total New Salary: INR " + totalnewsalary);

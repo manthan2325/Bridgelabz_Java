@@ -1,33 +1,21 @@
-import java.util.*;
 /*
- * Problem 18 - GCR Methods Level 1
- *
- * Program to find the number of vowels and consonants present in a
- * given String and display their counts.
- *
- * The program:
- * 1. Takes a String as input from the user.
- * 2. Checks each character to determine whether it is a vowel,
- *    consonant, or not a letter.
- * 3. Converts uppercase letters to lowercase using ASCII values.
- * 4. Uses charAt() to check every character in the String.
- * 5. Counts the total number of vowels and consonants.
- * 6. Returns the vowel and consonant counts in an integer array.
- *
- * Hint =>
- * 1. Create a method to check whether a character is a vowel,
- *    consonant, or not a letter.
- * 2. Convert uppercase characters to lowercase using ASCII values.
- * 3. Create a method to find vowels and consonants using charAt()
- *    and return their counts in an array.
- * 4. Display the total number of vowels and consonants.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Vowel and Consonant Counter - Java String Level 2
+Program to count the number of vowels and consonants in a given String using charAt() and ASCII case conversion.
+Hint => Convert uppercase characters to lowercase via ASCII values, classify each character, and return vowel and consonant counts in an int array.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Normalizes uppercase letters using ASCII offset (+32), classifies each character via charAt(), and accumulates vowel and consonant counts in a 2-element int array.
+
+*/
+
+import java.util.*;
 public class VowelsConsonant {
-    // Method to check whether a character is a vowel, consonant or not a letter
+    /*
+     * Checks whether a character is a vowel, consonant, or not a letter
+     * after converting uppercase letters to lowercase via ASCII values.
+     */
     public static String check(char ch){
+        /* Convert uppercase letter to lowercase using ASCII offset */
         if(ch >= 'A' && ch <= 'Z'){
             ch = (char)(ch + 32);
         }
@@ -39,7 +27,10 @@ public class VowelsConsonant {
         }
         return "Not a letter";
     }
-    // Method to find the count of vowels and consonants
+    /*
+     * Iterates through the text using charAt() and returns an int array
+     * containing [vowelCount, consonantCount].
+     */
     public static int[] findvc(String text){
         int n = text.length();
         int vowels  = 0;
@@ -55,6 +46,10 @@ public class VowelsConsonant {
         }
         return new int[]{vowels,consonants};
     }
+    /*
+     * Main method to read input text, count vowels and consonants,
+     * and print the counts.
+     */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

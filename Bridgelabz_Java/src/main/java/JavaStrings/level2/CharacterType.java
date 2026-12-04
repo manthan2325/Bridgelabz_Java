@@ -1,57 +1,47 @@
 /*
- * Problem 19 - GCR Methods Level 1
- *
- * Program to find whether each character in a given String is a
- * Vowel, Consonant, or Not a Letter.
- *
- * The program:
- * 1. Takes a complete String as input from the user.
- * 2. Checks each character using the charAt() method.
- * 3. Converts uppercase letters to lowercase using ASCII values.
- * 4. Identifies each character as Vowel, Consonant, or Not a Letter.
- * 5. Stores the character and its type in a 2D String array.
- * 6. Displays the character and its type in a tabular format.
- *
- * Hint =>
- * 1. Create a method to check whether a character is a vowel,
- *    consonant, or not a letter.
- * 2. Convert uppercase characters to lowercase using ASCII values.
- * 3. Create a method to check all characters using charAt() and
- *    return the character and its type in a 2D String array.
- * 4. Create a method to display the 2D String array in tabular format.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Character Type Checker - Java String Level 2
+Program to find whether each character in a given String is a Vowel, Consonant, or Not a Letter, and display the result in tabular format.
+Hint => Convert uppercase characters to lowercase using ASCII values, check each character using charAt(), and store character-type pairs in a 2D String array.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Iterates through each character using charAt(), normalizes uppercase letters via ASCII offset (+32), classifies each character, and stores results in a 2D array for tabular output.
+
+*/
 
 import java.util.*;
 
 public class CharacterType {
 
-    // Method to check whether a character is Vowel, Consonant or Not a Letter
+    /*
+     * Checks whether a given character is a Vowel, Consonant, or Not a Letter.
+     * Uppercase letters are converted to lowercase using ASCII arithmetic.
+     */
     public static String checkCharacter(char ch) {
 
-        // Convert uppercase letter to lowercase using ASCII values
+        /* Convert uppercase letter to lowercase using ASCII values */
         if (ch >= 'A' && ch <= 'Z') {
             ch = (char)(ch + 32);
         }
 
-        // Check if the character is a vowel
+        /* Check if the character is a vowel */
         if (ch == 'a' || ch == 'e' || ch == 'i' ||
             ch == 'o' || ch == 'u') {
             return "Vowel";
         }
 
-        // Check if the character is a consonant
+        /* Check if the character is a consonant */
         if (ch >= 'a' && ch <= 'z') {
             return "Consonant";
         }
 
-        // Character is not a letter
+        /* Character is not a letter */
         return "Not a Letter";
     }
 
-    // Method to find the type of each character in the String
+    /*
+     * Iterates over every character in the input text using charAt()
+     * and returns a 2D String array storing each character and its type.
+     */
     public static String[][] findCharacterTypes(String text) {
 
         String[][] result = new String[text.length()][2];
@@ -67,7 +57,9 @@ public class CharacterType {
         return result;
     }
 
-    // Method to display the 2D array in tabular format
+    /*
+     * Displays the 2D array of characters and their types in a formatted table.
+     */
     public static void displayTable(String[][] result) {
 
         System.out.println("\nCharacter\tType");
@@ -78,6 +70,9 @@ public class CharacterType {
         }
     }
 
+    /*
+     * Main method to read user input, classify characters, and display the table.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

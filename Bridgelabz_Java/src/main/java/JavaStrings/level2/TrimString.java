@@ -1,33 +1,21 @@
 /*
- * Problem 20 - GCR Methods Level 1
- *
- * Program to trim the leading and trailing spaces from a String
- * using the charAt() method without using the built-in trim() method.
- *
- * The program:
- * 1. Finds the starting and ending positions after removing the
- *    leading and trailing spaces.
- * 2. Creates the trimmed String using charAt().
- * 3. Compares the user-defined trimmed String with the String
- *    obtained using the built-in trim() method.
- * 4. Displays both results and checks whether they are equal.
- *
- * Hint =>
- * 1. Create a method to find the start and end points of the String
- *    after removing leading and trailing spaces using charAt().
- * 2. Create a method to create a substring using charAt().
- * 3. Create a method to compare two Strings using charAt().
- * 4. Use the built-in trim() method and compare both results.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Trim Leading and Trailing Spaces - Java String Level 2
+Program to trim leading and trailing spaces from a String using charAt() without using trim(), and compare the result with built-in String.trim().
+Hint => Locate the first and last non-space indexes using charAt(), build the substring manually, and compare character-by-character with trim().
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Scans inward from both ends of the string using charAt() to find non-space bounds, constructs the trimmed substring manually, and verifies equality against built-in trim().
+
+*/
 
 import java.util.*;
 
 public class TrimString {
 
-    // Method to find the start and end indexes after trimming spaces
+    /*
+     * Finds the start and end indexes of the string after skipping
+     * leading and trailing space characters.
+     */
     public static int[] findTrimIndexes(String text) {
 
         int start = 0;
@@ -46,7 +34,9 @@ public class TrimString {
         return new int[]{start, end};
     }
 
-    // Method to create substring using charAt()
+    /*
+     * Constructs a substring from start to end (inclusive) using charAt().
+     */
     public static String createSubstring(String text, int start, int end) {
 
         String result = "";
@@ -58,7 +48,10 @@ public class TrimString {
         return result;
     }
 
-    // Method to compare two Strings using charAt()
+    /*
+     * Compares two Strings character-by-character using charAt()
+     * and returns true if they are identical.
+     */
     public static boolean compareStrings(String str1, String str2) {
 
         if (str1.length() != str2.length()) {
@@ -74,6 +67,10 @@ public class TrimString {
         return true;
     }
 
+    /*
+     * Main method to read input text, trim spaces using both custom and built-in
+     * methods, and verify that both outputs match.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

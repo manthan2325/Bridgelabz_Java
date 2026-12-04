@@ -1,29 +1,24 @@
 /*
- * Problem 6 - Maximum of Three Numbers
- *
- * Program to take three integer inputs from the user and find
- * the maximum of the three numbers.
- *
- * The program:
- * 1. Takes three integer values from the user.
- * 2. Uses a separate method to take the input values.
- * 3. Uses another method to find the maximum value.
- * 4. Displays the maximum of the three numbers.
- *
- * Hint =>
- * 1. Create a method to take three integer inputs.
- * 2. Create a method to find the maximum of three numbers.
- * 3. Compare the three numbers and return the largest value.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Problem 6 - Java Methods Extras
+Write a program to take three integer inputs from the user and find the maximum of the three numbers using separate methods.
+Hint => 
+1. Create a method takeInput(Scanner sc) to read three integers into an array.
+2. Create a method findMaximum(int[] numbers) to compare the three values and return the largest.
+3. Call both methods from main and display the maximum number.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Modularizes input collection and maximum comparison into dedicated static methods using an integer array to store and compare the three numbers.
+
+*/
 
 import java.util.*;
 
 public class MaximumOfThree {
 
-    // Method to take three integer inputs
+    /*
+     * Prompts the user for three integers and stores them
+     * in a 3-element array before returning it.
+     */
     public static int[] takeInput(Scanner sc) {
 
         int[] numbers = new int[3];
@@ -40,9 +35,16 @@ public class MaximumOfThree {
         return numbers;
     }
 
-    // Method to find the maximum of three numbers
+    /*
+     * Determines and returns the largest integer among the
+     * three elements in the provided array.
+     */
     public static int findMaximum(int[] numbers) {
 
+        /*
+         * Initialize maximum with the first element and compare
+         * against the remaining two elements sequentially.
+         */
         int maximum = numbers[0];
 
         if (numbers[1] > maximum) {
@@ -56,17 +58,27 @@ public class MaximumOfThree {
         return maximum;
     }
 
+    /*
+     * Entry point: reads three numbers, computes the maximum,
+     * and prints the result to the console.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
 
-        // Take input
+        /*
+         * Read the three user-provided integers into an array.
+         */
         int[] numbers = takeInput(sc);
 
-        // Find maximum
+        /*
+         * Compute the largest value from the array.
+         */
         int maximum = findMaximum(numbers);
 
-        // Display result
+        /*
+         * Output the maximum number and close the Scanner.
+         */
         System.out.println("Maximum number: " + maximum);
 
         sc.close();

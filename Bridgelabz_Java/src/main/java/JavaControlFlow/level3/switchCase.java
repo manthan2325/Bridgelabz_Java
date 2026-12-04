@@ -1,30 +1,31 @@
 /*
- * Problem 6 - GCR Control Flow Level 3
- * Write a program to create a calculator using switch...case.
- * Hint =>
- * Create two double variables named first and second and a String variable
- * named op.
- * Get input values for all variables.
- * The input for the operator can only be one of the four values: "+", "-", "*"
- * or "/".
- * Run a for loop from i = 1 to i < number.
- * Based on the input value of the op, perform specific operations using the
- * switch...case statement and print the result.
- * If op is +, perform addition between first and second; if it is -, perform
- * subtraction and so on.
- * If op is neither of those 4 values, print Invalid Operator.
- * 
- * 
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Problem 6 - Java Control Flow Level 3
+Write a program to create a calculator using switch...case.
+Hint => 
+Create two double variables named first and second and a String variable named op.
+Get input values for all three variables from the user.
+The operator input can be one of "+", "-", "*", or "/".
+Use a switch...case statement on op to perform the corresponding arithmetic
+operation and print the result, or print "Invalid Operator" in the default case.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Read two double operands and an operator string, then dispatch the arithmetic operation using a switch-case statement.
+
+*/
 
 import java.util.Scanner;
 
 public class switchCase {
+    /*
+     * Main method to read two numbers and an operator, then perform
+     * basic arithmetic using a switch-case statement.
+     */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
+        /*
+         * Prompt for and read the two operands and the arithmetic operator.
+         */
         System.out.print("Enter first number: ");
         double first = sc.nextDouble();
 
@@ -34,6 +35,10 @@ public class switchCase {
         System.out.print("Enter operator (+, -, *, /): ");
         String op = sc.next();
 
+        /*
+         * Select and execute the matching arithmetic operation based on op,
+         * or handle unsupported operators in the default branch.
+         */
         switch (op) {
 
             case "+":

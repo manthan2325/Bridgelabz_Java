@@ -1,18 +1,23 @@
 /*
-5. Rewrite the above program to store the marks of the students in physics, chemistry, and maths
-in a 2D array and then compute the percentage and grade.
+Problem 9 - Java Arrays Level 2
+Create a program to store students' marks in Physics, Chemistry, and Maths using a 2D array,
+and compute each student's percentage and grade.
+Hint => 
+1. Take input for the number of students.
+2. Create a 2D array marks[number][3] along with percentage[] and grade[] arrays.
+3. Read and validate marks (0 to 100) for all 3 subjects per student.
+4. Calculate each student's percentage and assign a grade (A, B, C, D, E, or R).
+5. Display the marks, percentage, and grade for each student.
+Name : Manthan Hanchate
+Date : 23-09-2026
+Approach: Uses a 2D int array to store 3 subject marks per student and parallel 1D arrays for percentage and grade.
 
-Hint =>
-1. All the steps are the same as the problem 8 except the marks are stored in a 2D array.
-2. Use the 2D array to calculate the percentages and grades of the students.
-
-* Author: Asher Mustafa
-* Date: 23-09-2026
 */
 
 import java.util.Scanner;
 
 public class StudentMarksGrade2D {
+    /* Main method to collect 3-subject marks in a 2D array, compute percentages and grades, and print results */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -23,7 +28,7 @@ public class StudentMarksGrade2D {
         double[] percentage = new double[number];
         char[] grade = new char[number];
 
-        // Take valid marks for Physics, Chemistry, and Maths.
+        /* Read and validate marks (0-100) for Physics, Chemistry, and Maths for each student */
         for (int i = 0; i < number; i++) {
             System.out.println("Student " + (i + 1));
 
@@ -46,7 +51,7 @@ public class StudentMarksGrade2D {
             }
         }
 
-        // Calculate percentage and grade using the 2D marks array.
+        /* Compute percentage and assign grade based on the 2D marks array */
         for (int i = 0; i < number; i++) {
             int total = marks[i][0] + marks[i][1] + marks[i][2];
             percentage[i] = total / 3.0;
@@ -66,7 +71,7 @@ public class StudentMarksGrade2D {
             }
         }
 
-        // Display the marks, percentage, and grade.
+        /* Display marks, percentage, and grade for all students */
         System.out.println("\nStudent Results");
         for (int i = 0; i < number; i++) {
             System.out.println("Student " + (i + 1)

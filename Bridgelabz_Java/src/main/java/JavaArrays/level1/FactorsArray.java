@@ -1,29 +1,25 @@
 /*
- * Problem 1 - GCR Arrays Level 2
- * Create a program to find the factors of a number taken as user input,
- * store the factors in an array, and display the factors.
- * Hint =>
- * Take the input for a number.
- * Create an integer variable maxFactor and initialize it to 10.
- * Create a factors array of size maxFactor and an index variable to track
- * the current index of the array.
- * Use a loop from 1 to the number to find the factors of the number.
- * If the number is divisible by the current value, store the value in the
- * factors array and increment the index.
- * If the index reaches the maximum size of the array, increase the array
- * size to twice its current size.
- * Create a temporary array with the new size and copy all the elements
- * from the factors array into the temporary array.
- * Finally, assign the temporary array to the factors array.
- * Display all the factors stored in the array.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Problem 2 - Java Arrays Level 1
+Create a program to find the factors of a number taken as user input,
+store the factors in a dynamically resized array, and display the factors.
+Hint => 
+Take an integer input for the number.
+Initialize maxFactor to 10, create a factors array of size maxFactor, and set index to 0.
+Loop from 1 to number and check if number is divisible by i.
+If the array is full (index == maxFactor), double maxFactor, copy elements into a temp array, and reassign factors.
+Store each factor in the array, increment index, and finally print all stored factors.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Iterate from 1 to the input number to find divisors and store them in an array that doubles in capacity when full.
+
+*/
 
 import java.util.*;
 
 public class FactorsArray {
+    /*
+     * Main method to compute and display all factors of a user-entered number.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -34,10 +30,16 @@ public class FactorsArray {
         int[] factors = new int[maxFactor];
         int index = 0;
 
+        /*
+         * Find all divisors from 1 to number and resize the factors array if needed.
+         */
         for (int i = 1; i <= number; i++) {
 
             if (number % i == 0) {
 
+                /*
+                 * Double the array capacity when the current array reaches its limit.
+                 */
                 if (index == maxFactor) {
 
                     maxFactor = maxFactor * 2;
@@ -58,6 +60,9 @@ public class FactorsArray {
 
         System.out.println("Factors of " + number + ":");
 
+        /*
+         * Print all collected factors up to the tracked index.
+         */
         for (int i = 0; i < index; i++) {
             System.out.print(factors[i] + " ");
         }

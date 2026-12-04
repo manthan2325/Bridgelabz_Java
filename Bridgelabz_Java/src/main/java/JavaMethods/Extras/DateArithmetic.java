@@ -1,55 +1,51 @@
 /*
- * Problem 2 - Date Arithmetic
- *
- * Program to perform date arithmetic using LocalDate.
- *
- * The program:
- * 1. Takes a date as input from the user.
- * 2. Adds 7 days to the date.
- * 3. Adds 1 month to the result.
- * 4. Adds 2 years to the result.
- * 5. Subtracts 3 weeks from the final result.
- * 6. Displays the final date.
- *
- * Hint =>
- * 1. Use LocalDate to store the date.
- * 2. Use plusDays() to add 7 days.
- * 3. Use plusMonths() to add 1 month.
- * 4. Use plusYears() to add 2 years.
- * 5. Use minusWeeks() to subtract 3 weeks.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Problem 2 - Java Methods Extras
+Write a program that takes a date input from the user, adds 7 days, 1 month, and 2 years to it, then subtracts 3 weeks, and displays the final date.
+Hint => 
+1. Read the date string in yyyy-mm-dd format and parse it using LocalDate.parse().
+2. Chain or apply plusDays(7), plusMonths(1), plusYears(2), and minusWeeks(3) on the LocalDate instance.
+3. Print the resulting LocalDate.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Parses the user's date string into an immutable LocalDate object and sequentially applies plusDays, plusMonths, plusYears, and minusWeeks to compute the final date.
+
+*/
 
 import java.time.LocalDate;
 import java.util.Scanner;
 
 public class DateArithmetic {
 
+    /*
+     * Reads a date from the user, performs sequential date arithmetic
+     * operations, and prints the resulting date.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
 
+        /*
+         * Read the date string and parse it into a LocalDate instance.
+         */
         System.out.print("Enter date (yyyy-mm-dd): ");
         String input = sc.nextLine();
 
-        // Convert input String into LocalDate
         LocalDate date = LocalDate.parse(input);
 
-        // Add 7 days
+        /*
+         * Sequentially add 7 days, 1 month, 2 years, and subtract 3 weeks.
+         */
         date = date.plusDays(7);
 
-        // Add 1 month
         date = date.plusMonths(1);
 
-        // Add 2 years
         date = date.plusYears(2);
 
-        // Subtract 3 weeks
         date = date.minusWeeks(3);
 
-        // Display the final date
+        /*
+         * Output the final computed date.
+         */
         System.out.println("Final date: " + date);
 
         sc.close();

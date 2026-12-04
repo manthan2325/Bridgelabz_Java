@@ -1,34 +1,33 @@
 /*
- * Problem 1 - GCR Arrays Level 2
- * Create a program to save odd and even numbers into odd and even arrays
- * between 1 to the number entered by the user.
- * Finally, print the odd and even numbers arrays.
- * Hint =>
- * Get an integer input from the user and assign it to the variable number.
- * Check if the number is a natural number.
- * If the number is not a natural number, print an error message and exit
- * the program.
- * Create integer arrays for even and odd numbers with size = number / 2 + 1.
- * Create index variables for odd and even numbers and initialize them to zero.
- * Use a for loop to iterate from 1 to the number.
- * In each iteration, check if the number is odd or even.
- * If the number is odd, store it in the odd array and increment the odd index.
- * If the number is even, store it in the even array and increment the even index.
- * Finally, print the odd and even numbers arrays using their respective indexes.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Problem 9 - Java Arrays Level 1
+Create a program to separate odd and even numbers between 1 and a user-entered
+natural number into two arrays, and print both arrays.
+Hint => 
+Read an integer number and validate that it is greater than 0; otherwise print an error and return.
+Create odd and even arrays of size number / 2 + 1 along with oddIndex and evenIndex initialized to 0.
+Loop from 1 to number, placing even values into even[] and odd values into odd[] while incrementing their indexes.
+Print all stored odd numbers and even numbers using their respective index counts.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Partition integers from 1 to n into separate odd and even arrays using parity checks and separate index counters.
+
+*/
 
 import java.util.*;
 
 public class OddEvenArray {
+    /*
+     * Main method to separate and display odd and even numbers from 1 to number.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
 
         int number = sc.nextInt();
 
+        /*
+         * Validate that the input is a natural number (> 0).
+         */
         if (number <= 0) {
             System.out.println("Error: Please enter a natural number.");
             return;
@@ -40,6 +39,9 @@ public class OddEvenArray {
         int oddIndex = 0;
         int evenIndex = 0;
 
+        /*
+         * Partition numbers from 1 to number into even and odd arrays.
+         */
         for (int i = 1; i <= number; i++) {
 
             if (i % 2 == 0) {
@@ -53,6 +55,9 @@ public class OddEvenArray {
 
         System.out.println("Odd numbers:");
 
+        /*
+         * Print all collected odd numbers.
+         */
         for (int i = 0; i < oddIndex; i++) {
             System.out.print(odd[i] + " ");
         }
@@ -61,6 +66,9 @@ public class OddEvenArray {
 
         System.out.println("Even numbers:");
 
+        /*
+         * Print all collected even numbers.
+         */
         for (int i = 0; i < evenIndex; i++) {
             System.out.print(even[i] + " ");
         }

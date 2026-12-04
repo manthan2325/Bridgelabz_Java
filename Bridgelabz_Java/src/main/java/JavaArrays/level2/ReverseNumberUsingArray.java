@@ -1,21 +1,23 @@
 /*
-1. Create a program to take a number as input and reverse the number. To do this, store the
-digits of the number in an array and display the array in reverse order
+Problem 5 - Java Arrays Level 2
+Create a program to take a number as input, store its digits in an array,
+copy the digits in reverse order into another array, and display the reversed number.
+Hint => 
+1. Take user input for an integer number.
+2. Count the number of digits using Math.abs(number) (treating 0 as 1 digit).
+3. Extract and store the digits in their original order in an array.
+4. Create a second array and copy the digits in reverse order.
+5. Display the reversed digits (preserving a leading '-' if the input was negative).
+Name : Manthan Hanchate
+Date : 23-09-2026
+Approach: Counts digits, stores them in an int array in original order, reverses into a second array, and prints the result.
 
-Hint =>
-1. Take user input for a number.
-2. Find the count of digits in the number.
-3. Find the digits in the number and save them in an array.
-4. Create an array to store the elements of the digits array in reverse order.
-5. Finally, display the elements of the array in reverse order.
-
-* Author: Asher Mustafa
-* Date: 23-09-2026
 */
 
 import java.util.Scanner;
 
 public class ReverseNumberUsingArray {
+    /* Main method to extract digits, reverse them using a second array, and print the reversed number */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -23,10 +25,10 @@ public class ReverseNumberUsingArray {
         System.out.print("Enter a number: ");
         int number = sc.nextInt();
 
-        // Store the absolute value to handle the digits.
+        /* Store the absolute value to handle negative inputs uniformly */
         int temp = Math.abs(number);
 
-        // Find the number of digits.
+        /* Count the total number of digits */
         int digitCount = 0;
 
         if (temp == 0) {
@@ -40,7 +42,7 @@ public class ReverseNumberUsingArray {
 
         int[] digits = new int[digitCount];
 
-        // Store the digits in their original order.
+        /* Populate the digits array in original left-to-right order */
         temp = Math.abs(number);
 
         for (int i = digitCount - 1; i >= 0; i--) {
@@ -50,12 +52,12 @@ public class ReverseNumberUsingArray {
 
         int[] reverse = new int[digitCount];
 
-        // Store the digits in reverse order.
+        /* Copy elements from digits into reverse in reversed order */
         for (int i = 0; i < digitCount; i++) {
             reverse[i] = digits[digitCount - 1 - i];
         }
 
-        // Display the reversed number.
+        /* Print the reversed number, preserving negative sign if applicable */
         System.out.print("Reverse of the number: ");
 
         if (number < 0) {

@@ -1,30 +1,33 @@
 /*
- * Problem 4 - GCR Control Flow Level 2
- * Write a Program to check if the given number is a prime number or not
- * Hint =>
- * A number that can be divided exactly only by itself and 1 are Prime Numbers,
- * Prime Numbers checks are done for numbers greater than 1
- * Loop through all the numbers from 2 to the user input number and check if the
- * reminder is zero. If the reminder is zero break out from the loop as the
- * number is divisible by some other number and is not a prime number.
- * Use isPrime boolean variable to store the result
- * 
- * 
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Problem 4 - Java Control Flow Level 2
+Write a program to check if the given number is a prime number or not.
+Hint => 
+Prime number checks apply to numbers greater than 1; numbers <= 1 are not prime.
+Use a boolean variable isPrime initialized to true.
+Loop from 2 to number - 1 and check if number % i == 0; if true, set isPrime to false and break out of the loop.
+Print whether the number is prime based on isPrime.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Handle numbers <= 1 as non-prime, then test divisibility from 2 to number - 1 using a for loop with early break.
+
+*/
 
 import java.util.Scanner;
 
 public class primeCheck {
+    /*
+     * Main method to read an integer and check whether it is prime.
+     */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
+        /* Read integer input and initialize prime flag */
         System.out.print("Enter a number: ");
         int number = sc.nextInt();
 
         boolean isPrime = true;
 
+        /* Numbers <= 1 are not prime; otherwise test divisors from 2 to number - 1 */
         if (number <= 1) {
             isPrime = false;
 
@@ -39,6 +42,7 @@ public class primeCheck {
             }
         }
 
+        /* Display prime check result */
         if (isPrime) {
 
             System.out.println(number + " is a Prime Number");

@@ -1,37 +1,33 @@
 /*
- * Problem 45 - GCR Methods Level 1
- *
- * Program to replace a given word with another word in a sentence.
- *
- * The program:
- * 1. Takes a sentence as input from the user.
- * 2. Takes the word that needs to be replaced.
- * 3. Takes the new word that should replace it.
- * 4. Searches the sentence for the given word.
- * 5. Replaces the word with the new word.
- * 6. Displays the modified sentence.
- *
- * Hint =>
- * 1. Create a method to replace a given word with another word.
- * 2. Find the word in the sentence.
- * 3. Create the new sentence by replacing the old word.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Replace Word - Java String Extras
+Program to replace a given word with another word in a sentence.
+Hint => Split the sentence into words, substitute matching occurrences of the target word, and reconstruct the sentence.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Splits the sentence by spaces, replaces words matching oldWord with newWord, and joins them back with spaces.
+
+*/
 
 import java.util.*;
 
 public class ReplaceWord {
 
-    // Method to replace a word with another word
+    /*
+     * Method to replace all occurrences of oldWord with newWord in a sentence.
+     */
     public static String replaceWord(String sentence, String oldWord,
                                      String newWord) {
 
         String result = "";
 
+        /*
+         * Split the sentence into individual words.
+         */
         String[] words = sentence.split(" ");
 
+        /*
+         * Replace matching words and reconstruct the sentence with spaces.
+         */
         for (int i = 0; i < words.length; i++) {
 
             if (words[i].equals(oldWord)) {
@@ -40,7 +36,9 @@ public class ReplaceWord {
                 result = result + words[i];
             }
 
-            // Add space between words
+            /*
+             * Add a space between consecutive words.
+             */
             if (i < words.length - 1) {
                 result = result + " ";
             }
@@ -49,6 +47,10 @@ public class ReplaceWord {
         return result;
     }
 
+    /*
+     * Main method to read a sentence, the target word, and the replacement
+     * word, then display the modified sentence.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -62,10 +64,11 @@ public class ReplaceWord {
         System.out.print("Enter the new word: ");
         String newWord = sc.next();
 
-        // Call the method
+        /*
+         * Perform the word replacement and display the result.
+         */
         String result = replaceWord(sentence, oldWord, newWord);
 
-        // Display the result
         System.out.println("Modified Sentence: " + result);
 
         sc.close();

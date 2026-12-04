@@ -1,42 +1,20 @@
 /*
- * Problem 24 - GCR Methods Level 1
- *
- * Program to calculate the Body Mass Index (BMI) of a group of
- * persons and display their height, weight, BMI and BMI status.
- *
- * The program:
- * 1. Takes the number of persons as input.
- * 2. Takes the weight in kg and height in cm for each person.
- * 3. Stores the weight and height in a 2D array.
- * 4. Converts height from centimetres to metres.
- * 5. Calculates BMI using the formula:
- *    BMI = weight / (height * height)
- * 6. Determines the BMI status of each person.
- * 7. Stores height, weight, BMI and status in a 2D String array.
- * 8. Displays the details of all persons in a tabular format.
- *
- * BMI Status:
- * Below 18.5  -> Underweight
- * 18.5 - 24.9 -> Normal
- * 25.0 - 29.9 -> Overweight
- * 30.0 and above -> Obese
- *
- * Hint =>
- * 1. Take weight and height as input and store them in a 2D array.
- *    First column stores weight and second column stores height in cm.
- * 2. Create a method to calculate the BMI and determine the status.
- * 3. Create a method to store height, weight, BMI and status in
- *    a 2D String array.
- * 4. Create a method to display the 2D String array in tabular format.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+BMI Calculator and Status Table - Java String Level 3
+Program to calculate the Body Mass Index (BMI) of a group of persons and display their height, weight, BMI, and BMI status.
+Hint => Store weight and height (cm) in a 2D double array, compute BMI = weight / (height_m * height_m), classify status, and store results in a 2D String array.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Stores input weights and heights in a 2D double array, converts height to metres to compute BMI and status into a 2D String array, and prints a formatted table.
+
+*/
 import java.util.Scanner;
 
 public class BMI {
 
-    // Method to find BMI status
+    /*
+     * Determines the BMI category string ("Underweight", "Normal",
+     * "Overweight", or "Obese") based on standard BMI thresholds.
+     */
     public static String bmistatus(double bmi) {
 
         if (bmi < 18.5) {
@@ -53,25 +31,29 @@ public class BMI {
         }
     }
 
-    // Method to calculate BMI and store height, weight, BMI and status
+    /*
+     * Computes BMI and status for each person in the input 2D array
+     * and returns a 2D String array with height, weight, BMI, and status.
+     */
     public static String[][] func1(double[][] arr) {
 
         int n = arr.length;
 
         String[][] temp = new String[n][4];
 
+        /* Process each person's weight and height */
         for (int i = 0; i < n; i++) {
 
             double weight = arr[i][0];
             double heightincm = arr[i][1];
 
-            // Convert height from cm to metres
+            /* Convert height from centimetres to metres */
             double heightinm = heightincm / 100;
 
-            // Calculate BMI
+            /* Calculate BMI using weight / (height^2) */
             double bmi = weight / (heightinm * heightinm);
 
-            // Store height, weight, BMI and status
+            /* Populate row with height, weight, BMI, and status */
             temp[i][0] = String.valueOf(heightincm);
             temp[i][1] = String.valueOf(weight);
             temp[i][2] = String.valueOf(bmi);
@@ -81,7 +63,10 @@ public class BMI {
         return temp;
     }
 
-    // Method to display the result
+    /*
+     * Prints the 2D String array containing each person's height,
+     * weight, BMI, and status in a tab-separated table.
+     */
     public static void func2(String[][] result) {
 
         System.out.println("Person\tHeight\tWeight\tBMI\tStatus");
@@ -98,6 +83,10 @@ public class BMI {
         }
     }
 
+    /*
+     * Reads the number of persons along with their weights and heights,
+     * computes BMI details, and displays the resulting table.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

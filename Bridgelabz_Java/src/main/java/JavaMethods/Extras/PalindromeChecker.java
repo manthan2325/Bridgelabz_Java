@@ -1,45 +1,43 @@
 /*
- * Problem 9 - Palindrome Checker
- *
- * Program to check whether a given String is a palindrome.
- *
- * A palindrome is a word, phrase, or sequence that reads the
- * same backward as forward.
- *
- * The program:
- * 1. Takes a String as input from the user.
- * 2. Uses a separate method to take the input.
- * 3. Uses a separate method to check whether the String is
- *    a palindrome.
- * 4. Uses a separate method to display the result.
- *
- * Hint =>
- * 1. Create a method to take the String input.
- * 2. Create a method to check the palindrome condition.
- * 3. Compare characters from the beginning and end of the String.
- * 4. Create a method to display whether the String is a palindrome.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Problem 9 - Java Methods Extras
+Write a program to check whether a given string is a palindrome using separate methods for input, palindrome verification, and displaying the result.
+Hint => 
+1. Create a method takeInput(Scanner sc) to read a string from the user.
+2. Create a method checkPalindrome(String text) using two pointers from the start and end of the string.
+3. Return false on any character mismatch; otherwise return true.
+4. Create a method displayResult(String text, boolean result) to print the outcome.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Uses a two-pointer character comparison from both ends of the string toward the center, with input, validation, and output separated into static methods.
+
+*/
 
 import java.util.*;
 
 public class PalindromeChecker {
 
-    // Method to take input
+    /*
+     * Prompts the user to enter a string and returns the full line.
+     */
     public static String takeInput(Scanner sc) {
 
         System.out.print("Enter a string: ");
         return sc.nextLine();
     }
 
-    // Method to check whether the String is a palindrome
+    /*
+     * Checks whether the given string reads the same forward
+     * and backward using two-pointer comparison.
+     */
     public static boolean checkPalindrome(String text) {
 
         int start = 0;
         int end = text.length() - 1;
 
+        /*
+         * Compare characters from both ends moving inward;
+         * return false immediately if any pair differs.
+         */
         while (start < end) {
 
             if (text.charAt(start) != text.charAt(end)) {
@@ -53,7 +51,10 @@ public class PalindromeChecker {
         return true;
     }
 
-    // Method to display the result
+    /*
+     * Prints whether the input string is a palindrome based on
+     * the boolean result.
+     */
     public static void displayResult(String text, boolean result) {
 
         if (result) {
@@ -63,17 +64,27 @@ public class PalindromeChecker {
         }
     }
 
+    /*
+     * Entry point: reads a string, checks if it is a palindrome,
+     * and displays the result.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
 
-        // Take input
+        /*
+         * Read input string from the user.
+         */
         String text = takeInput(sc);
 
-        // Check palindrome
+        /*
+         * Determine if the string is a palindrome.
+         */
         boolean result = checkPalindrome(text);
 
-        // Display result
+        /*
+         * Display the result and close the Scanner.
+         */
         displayResult(text, result);
 
         sc.close();

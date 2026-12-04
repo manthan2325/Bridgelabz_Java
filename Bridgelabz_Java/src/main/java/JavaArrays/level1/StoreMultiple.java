@@ -1,29 +1,26 @@
 /*
- * Problem 1 - GCR Arrays Level 2
- * Write a program to store multiple values in an array up to a maximum of 10
- * or until the user enters a 0 or a negative number. Show all the numbers
- * as well as the sum of all numbers.
- * Hint =>
- * Create a double array of 10 elements to store the numbers.
- * Create a double variable total initialized to 0.0.
- * Create an integer index variable initialized to 0 to track the array position.
- * Use an infinite while loop using while (true).
- * Take user input and check if the user entered 0 or a negative number.
- * If the user entered 0 or a negative number, break from the loop.
- * Also, break from the loop if the index reaches 10 because the array size
- * is limited to 10 elements.
- * If the user enters a positive number, store it in the array and increment
- * the index value.
- * Use another for loop to access each stored element and add it to the total.
- * Finally, display all the numbers stored in the array and display the total sum.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Problem 10 - Java Arrays Level 1
+Write a program to store multiple positive integers up to a maximum of 10
+or until the user enters 0 or a negative number, then display all stored
+numbers and their total sum.
+Hint => 
+Create an ArrayList<Integer> arr and an index variable initialized to 0.
+Use an infinite while(true) loop to read integers from the user.
+Break if the entered number is <= 0 or if index reaches 10.
+Otherwise, add the number to arr and increment index.
+Loop from 0 to index - 1 to print each number, accumulate total, and display the sum.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Collect up to 10 positive integers in an ArrayList until a non-positive sentinel is entered, then sum and print them.
+
+*/
 
 import java.util.*;
 
 public class StoreMultiple {
+    /*
+     * Main method to read up to 10 positive integers, display them, and print their sum.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -31,6 +28,9 @@ public class StoreMultiple {
         ArrayList<Integer> arr = new ArrayList<>();
         int index = 0;
 
+        /*
+         * Read positive integers until a non-positive value or 10-element limit is reached.
+         */
         while(true) {
 
             int num = sc.nextInt();
@@ -49,6 +49,9 @@ public class StoreMultiple {
 
         int total = 0;
 
+        /*
+         * Print each stored number and accumulate the total sum.
+         */
         for(int i = 0; i < index; i++) {
             System.out.println(arr.get(i));
             total += arr.get(i);

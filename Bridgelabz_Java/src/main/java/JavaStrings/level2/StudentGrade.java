@@ -1,33 +1,21 @@
 /*
- * Problem 23 - GCR Methods Level 1
- *
- * Program to generate marks for Physics, Chemistry and Maths (PCM),
- * calculate the total, average and percentage, and assign a grade
- * based on the percentage.
- *
- * Grade Criteria:
- * A -> 80% and above
- * B -> 70% - 79%
- * C -> 60% - 69%
- * D -> 50% - 59%
- * E -> 40% - 49%
- * R -> 39% and below
- *
- * The program:
- * 1. Generates random 2-digit marks for Physics, Chemistry and Maths.
- * 2. Calculates total, average and percentage for each student.
- * 3. Calculates the grade based on the percentage.
- * 4. Displays the complete scorecard in tabular format.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Student PCM Scorecard & Grade Calculator - Java String Level 2
+Program to generate random 2-digit PCM marks for students, compute total, average, and percentage, assign grades (A-R), and display a scorecard.
+Hint => Generate random marks with Math.random(), compute rounded totals/averages/percentages in a 2D double array, and map percentage ranges to letter grades.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Generates random 2-digit Physics, Chemistry, and Maths scores, computes rounded aggregate metrics in a 2D double array, assigns grades by percentage thresholds, and prints a formatted scorecard.
+
+*/
 
 import java.util.*;
 
 public class StudentGrade {
 
-    // Method to generate random PCM marks
+    /*
+     * Generates random 2-digit marks (10 to 99) for Physics, Chemistry,
+     * and Maths for each student in a 2D integer array.
+     */
     public static int[][] generateMarks(int numberOfStudents) {
 
         int[][] marks = new int[numberOfStudents][3];
@@ -43,7 +31,10 @@ public class StudentGrade {
         return marks;
     }
 
-    // Method to calculate total, average and percentage
+    /*
+     * Calculates total, average, and percentage for each student from their PCM marks
+     * and rounds average and percentage to two decimal places.
+     */
     public static double[][] calculateResults(int[][] marks) {
 
         double[][] result = new double[marks.length][3];
@@ -68,7 +59,10 @@ public class StudentGrade {
         return result;
     }
 
-    // Method to calculate grade based on percentage
+    /*
+     * Assigns a letter grade (A through E, or R) to each student
+     * based on their calculated percentage.
+     */
     public static String[][] calculateGrade(double[][] result) {
 
         String[][] grades = new String[result.length][1];
@@ -95,7 +89,10 @@ public class StudentGrade {
         return grades;
     }
 
-    // Method to display the complete scorecard
+    /*
+     * Displays the complete student scorecard including subject marks,
+     * totals, averages, percentages, and grades in tabular format.
+     */
     public static void displayScoreCard(int[][] marks,
                                         double[][] result,
                                         String[][] grades) {
@@ -124,6 +121,10 @@ public class StudentGrade {
         }
     }
 
+    /*
+     * Main method to read the number of students, generate marks,
+     * compute results and grades, and display the scorecard.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

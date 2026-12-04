@@ -1,16 +1,22 @@
 /*
-Rework the program 2, especially the Hint f where if index equals maxDigit, we break from the loop. Here we want to modify to Increase the size of the array i,e maxDigit by 10 if the index is equal to maxDigit. This is done to consider all digits to find the largest and second-largest number 
+Problem 4 - Java Arrays Level 2
+Create a program to store all digits of a number in a dynamically resized array
+(increasing capacity by 10 whenever full) and find the largest and second largest digits.
 Hint => 
-In Hint f inside the loop if the index is equal to maxDigit, increase maxDigit and make digits array to store more elements. 
-To do this, we need to create a new temp array of size maxDigit, copy from the current digits array the digits into the temp array, and assign the current digits array to the temp array
-Now the digits array will be able to store all digits of the number in the array and then find the largest and second largest number
+1. Read the number as a String and initialize an int array digits of size maxDigit = 10.
+2. Loop through each character of the input string, converting it to a digit.
+3. When index equals maxDigit, increase maxDigit by 10 and resize digits using Arrays.copyOf().
+4. Traverse the populated digits array to find the largest and second largest digits without sorting.
+5. Display the largest and second largest digits.
+Name : Manthan Hanchate
+Date : 24-09-2026
+Approach: Reads the number as a String, dynamically grows the int[] array by 10 using Arrays.copyOf(), and tracks the top two digits in a single pass.
 
-Author: Asher Mustafa
-Date: 24-09-2026
 */
 import java.util.*;
 public class Rewordprogram2
 {
+    /* Main method to read a number, dynamically resize the digit array, and find the top two digits */
     public static void main(String[] args)
     {
         Scanner sc=new Scanner(System.in);
@@ -20,10 +26,11 @@ public class Rewordprogram2
         int[] digits = new int[maxDigit];
         int index = 0;
         
+        /* Parse each character into digits[], expanding capacity by 10 when full */
         while (index != s.length()) {
 
             if (index == maxDigit) {
-                // Increase the size of the array by 10
+                /* Increase maxDigit by 10 and copy existing elements into a larger array */
                 maxDigit += 10;
                 
                 // lets see Arrays.copyOf() method
@@ -48,6 +55,7 @@ public class Rewordprogram2
         int largest = Integer.MIN_VALUE;
         int secondLargest = Integer.MIN_VALUE;
 
+        /* Find the largest and second largest distinct digits in a single pass */
         for (int i = 0; i < index; i++) {
             if (digits[i] > largest) {
                 secondLargest = largest;

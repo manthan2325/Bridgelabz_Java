@@ -1,46 +1,43 @@
 /*
- * Problem 1 - Time Zones and ZonedDateTime
- *
- * Program to display the current time in different time zones:
- * GMT - Greenwich Mean Time
- * IST - Indian Standard Time
- * PST - Pacific Standard Time
- *
- * The program:
- * 1. Gets the current date and time.
- * 2. Uses ZoneId to specify different time zones.
- * 3. Uses ZonedDateTime to display the current time in
- *    GMT, IST and PST.
- *
- * Hint =>
- * 1. Use ZonedDateTime to work with date and time.
- * 2. Use ZoneId to specify the required time zones.
- * 3. Use the current time using ZonedDateTime.now().
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Problem 1 - Java Methods Extras
+Write a program to display the current date and time in GMT, IST, and PST using ZonedDateTime and ZoneId.
+Hint => 
+1. Import java.time.ZoneId and java.time.ZonedDateTime.
+2. Call ZonedDateTime.now(ZoneId.of(...)) for "GMT", "Asia/Kolkata", and "America/Los_Angeles".
+3. Print each ZonedDateTime value to the console.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Uses java.time.ZonedDateTime.now() with ZoneId instances for GMT, Asia/Kolkata (IST), and America/Los_Angeles (PST) to obtain and print current times.
+
+*/
 
 import java.time.ZoneId;
 import java.time.ZonedDateTime;
 
 public class TimeZones {
 
+    /*
+     * Entry point: retrieves and displays the current date and time
+     * for GMT, IST, and PST time zones.
+     */
     public static void main(String[] args) {
 
-        // Get current time in GMT
+        /*
+         * Obtain the current ZonedDateTime for GMT, IST (Asia/Kolkata),
+         * and PST (America/Los_Angeles).
+         */
         ZonedDateTime gmtTime =
                 ZonedDateTime.now(ZoneId.of("GMT"));
 
-        // Get current time in IST
         ZonedDateTime istTime =
                 ZonedDateTime.now(ZoneId.of("Asia/Kolkata"));
 
-        // Get current time in PST
         ZonedDateTime pstTime =
                 ZonedDateTime.now(ZoneId.of("America/Los_Angeles"));
 
-        // Display the times
+        /*
+         * Print the formatted ZonedDateTime values for each time zone.
+         */
         System.out.println("Current Time in GMT: " + gmtTime);
         System.out.println("Current Time in IST: " + istTime);
         System.out.println("Current Time in PST: " + pstTime);

@@ -1,60 +1,55 @@
 /*
- * Problem 44 - GCR Methods Level 1
- *
- * Program to check whether two Strings are anagrams of each other.
- *
- * An anagram is a word or String formed by rearranging the
- * characters of another String. Both Strings must contain the
- * same characters with the same frequency.
- *
- * The program:
- * 1. Takes two Strings as input from the user.
- * 2. Checks whether both Strings have the same length.
- * 3. Creates frequency arrays for both Strings.
- * 4. Counts the frequency of each character.
- * 5. Compares the frequency of all characters.
- * 6. Displays whether the Strings are anagrams.
- *
- * Hint =>
- * 1. Create a method to check whether two Strings are anagrams.
- * 2. First check whether their lengths are equal.
- * 3. Create arrays to store the frequency of characters.
- * 4. Use charAt() to find the frequency of each character.
- * 5. Compare the frequency arrays.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Anagram Check - Java String Extras
+Program to check whether two Strings are anagrams of each other.
+Hint => Compare lengths first, count character frequencies using charAt(), and verify both frequency arrays match.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Uses two 256-element ASCII frequency arrays to count character occurrences in both strings and compares them.
+
+*/
 
 import java.util.*;
 
 public class AnagramCheck_ {
 
-    // Method to check whether two Strings are anagrams
+    /*
+     * Method to check whether two Strings are anagrams by comparing
+     * their lengths and character frequency distributions.
+     */
     public static boolean checkAnagram(String text1, String text2) {
 
-        // If lengths are different, they cannot be anagrams
+        /*
+         * If lengths are different, the strings cannot be anagrams.
+         */
         if (text1.length() != text2.length()) {
             return false;
         }
 
-        // Arrays to store frequency of ASCII characters
+        /*
+         * Create frequency arrays for all 256 ASCII characters.
+         */
         int[] frequency1 = new int[256];
         int[] frequency2 = new int[256];
 
-        // Find frequency of characters in first String
+        /*
+         * Count frequency of each character in the first string.
+         */
         for (int i = 0; i < text1.length(); i++) {
             char ch = text1.charAt(i);
             frequency1[ch]++;
         }
 
-        // Find frequency of characters in second String
+        /*
+         * Count frequency of each character in the second string.
+         */
         for (int i = 0; i < text2.length(); i++) {
             char ch = text2.charAt(i);
             frequency2[ch]++;
         }
 
-        // Compare the frequency of each character
+        /*
+         * Compare character frequencies across both arrays.
+         */
         for (int i = 0; i < 256; i++) {
 
             if (frequency1[i] != frequency2[i]) {
@@ -65,6 +60,10 @@ public class AnagramCheck_ {
         return true;
     }
 
+    /*
+     * Main method to read two strings from the user and display
+     * whether they are anagrams.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -75,10 +74,11 @@ public class AnagramCheck_ {
         System.out.print("Enter second string: ");
         String text2 = sc.nextLine();
 
-        // Call the method
+        /*
+         * Invoke checkAnagram and print the result.
+         */
         boolean result = checkAnagram(text1, text2);
 
-        // Display the result
         if (result) {
             System.out.println("The two strings are Anagrams.");
         } else {

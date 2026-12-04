@@ -1,42 +1,26 @@
 /*
- * Problem 28 - GCR Methods Level 1
- *
- * Program to find the frequency of each unique character in a String.
- *
- * The program:
- * 1. Takes a String as input from the user.
- * 2. Finds all the unique characters in the String using charAt()
- *    and nested loops.
- * 3. Creates an integer array of size 256 to store the frequency
- *    of each ASCII character.
- * 4. Finds the frequency of every character in the String.
- * 5. Creates a 2D String array to store the unique characters
- *    and their frequencies.
- * 6. Displays each unique character along with its frequency.
- *
- * Hint =>
- * 1. Create a method to find unique characters using charAt()
- *    and nested loops and return them as a 1D array.
- * 2. Create a method to find the frequency of characters.
- * 3. Use an integer array of size 256 for ASCII character frequencies.
- * 4. Call the uniqueCharacters() method to get the unique characters.
- * 5. Create a 2D String array to store the characters and frequencies.
- * 6. Loop through the unique characters and store their frequencies.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Unique Character Frequency - Java String Level 3
+Program to find the frequency of each unique character in a String and display the result.
+Hint => Find unique characters using charAt() and nested loops, count ASCII frequencies in a 256-element array, and pair them in a 2D String array.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Extracts unique characters via nested loops, counts all ASCII character frequencies in a 256-size array, and maps unique characters to their counts in a 2D String array.
+
+*/
 
 import java.util.*;
 
 public class Characterfreq {
 
-    // Method to find unique characters using nested loops
+    /*
+     * Finds all unique characters in the input string in order of first
+     * appearance using charAt() and nested loops.
+     */
     public static char[] uniqueCharacters(String text) {
 
         int uniqueCount = 0;
 
-        // Count the number of unique characters
+        /* First pass: count how many unique characters exist */
         for (int i = 0; i < text.length(); i++) {
 
             boolean isUnique = true;
@@ -53,12 +37,12 @@ public class Characterfreq {
             }
         }
 
-        // Create an array to store unique characters
+        /* Allocate array sized to the exact number of unique characters */
         char[] unique = new char[uniqueCount];
 
         int index = 0;
 
-        // Store unique characters
+        /* Second pass: populate the unique characters array */
         for (int i = 0; i < text.length(); i++) {
 
             boolean isUnique = true;
@@ -79,25 +63,28 @@ public class Characterfreq {
         return unique;
     }
 
-    // Method to find frequency of unique characters
+    /*
+     * Counts ASCII character frequencies and returns a 2D String array
+     * pairing each unique character with its occurrence count.
+     */
     public static String[][] findFrequency(String text) {
 
-        // Array to store frequency of 256 ASCII characters
+        /* Array to store frequency of all 256 ASCII characters */
         int[] frequency = new int[256];
 
-        // Find frequency of each character
+        /* Count occurrences of each character in the string */
         for (int i = 0; i < text.length(); i++) {
             char ch = text.charAt(i);
             frequency[ch]++;
         }
 
-        // Get unique characters
+        /* Retrieve unique characters in order of appearance */
         char[] unique = uniqueCharacters(text);
 
-        // Create 2D array for character and frequency
+        /* 2D array holding [character, frequency] pairs */
         String[][] result = new String[unique.length][2];
 
-        // Store unique characters and their frequencies
+        /* Populate 2D array with each unique character and its frequency */
         for (int i = 0; i < unique.length; i++) {
             result[i][0] = String.valueOf(unique[i]);
             result[i][1] = String.valueOf(frequency[unique[i]]);
@@ -106,6 +93,10 @@ public class Characterfreq {
         return result;
     }
 
+    /*
+     * Reads a string from the user, computes unique character
+     * frequencies, and prints the tabular output.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

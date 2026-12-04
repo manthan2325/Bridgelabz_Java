@@ -1,30 +1,23 @@
 /*
-2. An organization took up an exercise to find the Body Mass Index (BMI) of all the persons
-in the team. For this create a program to find the BMI and display the height, weight, BMI
-and status of each individual.
+Problem 6 - Java Arrays Level 2
+Create a program to find the Body Mass Index (BMI) and weight status of multiple persons
+using 1D arrays and display each person's height, weight, BMI, and status.
+Hint => 
+1. Take input for the number of persons.
+2. Create separate 1D arrays to store weight, height, BMI, and weight status.
+3. Read and validate positive weight (kg) and height (m) for each person.
+4. Calculate BMI = weight / (height * height) and classify status (Underweight, Normal, Overweight, Obese).
+5. Display height, weight, BMI, and weight status for each person.
+Name : Manthan Hanchate
+Date : 23-09-2026
+Approach: Uses parallel 1D arrays for weight, height, BMI, and weight status with do-while input validation.
 
-Hint =>
-1. Take input for a number of persons.
-2. Create arrays to store the weight, height, BMI, and weight status of the persons.
-3. Take input for the weight and height of the persons.
-4. Calculate the BMI of all the persons and store them in an array and also find the weight status
-of the persons.
-5. Display the height, weight, BMI, and weight status of each person.
-6. Use the table to determine the weight status of the person.
-
-BMI Status:
-<= 18.4      Underweight
-18.5 - 24.9  Normal
-25.0 - 39.9  Overweight
->= 40.0      Obese
-
-* Author: Asher Mustafa
-* Date: 23-09-2026
 */
 
 import java.util.Scanner;
 
 public class BMIUsingArrays {
+    /* Main method to read person measurements, compute BMI and status, and display results */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -36,7 +29,7 @@ public class BMIUsingArrays {
         double[] bmi = new double[number];
         String[] weightStatus = new String[number];
 
-        // Take valid weight and height input for every person.
+        /* Read and validate positive weight and height inputs for each person */
         for (int i = 0; i < number; i++) {
             System.out.println("Person " + (i + 1));
 
@@ -59,7 +52,7 @@ public class BMIUsingArrays {
             } while (height[i] <= 0);
         }
 
-        // Calculate BMI and determine the weight status.
+        /* Calculate BMI for each person and determine their weight status category */
         for (int i = 0; i < number; i++) {
             bmi[i] = weight[i] / (height[i] * height[i]);
 
@@ -74,7 +67,7 @@ public class BMIUsingArrays {
             }
         }
 
-        // Display the details of every person.
+        /* Display height, weight, BMI, and weight status for every person */
         System.out.println("\nPerson Details");
         for (int i = 0; i < number; i++) {
             System.out.println("Person " + (i + 1)

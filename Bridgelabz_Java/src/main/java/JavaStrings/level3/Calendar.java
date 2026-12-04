@@ -1,40 +1,21 @@
 /*
- * Problem 32 - GCR Methods Level 1
- *
- * Program to display a calendar for a given month and year.
- *
- * The program:
- * 1. Takes the month and year as input from the user.
- * 2. Finds the name of the month using a month array.
- * 3. Finds the number of days in the month using a days array.
- * 4. Checks whether the given year is a leap year for February.
- * 5. Finds the first day of the month using the Gregorian
- *    calendar algorithm.
- * 6. Displays the calendar with proper spacing for the days.
- *
- * Hint =>
- * 1. Create a method to get the name of the month using an array.
- * 2. Create a method to get the number of days in the month.
- * 3. Create a method to check whether the year is a leap year.
- * 4. Create a method to find the first day of the month using:
- *
- *    y0 = y - (14 - m) / 12
- *    x  = y0 + y0 / 4 - y0 / 100 + y0 / 400
- *    m0 = m + 12 * ((14 - m) / 12) - 2
- *    d0 = (d + x + 31 * m0 / 12) % 7
- *
- * 5. Use two for loops to display the calendar.
- * 6. Use %3d to properly align the days.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Monthly Calendar Display - Java String Level 3
+Program to display a formatted calendar for a given month and year.
+Hint => Use arrays for month names and days, check leap year for February, compute the starting weekday using the Gregorian calendar formula, and align days with %3d.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Resolves month name, day count (with leap-year adjustment), and starting day of week via Gregorian formula, then prints an aligned calendar grid.
+
+*/
 
 import java.util.*;
 
 public class Calendar {
 
-    // Method to get the name of the month
+    /*
+     * Returns the full name of the month corresponding to
+     * the 1-based month number (1 = January .. 12 = December).
+     */
     public static String getMonthName(int month) {
 
         String[] months = {
@@ -46,7 +27,10 @@ public class Calendar {
         return months[month - 1];
     }
 
-    // Method to check whether the year is a leap year
+    /*
+     * Checks whether the given year is a leap year according
+     * to Gregorian calendar rules.
+     */
     public static boolean isLeapYear(int year) {
 
         if ((year % 400 == 0) ||
@@ -57,7 +41,10 @@ public class Calendar {
         return false;
     }
 
-    // Method to get the number of days in the month
+    /*
+     * Returns the total number of days in the specified month
+     * and year, accounting for 29 days in February on leap years.
+     */
     public static int getNumberOfDays(int month, int year) {
 
         int[] days = {
@@ -65,7 +52,7 @@ public class Calendar {
             31, 31, 30, 31, 30, 31
         };
 
-        // February has 29 days in a leap year
+        /* February has 29 days in a leap year */
         if (month == 2 && isLeapYear(year)) {
             return 29;
         }
@@ -73,7 +60,10 @@ public class Calendar {
         return days[month - 1];
     }
 
-    // Method to find the first day of the month
+    /*
+     * Calculates the day of the week (0 = Sunday .. 6 = Saturday)
+     * for the 1st of the given month and year using the Gregorian algorithm.
+     */
     public static int getFirstDay(int month, int year) {
 
         int day = 1;
@@ -89,28 +79,31 @@ public class Calendar {
         return d0;
     }
 
-    // Method to display the calendar
+    /*
+     * Prints the month header, weekday labels, leading spaces for
+     * the first day, and all days of the month in a weekly grid.
+     */
     public static void displayCalendar(int month, int year) {
 
         String monthName = getMonthName(month);
         int numberOfDays = getNumberOfDays(month, year);
         int firstDay = getFirstDay(month, year);
 
-        // Display month and year
+        /* Print month/year title and weekday header */
         System.out.println("\n      " + monthName + " " + year);
         System.out.println(" Sun Mon Tue Wed Thu Fri Sat");
 
-        // First loop for indentation
+        /* Print leading indentation before day 1 */
         for (int i = 0; i < firstDay; i++) {
             System.out.print("    ");
         }
 
-        // Second loop to display days
+        /* Print each day of the month and wrap after Saturday */
         for (int day = 1; day <= numberOfDays; day++) {
 
             System.out.printf("%3d", day);
 
-            // Move to next line after Saturday
+            /* Break to a new line at the end of each week */
             if ((day + firstDay) % 7 == 0) {
                 System.out.println();
             }
@@ -119,6 +112,10 @@ public class Calendar {
         System.out.println();
     }
 
+    /*
+     * Reads month and year inputs from the user and displays
+     * the corresponding monthly calendar.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

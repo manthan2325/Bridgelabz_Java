@@ -1,16 +1,19 @@
+/*
+Problem 6 - Java String Level 1
+Program to return all characters in a string using a user-defined method and compare with toCharArray().
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Extract each character of the string into a char array using charAt(), then compare it element-by-element against the built-in toCharArray() result.
+
+*/
+
 import java.util.*;
 
-/*
- * Problem 6 - GCR Methods Level 1
- * Program to return all the characters in a string using a
- * user-defined method and compare the result with the built-in
- * toCharArray() method.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
-
 public class StringCharacters {
+    /*
+     * Converts a string into a character array manually by iterating
+     * through each index and copying characters using charAt().
+     */
     // Method to return characters without using toCharArray()
     public static char[] func1(String s){
         int n = s.length();
@@ -20,6 +23,11 @@ public class StringCharacters {
         }
         return result;
     }
+
+    /*
+     * Compares two character arrays element by element and returns true
+     * if they have the same length and identical characters.
+     */
     // Method to compare two character arrays
     public static boolean func(char[] str1,char[] str2){
         if(str1.length != str2.length){
@@ -32,6 +40,11 @@ public class StringCharacters {
         }
         return true;
     }
+
+    /*
+     * Main method: reads a string, extracts characters using both manual
+     * and built-in methods, compares the arrays, and prints the result.
+     */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         // Take string input

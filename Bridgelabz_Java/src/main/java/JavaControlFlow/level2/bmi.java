@@ -1,24 +1,28 @@
 /*
- * Problem 7 - GCR Control Flow Level 2
- * Create a program to find the BMI of a person
- * Hint =>
- * Take user input in double for the weight (in kg) of the person and height (in
- * cm) for the person and store it in the corresponding variable.
- * Use the formula BMI = weight / (height * height). Note unit is kg/m^2. For
- * this convert cm to meter
- * Use the table to determine the weight status of the person
- * 
- * 
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Problem 7 - Java Control Flow Level 2
+Create a program to find the BMI of a person and determine their weight status.
+Hint => 
+Take user input in double for the weight (in kg) and height (in cm) of the person.
+Convert height from cm to meters by dividing by 100.
+Calculate BMI using the formula BMI = weight / (height * height).
+Use if-else-if statements to determine the weight status (Underweight, Normal, Overweight, or Obese).
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Read weight in kg and height in cm, convert height to meters, compute BMI, and classify weight status using an if-else-if ladder.
+
+*/
 
 import java.util.Scanner;
 
 public class bmi {
+    /*
+     * Main method to read weight and height, compute BMI,
+     * and display the corresponding weight status.
+     */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
+        /* Read weight (kg) and height (cm) from the user */
         System.out.print("Enter weight kg: ");
         double weight = sc.nextDouble();
 
@@ -33,6 +37,7 @@ public class bmi {
 
         System.out.println("BMI = " + bmi);
 
+        /* Classify BMI into weight status categories */
         if (bmi <= 18.4) {
             System.out.println("Status = Underweight");
         } else if (bmi <= 24.9) {

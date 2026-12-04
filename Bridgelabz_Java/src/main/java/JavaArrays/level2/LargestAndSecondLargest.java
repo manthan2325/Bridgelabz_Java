@@ -1,29 +1,32 @@
 /*
-Create a program to store the digits of the number in an array and find the largest and second largest element of the array.
+Problem 3 - Java Arrays Level 2
+Create a program to read 10 integers from the user into a list and find the largest
+and second largest elements.
 Hint => 
-Create a number variable and Take user input. 
-Define an array to store the digits. Set the size of the array to maxDigit variable initially set to 10
-Create an integer variable index with the value 0 to reflect the array index.
-Use a loop to iterate until the number is not equal to 0.
-Remove the last digit from the number in each iteration and add it to the array.
-Increment the index by 1 in each iteration and if the index count equals maxDigit then break out of the loop and the remaining digits are not added to the array
-Define variable to store largest and second largest digit and initialize it to zero
-Loop through the array and use conditional statements to find the largest and second largest number in the array
-Finally display the largest  and second-largest number
+1. Create an ArrayList<Integer> to store the 10 input numbers.
+2. Use a loop to read 10 integers from the user and add them to the list.
+3. Sort the list in ascending order using Collections.sort().
+4. Retrieve and display the last element as the largest and the second-to-last element as the second largest.
+Name : Manthan Hanchate
+Date : 25-09-2026
+Approach: Stores 10 user-entered integers in an ArrayList and sorts it with Collections.sort() to get the top two values.
 
 */
 import java.util.*;
 public class LargestAndSecondLargest
 {
+    /* Main method to read 10 integers, sort them, and display the largest and second largest */
     public static void main(String[] args)
     {
         Scanner sc=new Scanner(System.in);
         ArrayList<Integer> arr=new ArrayList<>();
+        /* Read 10 integers from the user into the list */
         for(int i =0 ;i<10;i++)
         {
             System.out.print("Enter number "+(i+1)+": ");
             arr.add(sc.nextInt());
         }
+        /* Sort the list in ascending order and print the largest and second largest elements */
         Collections.sort(arr);
         System.out.println("Largest number: "+arr.get(arr.size()-1));
         System.out.println("Second largest number: "+arr.get(arr.size()-2));

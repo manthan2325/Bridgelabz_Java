@@ -1,15 +1,19 @@
+/*
+Problem 5 - Java String Level 1
+Program to create a substring using charAt() and compare it with the built-in substring() method.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Build a substring manually from start to end using charAt() and StringBuilder, then compare it character by character with String.substring().
+
+*/
+
 import java.util.*;
 
-/*
- * Problem 5 - GCR Methods Level 1
- * Program to create a substring using charAt() method and compare it
- * with the substring created using the built-in substring() method.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
-
 public class Substring {
+    /*
+     * Builds a substring from index start (inclusive) to end (exclusive)
+     * by appending characters with charAt() into a StringBuilder.
+     */
     public static String func(String s,int start,int end){
         StringBuilder a = new StringBuilder();
         for(int i=start;i<end;i++){
@@ -17,6 +21,11 @@ public class Substring {
         }
         return a.toString();
     }
+
+    /*
+     * Compares two strings character by character and returns true
+     * if their lengths and all characters match.
+     */
     public static boolean func1(String sub,String sub_method){
         int n = sub.length();
         int m = sub_method.length();
@@ -30,6 +39,11 @@ public class Substring {
         }
         return true;
     }
+
+    /*
+     * Main method: reads a string and start/end indices, creates substrings
+     * using both manual and built-in methods, and prints whether they match.
+     */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         // Take string and start and end index as input

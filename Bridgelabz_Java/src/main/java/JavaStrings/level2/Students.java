@@ -1,33 +1,21 @@
 /*
- * Problem 21 - GCR Methods Level 1
- *
- * Program to generate the age of 10 students and check whether each
- * student is eligible to vote based on their age.
- *
- * The program:
- * 1. Generates random 2-digit ages for n students.
- * 2. Stores the ages in a 1D integer array.
- * 3. Checks whether each student can vote.
- * 4. Stores the age and voting result in a 2D String array.
- * 5. Displays the student age and voting result in tabular format.
- *
- * Hint =>
- * 1. Create a method to generate random 2-digit ages for n students
- *    and return the ages in a 1D array.
- * 2. Create a method that takes the age array and returns a 2D String
- *    array containing the age and true or false for voting eligibility.
- * 3. If the age is negative, the student cannot vote.
- * 4. If the age is 18 or above, the student can vote.
- * 5. Create a method to display the 2D String array in tabular format.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Student Voting Eligibility Checker - Java String Level 2
+Program to generate random 2-digit ages for n students, check voting eligibility (age >= 18), and display the results in tabular format.
+Hint => Generate random ages in a 1D int array, evaluate voting eligibility in a 2D String array ("true"/"false"), and display the table.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Generates random 2-digit ages using Math.random(), evaluates voting eligibility against age 18 into a 2D String array, and prints the results in a table.
+
+*/
 
 import java.util.Scanner;
 
 public class Students {
 
+    /*
+     * Generates random 2-digit student ages (10 to 59) for n students
+     * and returns them in a 1D integer array.
+     */
     public static int[] func(int n){
         int[] arr = new int[n];
         for(int i=0;i<n;i++){
@@ -35,9 +23,14 @@ public class Students {
         }
         return arr;
     }
+    /*
+     * Evaluates voting eligibility for each student age and returns a 2D String
+     * array containing the age and "true" or "false".
+     */
     public static String[][] Student(int[] arr){
         int n = arr.length;
         String[][] result = new String[n][2];
+        /* Check if age is negative, under 18, or 18 and above */
         for(int i=0;i<n;i++){
             int age = arr[i];
             result[i][0] = String.valueOf(age);
@@ -51,6 +44,10 @@ public class Students {
         }
         return result;
     }
+    /*
+     * Displays the 2D array of student numbers, ages, and voting eligibility
+     * in tabular format.
+     */
     public static void displayResult(String[][] result) {
 
         System.out.println("\nStudent\tAge\tCan Vote");
@@ -65,6 +62,10 @@ public class Students {
             );
         }
     }
+    /*
+     * Main method to read the number of students, generate ages,
+     * determine voting eligibility, and display the result table.
+     */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();

@@ -1,51 +1,21 @@
 /*
- * Problem 33 - GCR Methods Level 1
- *
- * Program to create a deck of cards, initialize the deck,
- * shuffle the deck, and distribute the cards among players.
- *
- * The program:
- * 1. Creates a deck using 4 suits and 13 ranks.
- * 2. Initializes all 52 cards in the deck.
- * 3. Shuffles the deck using random card positions.
- * 4. Takes the number of cards to distribute and the number
- *    of players as input.
- * 5. Checks whether the cards can be equally distributed
- *    among the given number of players.
- * 6. Creates a 2D array to store the cards of each player.
- * 7. Distributes the cards among the players.
- * 8. Displays the cards received by each player.
- *
- * Hint =>
- * 1. Create suits:
- *    Hearts, Diamonds, Clubs and Spades.
- *
- * 2. Create ranks:
- *    2, 3, 4, 5, 6, 7, 8, 9, 10, Jack, Queen, King and Ace.
- *
- * 3. Calculate the number of cards:
- *    numOfCards = suits.length * ranks.length
- *
- * 4. Create a method to initialize the deck. Each card should
- *    be stored as "rank of suit".
- *
- * 5. Create a method to shuffle the deck by swapping each card
- *    with a random card from the remaining deck.
- *
- * 6. Create a method to distribute n cards among x players.
- *    The cards must be equally divisible among the players.
- *
- * 7. Create a method to print the players and their cards.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Deck of Cards Shuffle and Distribute - Java String Level 3
+Program to initialize a 52-card deck, shuffle it randomly, and distribute cards equally among players.
+Hint => Combine 4 suits and 13 ranks into "rank of suit" strings, shuffle by swapping with random remaining indices, and deal into a 2D players array if divisible.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Builds a 52-card deck from suits and ranks, performs a Fisher-Yates style shuffle using Math.random(), and deals cards into a 2D player-card array when evenly divisible.
+
+*/
 
 import java.util.*;
 
 public class DeckOfCards {
 
-    // Method to initialize the deck
+    /*
+     * Initializes and returns the full deck by combining each suit
+     * with every rank in "rank of suit" format.
+     */
     public static String[] initializeDeck(String[] suits, String[] ranks) {
 
         int numOfCards = suits.length * ranks.length;
@@ -54,7 +24,7 @@ public class DeckOfCards {
 
         int index = 0;
 
-        // Create each card using rank and suit
+        /* Populate deck with all suit and rank combinations */
         for (int i = 0; i < suits.length; i++) {
 
             for (int j = 0; j < ranks.length; j++) {
@@ -67,18 +37,21 @@ public class DeckOfCards {
         return deck;
     }
 
-    // Method to shuffle the deck
+    /*
+     * Shuffles the deck in place by swapping each card with a
+     * randomly chosen card from the remaining unshuffled portion.
+     */
     public static String[] shuffleDeck(String[] deck) {
 
         int n = deck.length;
 
         for (int i = 0; i < n; i++) {
 
-            // Generate random card number from i to n-1
+            /* Pick a random index in the range [i, n - 1] */
             int randomCardNumber =
                     i + (int) (Math.random() * (n - i));
 
-            // Swap cards
+            /* Swap current card with the randomly selected card */
             String temp = deck[i];
             deck[i] = deck[randomCardNumber];
             deck[randomCardNumber] = temp;
@@ -87,12 +60,15 @@ public class DeckOfCards {
         return deck;
     }
 
-    // Method to distribute cards among players
+    /*
+     * Distributes numberOfCards equally among numberOfPlayers into
+     * a 2D String array, returning null if not evenly divisible.
+     */
     public static String[][] distributeCards(String[] deck,
                                                int numberOfCards,
                                                int numberOfPlayers) {
 
-        // Check if cards can be equally distributed
+        /* Return null when cards cannot be divided equally */
         if (numberOfCards % numberOfPlayers != 0) {
             return null;
         }
@@ -103,7 +79,7 @@ public class DeckOfCards {
 
         int index = 0;
 
-        // Distribute cards one by one
+        /* Assign cards sequentially to each player */
         for (int i = 0; i < numberOfPlayers; i++) {
 
             for (int j = 0; j < cardsPerPlayer; j++) {
@@ -116,7 +92,9 @@ public class DeckOfCards {
         return players;
     }
 
-    // Method to print players and their cards
+    /*
+     * Prints each player's number followed by all cards dealt to them.
+     */
     public static void printPlayers(String[][] players) {
 
         for (int i = 0; i < players.length; i++) {
@@ -129,6 +107,10 @@ public class DeckOfCards {
         }
     }
 
+    /*
+     * Sets up suits and ranks, initializes and shuffles the deck,
+     * reads distribution inputs, validates them, and prints dealt hands.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

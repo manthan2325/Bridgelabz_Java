@@ -1,31 +1,33 @@
+/*
+Problem 3 - Java Arrays Level 1
+Write a FizzBuzz program that takes an integer n, checks if it is positive,
+loops from 0 to n, stores "FizzBuzz", "Fizz", or "Buzz" in a String array
+for multiples of 3 and/or 5, and prints each element of the array.
+Hint => 
+Read an integer n and create a String array of size n + 1.
+If n > 0, loop from 0 to n and assign "FizzBuzz" for multiples of both 3 and 5,
+"Fizz" for multiples of 3, and "Buzz" for multiples of 5.
+Loop through the array from 0 to n and print each stored element.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Populate a String array of size n + 1 with FizzBuzz labels for multiples of 3 and 5, then print all entries.
+
+*/
+
 import java.util.*;
 
-/*
- * Problem 1 - GCR Arrays Level 2
- * Write a program for FizzBuzz.
- * Take a number as user input and check if it is a positive integer.
- * If it is positive, loop from 0 to the number and save the number in
- * a String array.
- * For multiples of 3, save "Fizz" instead of the number.
- * For multiples of 5, save "Buzz" instead of the number.
- * For multiples of both 3 and 5, save "FizzBuzz".
- * Finally, print the array results for each index position in the format
- * Position 1 = 1, Position 3 = Fizz, and so on.
- * Hint =>
- * Create a String array to save the FizzBuzz results.
- * Use a loop to check each number and store the appropriate result in the array.
- * Finally, loop through the array again to display the results based on
- * the index position.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
-
 public class FizzBuzz {
+    /*
+     * Main method to compute and display FizzBuzz results for 0 through n.
+     */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         String[] arr = new String[n+1];
+
+        /*
+         * Populate the array with FizzBuzz, Fizz, or Buzz when n is positive.
+         */
         if(n > 0){
             for(int i=0;i<=n;i++){
                 if(i % 3 ==0 && i % 5 == 0){
@@ -39,6 +41,10 @@ public class FizzBuzz {
                 }
              }
         }
+
+        /*
+         * Print every element from the FizzBuzz array.
+         */
         for(int i=0;i<=n;i++){
             System.out.println(arr[i]);
         }

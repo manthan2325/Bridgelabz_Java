@@ -1,17 +1,21 @@
 /*
- * Problem 15 - GCR Methods Level 1
- * Program to split text into words using charAt() and compare
- * the result with the built-in split() method.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Split Words Without Built-in split() - Java String Level 2
+Program to split text into words using charAt() without built-in length() or split(), and compare the result with String.split().
+Hint => Find string length via StringIndexOutOfBoundsException, locate space indexes using charAt(), extract words, and compare both arrays.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Determines string length without length(), records space positions to slice words manually via charAt(), and verifies equality against built-in split(" ").
+
+*/
 
 import java.util.*;
 
 public class SplitWords {
 
-    // Method to find length without using length()
+    /*
+     * Finds the length of a String without using the built-in length() method
+     * by incrementing an index until StringIndexOutOfBoundsException is thrown.
+     */
     public static int findLength(String text) {
 
         int count = 0;
@@ -28,7 +32,10 @@ public class SplitWords {
         return count;
     }
 
-    // Method to split text into words using charAt()
+    /*
+     * Splits the input text into an array of words using charAt() by counting spaces,
+     * recording space indexes, and extracting characters between boundaries.
+     */
     public static String[] splitWords(String text) {
 
         int length = findLength(text);
@@ -83,7 +90,10 @@ public class SplitWords {
         return words;
     }
 
-    // Method to compare two String arrays
+    /*
+     * Compares two String arrays element-by-element to verify
+     * whether they have identical length and matching words.
+     */
     public static boolean compareArrays(String[] arr1, String[] arr2) {
 
         if (arr1.length != arr2.length) {
@@ -100,6 +110,10 @@ public class SplitWords {
         return true;
     }
 
+    /*
+     * Main method to read input text, split it using both custom and built-in
+     * methods, and display whether both results match.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

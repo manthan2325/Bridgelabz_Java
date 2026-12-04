@@ -1,29 +1,23 @@
 /*
-4. Create a program to take input marks of students in 3 subjects physics, chemistry, and maths.
-Compute the percentage and then calculate the grade as per the following guidelines.
-
-Grade A: 80% and above
-Grade B: 70-79%
-Grade C: 60-69%
-Grade D: 50-59%
-Grade E: 40-49%
-Grade R: 39% and below
-
-Hint =>
+Problem 8 - Java Arrays Level 2
+Create a program to take input marks of students in 3 subjects (Physics, Chemistry, and Maths)
+using 1D arrays, compute their percentage, and assign grades accordingly.
+Hint => 
 1. Take input for the number of students.
-2. Create arrays to store marks, percentages, and grades of the students.
-3. Take input for marks of students in physics, chemistry, and maths. If the marks are negative,
-ask the user to enter positive values and decrement the index.
-4. Calculate the percentage and grade of the students based on the percentage.
-5. Display the marks, percentages, and grades of each student.
+2. Create separate 1D arrays for physics, chemistry, maths, percentage, and grade.
+3. Read and validate marks (0 to 100) for each subject per student.
+4. Calculate each student's percentage and assign grade (A >= 80, B >= 70, C >= 60, D >= 50, E >= 40, R < 40).
+5. Display marks, percentage, and grade for each student.
+Name : Manthan Hanchate
+Date : 23-09-2026
+Approach: Uses parallel 1D arrays for each subject, percentage, and grade with do-while range validation (0-100).
 
-* Author: Asher Mustafa
-* Date: 23-09-2026
 */
 
 import java.util.Scanner;
 
 public class StudentMarksGrade {
+    /* Main method to read subject marks, compute percentages and grades, and display results */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -36,7 +30,7 @@ public class StudentMarksGrade {
         double[] percentage = new double[number];
         char[] grade = new char[number];
 
-        // Take valid marks for every student.
+        /* Read and validate marks (0-100) for each subject per student */
         for (int i = 0; i < number; i++) {
             System.out.println("Student " + (i + 1));
 
@@ -68,7 +62,7 @@ public class StudentMarksGrade {
             } while (maths[i] < 0 || maths[i] > 100);
         }
 
-        // Calculate percentage and grade for every student.
+        /* Compute percentage and determine grade for each student */
         for (int i = 0; i < number; i++) {
             int total = physics[i] + chemistry[i] + maths[i];
             percentage[i] = total / 3.0;
@@ -88,7 +82,7 @@ public class StudentMarksGrade {
             }
         }
 
-        // Display marks, percentage, and grade.
+        /* Display marks, percentage, and grade for all students */
         System.out.println("\nStudent Results");
         for (int i = 0; i < number; i++) {
             System.out.println("Student " + (i + 1)

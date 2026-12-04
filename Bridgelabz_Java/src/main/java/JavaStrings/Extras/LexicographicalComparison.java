@@ -1,50 +1,38 @@
 /*
- * Problem 41 - GCR Methods Level 1
- *
- * Program to compare two Strings lexicographically without using
- * any built-in compare methods.
- *
- * Lexicographical comparison means comparing two Strings in the
- * same way as words are arranged in a dictionary.
- *
- * The program:
- * 1. Takes two Strings as input from the user.
- * 2. Compares the characters of both Strings using charAt().
- * 3. If two characters are different, their character values are
- *    compared to determine which String comes first.
- * 4. If all common characters are equal, the lengths of the Strings
- *    are compared.
- * 5. Displays whether the first String is smaller, equal to, or
- *    greater than the second String.
- *
- * Hint =>
- * 1. Create a method to compare two Strings lexicographically.
- * 2. Use charAt() to compare characters at the same position.
- * 3. If the characters are different, return the difference between
- *    their character values.
- * 4. If all compared characters are equal, compare the lengths.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Lexicographical Comparison - Java String Extras
+Program to compare two Strings lexicographically without using built-in compare methods.
+Hint => Compare characters at each index using charAt(), return their difference on mismatch, or compare lengths if all common characters match.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Iterates up to the shorter string's length comparing characters by ASCII difference, falling back to length difference.
+
+*/
 
 import java.util.*;
 
 public class LexicographicalComparison {
 
-    // Method to compare two Strings lexicographically
+    /*
+     * Method to compare two Strings lexicographically without built-in
+     * comparison methods.
+     */
     public static int compareStrings(String text1, String text2) {
 
         int minLength;
 
-        // Find the length of the smaller String
+        /*
+         * Determine the length of the shorter string to bound the loop.
+         */
         if (text1.length() < text2.length()) {
             minLength = text1.length();
         } else {
             minLength = text2.length();
         }
 
-        // Compare characters one by one
+        /*
+         * Compare characters one by one and return the difference at the
+         * first mismatching position.
+         */
         for (int i = 0; i < minLength; i++) {
 
             char ch1 = text1.charAt(i);
@@ -55,10 +43,16 @@ public class LexicographicalComparison {
             }
         }
 
-        // If common characters are same, compare lengths
+        /*
+         * If all common characters match, compare string lengths.
+         */
         return text1.length() - text2.length();
     }
 
+    /*
+     * Main method to read two strings from the user and display their
+     * lexicographical ordering.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -69,10 +63,11 @@ public class LexicographicalComparison {
         System.out.print("Enter second string: ");
         String text2 = sc.nextLine();
 
-        // Call the method
+        /*
+         * Compare the two strings and display the ordering result.
+         */
         int result = compareStrings(text1, text2);
 
-        // Display the result
         if (result == 0) {
             System.out.println("Both strings are equal.");
         } else if (result < 0) {

@@ -1,40 +1,30 @@
 /*
- * Problem 42 - GCR Methods Level 1
- *
- * Program to find the most frequent character in a String
- * using a hash method.
- *
- * The program:
- * 1. Takes a String as input from the user.
- * 2. Creates a HashMap to store each character and its frequency.
- * 3. Loops through the String and updates the frequency of
- *    each character.
- * 4. Finds the character having the highest frequency.
- * 5. Displays the most frequent character and its frequency.
- *
- * Hint =>
- * 1. Create a method to find the most frequent character.
- * 2. Use a HashMap to store characters and their frequencies.
- * 3. Loop through the String using charAt().
- * 4. Update the frequency of each character in the HashMap.
- * 5. Loop through the HashMap to find the character with
- *    the highest frequency.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Most Frequent Character - Java String Extras
+Program to find the most frequent character in a String using a HashMap.
+Hint => Use a HashMap to count character frequencies via charAt(), then iterate over entries to find the maximum.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Populates a HashMap<Character, Integer> with character counts and scans entries to find the highest frequency character.
+
+*/
 
 import java.util.*;
 
 public class MostFrequentCharacter {
 
-    // Method to find the most frequent character
+    /*
+     * Method to find and return the most frequent character in a String.
+     */
     public static char findMostFrequent(String text) {
 
-        // HashMap to store character and its frequency
+        /*
+         * HashMap to store each character and its occurrence count.
+         */
         HashMap<Character, Integer> frequency = new HashMap<>();
 
-        // Find frequency of each character
+        /*
+         * Count the frequency of each character in the string.
+         */
         for (int i = 0; i < text.length(); i++) {
 
             char ch = text.charAt(i);
@@ -49,7 +39,10 @@ public class MostFrequentCharacter {
         char mostFrequent = text.charAt(0);
         int maxFrequency = 0;
 
-        // Find the character with highest frequency
+        /*
+         * Iterate through the frequency map to identify the character
+         * with the highest count.
+         */
         for (Map.Entry<Character, Integer> entry : frequency.entrySet()) {
 
             if (entry.getValue() > maxFrequency) {
@@ -63,6 +56,10 @@ public class MostFrequentCharacter {
         return mostFrequent;
     }
 
+    /*
+     * Main method to read a string from the user and display its most
+     * frequent character.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -70,10 +67,11 @@ public class MostFrequentCharacter {
         System.out.print("Enter a string: ");
         String text = sc.nextLine();
 
-        // Call the method
+        /*
+         * Find and display the most frequent character.
+         */
         char result = findMostFrequent(text);
 
-        // Display the result
         System.out.println("Most frequent character: " + result);
 
         sc.close();

@@ -1,41 +1,31 @@
 /*
- * Problem 27 - GCR Methods Level 1
- *
- * Program to find the frequency of each character in a String
- * using the charAt() method and display the result.
- *
- * The program:
- * 1. Takes a String as input from the user.
- * 2. Creates an integer array of size 256 to store the frequency
- *    of each ASCII character.
- * 3. Uses charAt() to access each character in the String.
- * 4. Counts the frequency of each character.
- * 5. Creates a 2D array to store the characters and their frequencies.
- * 6. Displays each character along with its frequency.
- *
- * Hint =>
- * 1. Create a method to find the frequency of characters in a String
- *    using the charAt() method.
- * 2. Use an integer array of size 256 to store character frequencies.
- * 3. Use the ASCII value of each character as the array index.
- * 4. Loop through the String to find the frequency of each character.
- * 5. Create a 2D array to store the characters and their frequencies.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Character Frequency (Single-Occurrence Filter) - Java String Level 3
+Program to compute character frequencies in a String using charAt() and store characters with frequency 1 in a 2D String array.
+Hint => Use a 256-element integer array indexed by ASCII value via charAt(), then populate a 2D String array for characters whose count equals 1.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Counts ASCII character frequencies in a 256-size array using charAt() and stores characters occurring once along with their frequency in a 2D String array.
+
+*/
 
 import java.util.*;
 
 public class Characterfrequency {
+    /*
+     * Counts ASCII character frequencies in the input string and
+     * records characters with a frequency of 1 in a 2D String array.
+     */
     public static String[][] func(String s){
         int n = s.length();
+        /* Frequency table for 256 ASCII characters */
         int[] freqc = new int[256];
+        /* First pass: count occurrences of each character */
         for(int i=0;i<n;i++){
             char c = s.charAt(i);
             freqc[c]++;
         }
         String[][] temp = new String[n][2];
+        /* Second pass: store characters with frequency == 1 */
         for(int i=0;i<n;i++){
             char c = s.charAt(i);
             if(freqc[c] == 1){
@@ -45,6 +35,10 @@ public class Characterfrequency {
         }
         return temp;
     }
+    /*
+     * Reads a token from standard input, computes character frequencies,
+     * and prints each entry from the resulting 2D array.
+     */
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         String s = sc.next();

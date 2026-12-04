@@ -1,49 +1,47 @@
 /*
- * Problem 4 - Date Comparison
- *
- * Program to compare two dates and check whether the first date
- * is before, after, or the same as the second date.
- *
- * The program:
- * 1. Takes two dates as input from the user.
- * 2. Converts the input dates into LocalDate objects.
- * 3. Uses isBefore() to check if the first date is before the second.
- * 4. Uses isAfter() to check if the first date is after the second.
- * 5. Uses isEqual() to check if both dates are the same.
- * 6. Displays the comparison result.
- *
- * Hint =>
- * 1. Use LocalDate to store the dates.
- * 2. Use isBefore() to check if a date is before another date.
- * 3. Use isAfter() to check if a date is after another date.
- * 4. Use isEqual() to check if two dates are equal.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Problem 4 - Java Methods Extras
+Write a program to compare two dates entered by the user and determine whether the first date is before, after, or equal to the second date.
+Hint => 
+1. Read two date strings in yyyy-MM-dd format and parse them with LocalDate.parse().
+2. Use isBefore(), isAfter(), and isEqual() to compare the two LocalDate instances.
+3. Print the corresponding comparison result.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Parses both input strings into LocalDate objects and evaluates their chronological order using isBefore(), isAfter(), and isEqual().
+
+*/
 
 import java.time.LocalDate;
 import java.util.Scanner;
 
 public class DateComparison {
 
+    /*
+     * Reads two dates from the user, parses them into LocalDate objects,
+     * and prints whether the first is before, after, or equal to the second.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
 
-        // Take the first date as input
+        /*
+         * Read both date strings from standard input.
+         */
         System.out.print("Enter first date (yyyy-MM-dd): ");
         String input1 = sc.nextLine();
 
-        // Take the second date as input
         System.out.print("Enter second date (yyyy-MM-dd): ");
         String input2 = sc.nextLine();
 
-        // Convert the input Strings into LocalDate
+        /*
+         * Parse the input strings into LocalDate instances.
+         */
         LocalDate date1 = LocalDate.parse(input1);
         LocalDate date2 = LocalDate.parse(input2);
 
-        // Compare the two dates
+        /*
+         * Compare the chronological order of the two dates.
+         */
         if (date1.isBefore(date2)) {
             System.out.println("The first date is before the second date.");
         } else if (date1.isAfter(date2)) {

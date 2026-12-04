@@ -1,29 +1,25 @@
 /*
- * Problem 1 - GCR 2D Arrays Level 1
- * Working with Multi-Dimensional Arrays.
- * Create a Java program to create a 2D Array and copy the 2D Array
- * into a single dimension array.
- * Hint =>
- * Take user input for the number of rows and columns.
- * Create a 2D array (Matrix) using the given rows and columns.
- * Take user input for each element of the 2D array.
- * Create a 1D array of size rows * columns to store all the elements
- * of the 2D array.
- * Define an index variable and initialize it to zero.
- * Use a nested for loop to traverse through the 2D array.
- * Use the outer for loop to access each row.
- * Use the inner for loop to access each element in the row.
- * Copy every element of the 2D array into the 1D array and increment
- * the index after storing each element.
- * Finally, display the elements of the 1D array.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Problem 5 - Java Arrays Level 1
+Create a Java program to read a 2D array (matrix) and copy its elements
+into a 1D array, then display the 1D array.
+Hint => 
+Take user input for rows and columns and create a 2D array matrix.
+Use nested loops to read each element into the 2D matrix.
+Create a 1D array of size rows * columns and initialize index to 0.
+Traverse the 2D matrix row by row, copying each element into the 1D array and incrementing index.
+Display all elements of the resulting 1D array.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Flatten a rows-by-columns 2D integer matrix into a 1D array using row-major traversal with a tracking index.
+
+*/
 
 import java.util.*;
 
 public class MatrixToArray {
+    /*
+     * Main method to read a 2D matrix, flatten it into a 1D array, and print the result.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -33,6 +29,9 @@ public class MatrixToArray {
 
         int[][] matrix = new int[rows][columns];
 
+        /*
+         * Read elements into the 2D matrix.
+         */
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j < columns; j++) {
                 matrix[i][j] = sc.nextInt();
@@ -43,6 +42,9 @@ public class MatrixToArray {
 
         int index = 0;
 
+        /*
+         * Copy each element from the 2D matrix into the 1D array in row-major order.
+         */
         for (int i = 0; i < rows; i++) {
             for (int j = 0; j < columns; j++) {
                 array[index] = matrix[i][j];
@@ -52,6 +54,9 @@ public class MatrixToArray {
 
         System.out.println("1D Array:");
 
+        /*
+         * Display all elements of the flattened 1D array.
+         */
         for (int i = 0; i < array.length; i++) {
             System.out.print(array[i] + " ");
         }

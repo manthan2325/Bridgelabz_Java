@@ -1,24 +1,23 @@
 /*
-Problem - Youngest and Tallest Friend
-Create a program to find the youngest friends among 3 Amar, Akbar, and Anthony
-based on their ages and the tallest among the friends based on their heights.
+Problem 2 - Java Arrays Level 2
+Create a program to find the youngest and tallest among 3 friends (Amar, Akbar, and Anthony)
+based on their ages and heights.
+Hint => 
+1. Store the 3 friends' names, ages, and heights in ArrayList collections.
+2. Loop 3 times to take user input for each friend's age and height (in cm).
+3. Initialize youngestIndex and tallestIndex to 0, then iterate through indices 1 to 2 to find the minimum age and maximum height.
+4. Display the youngest friend and the tallest friend along with their respective age and height.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Uses parallel ArrayList collections for names, ages, and heights and tracks the minimum age and maximum height indices.
 
-Hint =>
-
-1. Take user input for age and height for the 3 friends and store it in two arrays
-each to store the values for age and height of the 3 friends
-2. Loop through the array and find the youngest of the 3 friends and the tallest
-of the 3 friends
-3. Finally display the youngest and tallest of the 3 friends
-
-* Author: Asher Mustafa
-* Date: 21-09-2026
 */
 
 import java.util.ArrayList; // Import ArrayList.
 import java.util.Scanner; // Import Scanner.
 
 public class YoungestTallestFriends {
+    /* Main method to collect ages and heights of 3 friends and determine the youngest and tallest */
     public static void main(String[] args) {
 
         Scanner input = new Scanner(System.in); // Create Scanner object.
@@ -27,12 +26,12 @@ public class YoungestTallestFriends {
         ArrayList<Integer> ages = new ArrayList<>(); // Store ages.
         ArrayList<Double> heights = new ArrayList<>(); // Store heights.
 
-        // Add the names of the three friends.
+        /* Initialize the names list for the three friends */
         names.add("Amar");
         names.add("Akbar");
         names.add("Anthony");
 
-        // Take age and height input for each friend.
+        /* Read age and height inputs for each of the three friends */
         for (int i = 0; i < 3; i++) {
 
             System.out.print("Enter age of " + names.get(i) + ": "); // Ask for age.
@@ -44,11 +43,11 @@ public class YoungestTallestFriends {
             heights.add(height); // Store height.
         }
 
-        // Assume the first friend is the youngest and tallest.
+        /* Assume the first friend is both youngest and tallest initially */
         int youngestIndex = 0;
         int tallestIndex = 0;
 
-        // Loop through the ArrayLists.
+        /* Compare remaining friends to update youngestIndex and tallestIndex */
         for (int i = 1; i < 3; i++) {
 
             // Find the youngest friend.
@@ -62,7 +61,7 @@ public class YoungestTallestFriends {
             }
         }
 
-        // Display the youngest friend.
+        /* Display the youngest and tallest friends */
         System.out.println("The youngest friend is " + names.get(youngestIndex)
                 + " with age " + ages.get(youngestIndex));
 

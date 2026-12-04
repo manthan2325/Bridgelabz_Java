@@ -1,37 +1,21 @@
 /*
- * Problem 22 - GCR Methods Level 1
- *
- * Program to play Rock-Paper-Scissors between the user and the
- * computer for multiple games.
- *
- * The program:
- * 1. Takes the number of games from the user.
- * 2. Takes the user's choice of Rock, Paper or Scissors.
- * 3. Generates a random choice for the computer.
- * 4. Finds the winner of each game based on the game rules.
- * 5. Keeps track of player and computer wins.
- * 6. Calculates the win percentage of the player and computer.
- * 7. Displays the result of every game and the final statistics
- *    in a tabular format.
- *
- * Hint =>
- * 1. Rock beats Scissors, Paper beats Rock and Scissors beats Paper.
- * 2. Create a method to find the computer choice using Math.random().
- * 3. Create a method to find the winner between the user and computer.
- * 4. Create a method to calculate the average and percentage of wins
- *    and return the result in a 2D String array.
- * 5. Create a method to display the game results and final statistics.
- * 6. In main(), take the number of games and call the required methods.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Rock Paper Scissors Game - Java String Level 2
+Program to play Rock-Paper-Scissors between the user and computer for multiple games and display per-game results and win percentages.
+Hint => Use Math.random() to generate computer choices, compare choices to determine winners, and return win percentages in a 2D String array.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Simulates the requested number of rounds using Math.random() for computer moves, tracks win counts, and computes formatted win percentages in a 2D array.
+
+*/
 
 import java.util.*;
 
 public class RockPaperScissors {
 
-    // Method to generate computer choice
+    /*
+     * Generates a random choice ("Rock", "Paper", or "Scissors") for the computer
+     * using Math.random() scaled to three integer outcomes (0, 1, 2).
+     */
     public static String getComputerChoice() {
 
         int choice = (int)(Math.random() * 3);
@@ -45,7 +29,10 @@ public class RockPaperScissors {
         }
     }
 
-    // Method to find the winner
+    /*
+     * Determines the winner of a single round ("Draw", "Player", or "Computer")
+     * based on standard Rock-Paper-Scissors rules.
+     */
     public static String findWinner(String player, String computer) {
 
         if (player.equals(computer)) {
@@ -62,7 +49,10 @@ public class RockPaperScissors {
         return "Computer";
     }
 
-    // Method to calculate win statistics
+    /*
+     * Calculates win percentages for both Player and Computer and returns them
+     * formatted to two decimal places in a 2D String array.
+     */
     public static String[][] calculateStats(int playerWins,
                                             int computerWins,
                                             int totalGames) {
@@ -84,7 +74,10 @@ public class RockPaperScissors {
         return stats;
     }
 
-    // Method to display the results
+    /*
+     * Displays the per-round game results and the overall win percentage
+     * statistics in tabular format.
+     */
     public static void displayResults(String[] players,
                                       String[] computers,
                                       String[] winners,
@@ -118,6 +111,10 @@ public class RockPaperScissors {
         }
     }
 
+    /*
+     * Main method to read the number of games, run each round,
+     * accumulate win counts, and display final statistics.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

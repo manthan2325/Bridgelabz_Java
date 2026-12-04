@@ -1,47 +1,47 @@
 /*
- * Problem 34 - GCR Methods Level 1
- *
- * Program to count the number of vowels and consonants in a given String.
- *
- * The program:
- * 1. Takes a String as input from the user.
- * 2. Checks each character of the String.
- * 3. Checks whether the character is a vowel or a consonant.
- * 4. Ignores spaces, numbers and special characters.
- * 5. Counts and displays the total number of vowels and consonants.
- *
- * Hint =>
- * 1. Create a method to count vowels and consonants.
- * 2. Use charAt() to access each character of the String.
- * 3. Check for vowels: a, e, i, o, u.
- * 4. Check whether the character is an alphabet before counting
- *    it as a consonant.
- *
- * Author: Manthan Hanchate
- * Date: 21-09-2026
- */
+Vowels and Consonants - Java String Extras
+Program to count the number of vowels and consonants in a given String.
+Hint => Convert each character to lowercase, verify it is an alphabet ('a'-'z'), and classify as vowel or consonant.
+Name : Manthan Hanchate
+Date : 21-09-2026
+Approach: Scans each character, normalizes to lowercase, filters alphabetic characters, and increments vowel or consonant counters.
+
+*/
 
 import java.util.*;
 
 public class VowelsAndConsonants {
 
-    // Method to count vowels and consonants
+    /*
+     * Method to count vowels and consonants in a String and return
+     * both counts as a two-element integer array.
+     */
     public static int[] countVowelsAndConsonants(String text) {
 
         int vowels = 0;
         int consonants = 0;
 
+        /*
+         * Inspect each character in the string.
+         */
         for (int i = 0; i < text.length(); i++) {
 
             char ch = text.charAt(i);
 
-            // Convert uppercase character to lowercase
+            /*
+             * Normalize character to lowercase for uniform comparison.
+             */
             ch = Character.toLowerCase(ch);
 
-            // Check for alphabet
+            /*
+             * Process only alphabetic characters, ignoring spaces, digits,
+             * and special characters.
+             */
             if (ch >= 'a' && ch <= 'z') {
 
-                // Check for vowel
+                /*
+                 * Check if the letter is a vowel; otherwise count as consonant.
+                 */
                 if (ch == 'a' || ch == 'e' || ch == 'i'
                         || ch == 'o' || ch == 'u') {
                     vowels++;
@@ -54,6 +54,10 @@ public class VowelsAndConsonants {
         return new int[]{vowels, consonants};
     }
 
+    /*
+     * Main method to read a string from the user and display the counts
+     * of vowels and consonants.
+     */
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -61,6 +65,9 @@ public class VowelsAndConsonants {
         System.out.print("Enter a string: ");
         String text = sc.nextLine();
 
+        /*
+         * Compute and display vowel and consonant counts.
+         */
         int[] result = countVowelsAndConsonants(text);
 
         System.out.println("Number of vowels: " + result[0]);
